@@ -32,19 +32,11 @@ The goal was to translate field monitoring records into clear spatial products t
 
 ### Brazilian Peppertree Site Visits and Thrips Detection Events
 
-\`\`\`{=html} <iframe 
-  src="../assets/Maps/peppertree-site-visits-thrips-detections.html" 
-  width="100%" 
-  height="650" 
-  style="border: none;"> </iframe>
+<iframe src="../assets/Maps/peppertree-site-visits-thrips-detections.html" title="Brazilian peppertree site visits and thrips detections" width="100%" height="650" style="border: 0;" loading="lazy"></iframe>
 
-<br><br>
+### Total Thrips Released by County
 
-<h3>Total Thrips Released by County</h3>
-
-<iframe src="../assets/Maps/total-thrips-released-by-county.html" width="100%" height="650" style="border: none;">
-
-</iframe>
+<iframe src="../assets/Maps/total-thrips-released-by-county.html" title="Total thrips released by county" width="100%" height="650" style="border: 0;" loading="lazy"></iframe>
 
 ## Skills Demonstrated
 

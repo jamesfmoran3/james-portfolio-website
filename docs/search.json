@@ -56,102 +56,95 @@
     "text": "RStudio maps and GIS workflows used to track biological control releases, damage sightings, and establishment patterns across Florida.\nSkills: R, GIS, ecological monitoring, spatial data cleaning, invasive species research\n\n\n\n\nSpatial and statistical analysis of green infrastructure, urban heat, flooding, and socioeconomic variables.\nSkills: ArcGIS Pro, R, regression, raster/vector analysis, environmental data visualization\n\n\n\n\nSustainable agriculture research involving soil health, compost samples, beneficial microorganisms, and grower outreach.\nSkills: soil science, agricultural data, field research, research communication\n\n\n\n\nSelected coursework and research examples using R and JMP for statistical analysis, visualization, and interpretation.\nSkills: R, JMP, ANOVA, regression, experimental design, model interpretation\n\n\n\n\nA review of invasive aquatic plants, biological control, and eutrophication management."
   },
   {
-    "objectID": "projects/chicago-gi.html",
-    "href": "projects/chicago-gi.html",
-    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "objectID": "projects/brazilian-peppertree.html",
+    "href": "projects/brazilian-peppertree.html",
+    "title": "Brazilian Peppertree Biological Control Mapping",
     "section": "",
-    "text": "This project evaluated how green infrastructure is distributed across Chicago, Illinois in relation to urban heat, flood susceptibility, and median income. The goal was to identify areas where green infrastructure is already well established and areas where additional planning attention may be needed due to higher environmental or socioeconomic vulnerability.\nUrban areas often experience increased temperatures and flooding because of impervious surfaces, dense development, roads, rooftops, and heavy vehicle use. Green infrastructure such as parks, green roofs, neighborhood gardens, natural areas, wildlife areas, and canopy coverage can help reduce local temperatures, absorb stormwater, reduce runoff, and improve urban resilience."
+    "text": "This project used RStudio and spatial data workflows to visualize biological control agent releases, damage sightings, and establishment patterns for Brazilian peppertree biological control efforts across Florida."
   },
   {
-    "objectID": "projects/chicago-gi.html#overview",
-    "href": "projects/chicago-gi.html#overview",
-    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "objectID": "projects/brazilian-peppertree.html#overview",
+    "href": "projects/brazilian-peppertree.html#overview",
+    "title": "Brazilian Peppertree Biological Control Mapping",
     "section": "",
-    "text": "This project evaluated how green infrastructure is distributed across Chicago, Illinois in relation to urban heat, flood susceptibility, and median income. The goal was to identify areas where green infrastructure is already well established and areas where additional planning attention may be needed due to higher environmental or socioeconomic vulnerability.\nUrban areas often experience increased temperatures and flooding because of impervious surfaces, dense development, roads, rooftops, and heavy vehicle use. Green infrastructure such as parks, green roofs, neighborhood gardens, natural areas, wildlife areas, and canopy coverage can help reduce local temperatures, absorb stormwater, reduce runoff, and improve urban resilience."
+    "text": "This project used RStudio and spatial data workflows to visualize biological control agent releases, damage sightings, and establishment patterns for Brazilian peppertree biological control efforts across Florida."
   },
   {
-    "objectID": "projects/chicago-gi.html#research-question",
-    "href": "projects/chicago-gi.html#research-question",
-    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
-    "section": "Research Question",
-    "text": "Research Question\nDoes temperature, flood risk, and median income influence where green infrastructure is placed in Chicago, Illinois?"
+    "objectID": "projects/brazilian-peppertree.html#research-goal",
+    "href": "projects/brazilian-peppertree.html#research-goal",
+    "title": "Brazilian Peppertree Biological Control Mapping",
+    "section": "Research Goal",
+    "text": "Research Goal\nThe goal was to translate field monitoring records into clear spatial products that could support program tracking, ecological interpretation, and conservation communication."
   },
   {
-    "objectID": "projects/chicago-gi.html#project-objectives",
-    "href": "projects/chicago-gi.html#project-objectives",
-    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
-    "section": "Project Objectives",
-    "text": "Project Objectives\n\nIdentify existing green infrastructure across Chicago, including parks, green roofs, neighborhood gardens, wildlife areas, natural areas, and canopy coverage.\nDetermine census blocks with high and low green infrastructure density.\nCompare green infrastructure distribution with temperature, flood susceptibility, and median income.\nIdentify areas with high environmental risk and low green infrastructure availability.\nUse spatial and statistical analysis to support climate-resilient and equity-focused urban planning."
-  },
-  {
-    "objectID": "projects/chicago-gi.html#tools-used",
-    "href": "projects/chicago-gi.html#tools-used",
-    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "objectID": "projects/brazilian-peppertree.html#tools-used",
+    "href": "projects/brazilian-peppertree.html#tools-used",
+    "title": "Brazilian Peppertree Biological Control Mapping",
     "section": "Tools Used",
-    "text": "Tools Used\n\nRStudio\nR\ntidyverse\nsf\nterra\nggplot2\npatchwork\nggspatial\nreadxl\nCensus data\nChicago spatial boundary data\nGreen infrastructure shapefiles\nTemperature and flood susceptibility raster data"
+    "text": "Tools Used\n\nRStudio\nR\ntidyverse\nggplot2\nsf\nArcGIS Pro\nExcel\nEcological monitoring records"
   },
   {
-    "objectID": "projects/chicago-gi.html#data-sources",
-    "href": "projects/chicago-gi.html#data-sources",
-    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
-    "section": "Data Sources",
-    "text": "Data Sources\nThis project combined multiple spatial and tabular datasets, including Chicago boundary data, census tract and income data, green infrastructure shapefiles, and environmental raster datasets for temperature and flood susceptibility."
-  },
-  {
-    "objectID": "projects/chicago-gi.html#methods",
-    "href": "projects/chicago-gi.html#methods",
-    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "objectID": "projects/brazilian-peppertree.html#methods",
+    "href": "projects/brazilian-peppertree.html#methods",
+    "title": "Brazilian Peppertree Biological Control Mapping",
     "section": "Methods",
-    "text": "Methods\nThe workflow moved from data acquisition and preparation into geospatial analysis, hotspot classification, regression analysis, and final figure production.\nKey steps included:\n\nJoined census income data to Chicago census block boundaries.\nProjected spatial layers into a common coordinate reference system.\nMerged and rasterized green infrastructure layers.\nComputed green infrastructure density for census blocks.\nExtracted mean temperature and flood susceptibility values from raster datasets.\nClassified census blocks by environmental risk and green infrastructure availability.\nModeled relationships between green infrastructure density, mean temperature, median income, and flood susceptibility.\nCreated final map, regression coefficient figure, and scatterplot outputs."
+    "text": "Methods\n\nCleaned and organized field monitoring records\nPrepared spatial data for mapping\nVisualized biological control release locations\nMapped damage sightings and establishment observations\nCreated outputs for program communication and outreach\n\n\nBrazilian Peppertree Site Visits and Thrips Detection Events\n\n\n\n\nTotal Thrips Released by County"
   },
   {
-    "objectID": "projects/chicago-gi.html#conceptual-background",
-    "href": "projects/chicago-gi.html#conceptual-background",
-    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
-    "section": "Conceptual Background",
-    "text": "Conceptual Background\nUrban heat island effects occur when built surfaces such as concrete, asphalt, rooftops, and large buildings absorb and retain heat. In contrast, vegetation and green infrastructure can reduce heat storage through shade, evapotranspiration, stormwater uptake, and reduced runoff.\n\n\n\nConceptual diagram of the urban heat island effect"
-  },
-  {
-    "objectID": "projects/chicago-gi.html#workflow-diagram",
-    "href": "projects/chicago-gi.html#workflow-diagram",
-    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
-    "section": "Workflow Diagram",
-    "text": "Workflow Diagram\nThe project workflow included data acquisition, data preparation, geospatial analysis in RStudio, hotspot classification, regression analysis, and final map/figure outputs.\n\n\n\nWorkflow diagram for evaluating urban heat, income, flood risk, and green infrastructure planning in Chicago"
-  },
-  {
-    "objectID": "projects/chicago-gi.html#selected-outputs",
-    "href": "projects/chicago-gi.html#selected-outputs",
-    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
-    "section": "Selected Outputs",
-    "text": "Selected Outputs\n\nChicago Census Block Green Infrastructure Analysis\nThis figure shows census blocks classified by combined environmental risk and green infrastructure availability. It highlights areas with high risk and low green infrastructure, low risk and high green infrastructure, and moderate conditions.\n\n\n\nChicago green infrastructure analysis map, regression figure, and scatterplot\n\n\n\n\nRegression and Flood Susceptibility Analysis\nThe regression output examined relationships between green infrastructure density and mean temperature, median income, and flood susceptibility. The scatterplot visualized the relationship between green infrastructure density and flood susceptibility across census blocks."
-  },
-  {
-    "objectID": "projects/chicago-gi.html#skills-demonstrated",
-    "href": "projects/chicago-gi.html#skills-demonstrated",
-    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "objectID": "projects/brazilian-peppertree.html#skills-demonstrated",
+    "href": "projects/brazilian-peppertree.html#skills-demonstrated",
+    "title": "Brazilian Peppertree Biological Control Mapping",
     "section": "Skills Demonstrated",
-    "text": "Skills Demonstrated\n\nEnvironmental data analysis\nR-based geospatial analysis\nRaster and vector workflows\nCensus data integration\nSpatial joins\nRaster extraction\nGreen infrastructure density analysis\nHotspot classification\nRegression analysis\nData visualization\nMap production\nClimate resilience planning\nEnvironmental justice analysis\nTechnical communication"
+    "text": "Skills Demonstrated\n\nR-based mapping\nSpatial data cleaning\nEcological data visualization\nInvasive species monitoring\nConservation GIS\nResearch documentation\nScience communication"
   },
   {
-    "objectID": "projects/chicago-gi.html#why-this-matters",
-    "href": "projects/chicago-gi.html#why-this-matters",
-    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "objectID": "projects/brazilian-peppertree.html#data-sensitivity-note",
+    "href": "projects/brazilian-peppertree.html#data-sensitivity-note",
+    "title": "Brazilian Peppertree Biological Control Mapping",
+    "section": "Data Sensitivity Note",
+    "text": "Data Sensitivity Note\nExact coordinates and sensitive agency data are not publicly shared. Public outputs are generalized, summarized, or shown as static images when needed."
+  },
+  {
+    "objectID": "projects/brazilian-peppertree.html#why-this-matters",
+    "href": "projects/brazilian-peppertree.html#why-this-matters",
+    "title": "Brazilian Peppertree Biological Control Mapping",
     "section": "Why This Matters",
-    "text": "Why This Matters\nThis project demonstrates my ability to combine environmental datasets, census information, raster data, and green infrastructure records to evaluate climate and socioeconomic vulnerability. The analysis connects spatial data science with real-world planning questions related to urban heat, flooding, infrastructure equity, and climate resilience.\nBy identifying areas with high environmental risk and low green infrastructure availability, this type of analysis can help planners prioritize neighborhoods where additional trees, parks, green roofs, gardens, or natural areas may provide the greatest benefit."
+    "text": "Why This Matters"
+  },
+  {
+    "objectID": "projects/brazilian-peppertree.html#this-project-demonstrates-my-ability-to-convert-environmental-field-data-into-spatial-products-that-support-conservation-research-biological-control-tracking-and-communication-with-land-managers-agencies-and-stakeholders.",
+    "href": "projects/brazilian-peppertree.html#this-project-demonstrates-my-ability-to-convert-environmental-field-data-into-spatial-products-that-support-conservation-research-biological-control-tracking-and-communication-with-land-managers-agencies-and-stakeholders.",
+    "title": "Brazilian Peppertree Biological Control Mapping",
+    "section": "This project demonstrates my ability to convert environmental field data into spatial products that support conservation research, biological control tracking, and communication with land managers, agencies, and stakeholders.",
+    "text": "This project demonstrates my ability to convert environmental field data into spatial products that support conservation research, biological control tracking, and communication with land managers, agencies, and stakeholders."
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "James Moran",
     "section": "",
-    "text": "I am a graduate student in Forest Resources and Conservation at the University of Florida with experience in GIS, R programming, applied statistics, environmental data analysis, ecological monitoring, invasive species research, and conservation outreach.\nMy work focuses on using spatial analysis, statistical tools, and environmental datasets to understand ecosystem stressors such as invasive species, land-use change, climate impacts, and habitat disturbance."
+    "text": "GIS · R · Environmental Data Analysis · Conservation Research\nI am a graduate student in Forest Resources and Conservation at the University of Florida. I use spatial analysis, applied statistics, and ecological monitoring data to study environmental change and share the results through maps, figures, and research presentations.\nView résumé (PDF) About me LinkedIn\n\n\n\n\n\nI organized field monitoring records and used R and GIS to map site visits, thrips detections, and biological control releases across Florida.\nOpen county release map Open site visits map Read the project\n\n\n\n\n\n\nChicago census-block map, regression figure, and scatterplot\n\n\nI combined census, green infrastructure, and environmental data to identify Chicago census blocks with high environmental risk and limited green infrastructure.\nView the Chicago analysis Open workflow diagram\n\n\n\n\n\n\nI supported USDA SARE research through soil and compost sampling, field plot maintenance, and outreach to Florida growers.\nRead about the soil health research\n\n\n\nI compared published case studies on invasive aquatic plants and synthesized how biological control fits into freshwater restoration.\nOpen research presentation (PDF) Read the research summary\n\n\n\n\nEmail · LinkedIn · GitHub"
   },
   {
-    "objectID": "index.html#featured-work",
-    "href": "index.html#featured-work",
+    "objectID": "index.html#gis-and-environmental-analysis",
+    "href": "index.html#gis-and-environmental-analysis",
     "title": "James Moran",
-    "section": "Featured Work",
-    "text": "Featured Work\n\nBrazilian Peppertree Biological Control Mapping\nRStudio and GIS-based mapping used to visualize biological control agent releases, damage sightings, and establishment patterns across Florida.\nView project\n\n\nGreen Infrastructure, Urban Heat, and Flooding Analysis\nSpatial and statistical analysis of environmental stressors using R, ArcGIS Pro, and ecological datasets.\nView project\n\n\nSoil Health and Sustainable Agriculture Research\nUSDA SARE project involving soil health, compost samples, beneficial microorganisms, Rhizobium, and sustainable agriculture outreach.\nView project\n\n\nApplied Statistics and Environmental Data Analysis\nSelected R and JMP projects demonstrating regression, ANOVA, visualization, model interpretation, and data communication.\n\n\nEutrophication and Invasive Aquatic Plants\nView project"
+    "section": "",
+    "text": "I organized field monitoring records and used R and GIS to map site visits, thrips detections, and biological control releases across Florida.\nOpen county release map Open site visits map Read the project\n\n\n\n\n\n\nChicago census-block map, regression figure, and scatterplot\n\n\nI combined census, green infrastructure, and environmental data to identify Chicago census blocks with high environmental risk and limited green infrastructure.\nView the Chicago analysis Open workflow diagram"
+  },
+  {
+    "objectID": "index.html#conservation-and-applied-research",
+    "href": "index.html#conservation-and-applied-research",
+    "title": "James Moran",
+    "section": "",
+    "text": "I supported USDA SARE research through soil and compost sampling, field plot maintenance, and outreach to Florida growers.\nRead about the soil health research\n\n\n\nI compared published case studies on invasive aquatic plants and synthesized how biological control fits into freshwater restoration.\nOpen research presentation (PDF) Read the research summary"
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "James Moran",
+    "section": "",
+    "text": "Email · LinkedIn · GitHub"
   },
   {
     "objectID": "about.html",
@@ -187,69 +180,6 @@
     "title": "Contact",
     "section": "",
     "text": "I am interested in conservation GIS, environmental monitoring, ecological restoration, forest resources, invasive species management, public works GIS, water resources, urban forestry, and applied environmental data analysis."
-  },
-  {
-    "objectID": "projects/brazilian-peppertree.html",
-    "href": "projects/brazilian-peppertree.html",
-    "title": "Brazilian Peppertree Biological Control Mapping",
-    "section": "",
-    "text": "This project used RStudio and spatial data workflows to visualize biological control agent releases, damage sightings, and establishment patterns for Brazilian peppertree biological control efforts across Florida."
-  },
-  {
-    "objectID": "projects/brazilian-peppertree.html#overview",
-    "href": "projects/brazilian-peppertree.html#overview",
-    "title": "Brazilian Peppertree Biological Control Mapping",
-    "section": "",
-    "text": "This project used RStudio and spatial data workflows to visualize biological control agent releases, damage sightings, and establishment patterns for Brazilian peppertree biological control efforts across Florida."
-  },
-  {
-    "objectID": "projects/brazilian-peppertree.html#research-goal",
-    "href": "projects/brazilian-peppertree.html#research-goal",
-    "title": "Brazilian Peppertree Biological Control Mapping",
-    "section": "Research Goal",
-    "text": "Research Goal\nThe goal was to translate field monitoring records into clear spatial products that could support program tracking, ecological interpretation, and conservation communication."
-  },
-  {
-    "objectID": "projects/brazilian-peppertree.html#tools-used",
-    "href": "projects/brazilian-peppertree.html#tools-used",
-    "title": "Brazilian Peppertree Biological Control Mapping",
-    "section": "Tools Used",
-    "text": "Tools Used\n\nRStudio\nR\ntidyverse\nggplot2\nsf\nArcGIS Pro\nExcel\nEcological monitoring records"
-  },
-  {
-    "objectID": "projects/brazilian-peppertree.html#methods",
-    "href": "projects/brazilian-peppertree.html#methods",
-    "title": "Brazilian Peppertree Biological Control Mapping",
-    "section": "Methods",
-    "text": "Methods\n\nCleaned and organized field monitoring records\nPrepared spatial data for mapping\nVisualized biological control release locations\nMapped damage sightings and establishment observations\nCreated outputs for program communication and outreach\n\n\nBrazilian Peppertree Site Visits and Thrips Detection Events\n```{=html}  \n\n\nTotal Thrips Released by County"
-  },
-  {
-    "objectID": "projects/brazilian-peppertree.html#skills-demonstrated",
-    "href": "projects/brazilian-peppertree.html#skills-demonstrated",
-    "title": "Brazilian Peppertree Biological Control Mapping",
-    "section": "Skills Demonstrated",
-    "text": "Skills Demonstrated\n\nR-based mapping\nSpatial data cleaning\nEcological data visualization\nInvasive species monitoring\nConservation GIS\nResearch documentation\nScience communication"
-  },
-  {
-    "objectID": "projects/brazilian-peppertree.html#data-sensitivity-note",
-    "href": "projects/brazilian-peppertree.html#data-sensitivity-note",
-    "title": "Brazilian Peppertree Biological Control Mapping",
-    "section": "Data Sensitivity Note",
-    "text": "Data Sensitivity Note\nExact coordinates and sensitive agency data are not publicly shared. Public outputs are generalized, summarized, or shown as static images when needed."
-  },
-  {
-    "objectID": "projects/brazilian-peppertree.html#why-this-matters",
-    "href": "projects/brazilian-peppertree.html#why-this-matters",
-    "title": "Brazilian Peppertree Biological Control Mapping",
-    "section": "Why This Matters",
-    "text": "Why This Matters"
-  },
-  {
-    "objectID": "projects/brazilian-peppertree.html#this-project-demonstrates-my-ability-to-convert-environmental-field-data-into-spatial-products-that-support-conservation-research-biological-control-tracking-and-communication-with-land-managers-agencies-and-stakeholders.",
-    "href": "projects/brazilian-peppertree.html#this-project-demonstrates-my-ability-to-convert-environmental-field-data-into-spatial-products-that-support-conservation-research-biological-control-tracking-and-communication-with-land-managers-agencies-and-stakeholders.",
-    "title": "Brazilian Peppertree Biological Control Mapping",
-    "section": "This project demonstrates my ability to convert environmental field data into spatial products that support conservation research, biological control tracking, and communication with land managers, agencies, and stakeholders.",
-    "text": "This project demonstrates my ability to convert environmental field data into spatial products that support conservation research, biological control tracking, and communication with land managers, agencies, and stakeholders."
   },
   {
     "objectID": "projects/P2P.html",
@@ -334,6 +264,90 @@
     "title": "Biological Control and Eutrophication in Aquatic Ecosystems",
     "section": "View Presentation",
     "text": "View Presentation"
+  },
+  {
+    "objectID": "projects/chicago-gi.html",
+    "href": "projects/chicago-gi.html",
+    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "section": "",
+    "text": "This project evaluated how green infrastructure is distributed across Chicago, Illinois in relation to urban heat, flood susceptibility, and median income. The goal was to identify areas where green infrastructure is already well established and areas where additional planning attention may be needed due to higher environmental or socioeconomic vulnerability.\nUrban areas often experience increased temperatures and flooding because of impervious surfaces, dense development, roads, rooftops, and heavy vehicle use. Green infrastructure such as parks, green roofs, neighborhood gardens, natural areas, wildlife areas, and canopy coverage can help reduce local temperatures, absorb stormwater, reduce runoff, and improve urban resilience."
+  },
+  {
+    "objectID": "projects/chicago-gi.html#overview",
+    "href": "projects/chicago-gi.html#overview",
+    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "section": "",
+    "text": "This project evaluated how green infrastructure is distributed across Chicago, Illinois in relation to urban heat, flood susceptibility, and median income. The goal was to identify areas where green infrastructure is already well established and areas where additional planning attention may be needed due to higher environmental or socioeconomic vulnerability.\nUrban areas often experience increased temperatures and flooding because of impervious surfaces, dense development, roads, rooftops, and heavy vehicle use. Green infrastructure such as parks, green roofs, neighborhood gardens, natural areas, wildlife areas, and canopy coverage can help reduce local temperatures, absorb stormwater, reduce runoff, and improve urban resilience."
+  },
+  {
+    "objectID": "projects/chicago-gi.html#research-question",
+    "href": "projects/chicago-gi.html#research-question",
+    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "section": "Research Question",
+    "text": "Research Question\nDoes temperature, flood risk, and median income influence where green infrastructure is placed in Chicago, Illinois?"
+  },
+  {
+    "objectID": "projects/chicago-gi.html#project-objectives",
+    "href": "projects/chicago-gi.html#project-objectives",
+    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "section": "Project Objectives",
+    "text": "Project Objectives\n\nIdentify existing green infrastructure across Chicago, including parks, green roofs, neighborhood gardens, wildlife areas, natural areas, and canopy coverage.\nDetermine census blocks with high and low green infrastructure density.\nCompare green infrastructure distribution with temperature, flood susceptibility, and median income.\nIdentify areas with high environmental risk and low green infrastructure availability.\nUse spatial and statistical analysis to support climate-resilient and equity-focused urban planning."
+  },
+  {
+    "objectID": "projects/chicago-gi.html#tools-used",
+    "href": "projects/chicago-gi.html#tools-used",
+    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "section": "Tools Used",
+    "text": "Tools Used\n\nRStudio\nR\ntidyverse\nsf\nterra\nggplot2\npatchwork\nggspatial\nreadxl\nCensus data\nChicago spatial boundary data\nGreen infrastructure shapefiles\nTemperature and flood susceptibility raster data"
+  },
+  {
+    "objectID": "projects/chicago-gi.html#data-sources",
+    "href": "projects/chicago-gi.html#data-sources",
+    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "section": "Data Sources",
+    "text": "Data Sources\nThis project combined multiple spatial and tabular datasets, including Chicago boundary data, census tract and income data, green infrastructure shapefiles, and environmental raster datasets for temperature and flood susceptibility."
+  },
+  {
+    "objectID": "projects/chicago-gi.html#methods",
+    "href": "projects/chicago-gi.html#methods",
+    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "section": "Methods",
+    "text": "Methods\nThe workflow moved from data acquisition and preparation into geospatial analysis, hotspot classification, regression analysis, and final figure production.\nKey steps included:\n\nJoined census income data to Chicago census block boundaries.\nProjected spatial layers into a common coordinate reference system.\nMerged and rasterized green infrastructure layers.\nComputed green infrastructure density for census blocks.\nExtracted mean temperature and flood susceptibility values from raster datasets.\nClassified census blocks by environmental risk and green infrastructure availability.\nModeled relationships between green infrastructure density, mean temperature, median income, and flood susceptibility.\nCreated final map, regression coefficient figure, and scatterplot outputs."
+  },
+  {
+    "objectID": "projects/chicago-gi.html#conceptual-background",
+    "href": "projects/chicago-gi.html#conceptual-background",
+    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "section": "Conceptual Background",
+    "text": "Conceptual Background\nUrban heat island effects occur when built surfaces such as concrete, asphalt, rooftops, and large buildings absorb and retain heat. In contrast, vegetation and green infrastructure can reduce heat storage through shade, evapotranspiration, stormwater uptake, and reduced runoff.\n\n\n\nConceptual diagram of the urban heat island effect"
+  },
+  {
+    "objectID": "projects/chicago-gi.html#workflow-diagram",
+    "href": "projects/chicago-gi.html#workflow-diagram",
+    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "section": "Workflow Diagram",
+    "text": "Workflow Diagram\nThe project workflow included data acquisition, data preparation, geospatial analysis in RStudio, hotspot classification, regression analysis, and final map/figure outputs.\n\n\n\nWorkflow diagram for evaluating urban heat, income, flood risk, and green infrastructure planning in Chicago"
+  },
+  {
+    "objectID": "projects/chicago-gi.html#selected-outputs",
+    "href": "projects/chicago-gi.html#selected-outputs",
+    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "section": "Selected Outputs",
+    "text": "Selected Outputs\n\nChicago Census Block Green Infrastructure Analysis\nThis figure shows census blocks classified by combined environmental risk and green infrastructure availability. It highlights areas with high risk and low green infrastructure, low risk and high green infrastructure, and moderate conditions.\n\n\n\nChicago green infrastructure analysis map, regression figure, and scatterplot\n\n\n\n\nRegression and Flood Susceptibility Analysis\nThe regression output examined relationships between green infrastructure density and mean temperature, median income, and flood susceptibility. The scatterplot visualized the relationship between green infrastructure density and flood susceptibility across census blocks."
+  },
+  {
+    "objectID": "projects/chicago-gi.html#skills-demonstrated",
+    "href": "projects/chicago-gi.html#skills-demonstrated",
+    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "section": "Skills Demonstrated",
+    "text": "Skills Demonstrated\n\nEnvironmental data analysis\nR-based geospatial analysis\nRaster and vector workflows\nCensus data integration\nSpatial joins\nRaster extraction\nGreen infrastructure density analysis\nHotspot classification\nRegression analysis\nData visualization\nMap production\nClimate resilience planning\nEnvironmental justice analysis\nTechnical communication"
+  },
+  {
+    "objectID": "projects/chicago-gi.html#why-this-matters",
+    "href": "projects/chicago-gi.html#why-this-matters",
+    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "section": "Why This Matters",
+    "text": "Why This Matters\nThis project demonstrates my ability to combine environmental datasets, census information, raster data, and green infrastructure records to evaluate climate and socioeconomic vulnerability. The analysis connects spatial data science with real-world planning questions related to urban heat, flooding, infrastructure equity, and climate resilience.\nBy identifying areas with high environmental risk and low green infrastructure availability, this type of analysis can help planners prioritize neighborhoods where additional trees, parks, green roofs, gardens, or natural areas may provide the greatest benefit."
   },
   {
     "objectID": "projects/resume.html",

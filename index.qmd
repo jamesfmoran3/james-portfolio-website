@@ -1,36 +1,61 @@
 ---
 title: "James Moran"
-subtitle: "GIS | R | Environmental Data Analysis | Conservation Research"
+pagetitle: "GIS & Environmental Data Portfolio"
+navbar: false
+toc: false
+link-external-icon: false
 ---
 
-I am a graduate student in Forest Resources and Conservation at the University of Florida with experience in GIS, R programming, applied statistics, environmental data analysis, ecological monitoring, invasive species research, and conservation outreach.
+:::: {.portfolio}
 
-My work focuses on using spatial analysis, statistical tools, and environmental datasets to understand ecosystem stressors such as invasive species, land-use change, climate impacts, and habitat disturbance.
+::: {.portfolio-intro}
+GIS · R · Environmental Data Analysis · Conservation Research
 
-## Featured Work
+I am a graduate student in Forest Resources and Conservation at the University of Florida. I use spatial analysis, applied statistics, and ecological monitoring data to study environmental change and share the results through maps, figures, and research presentations.
 
+[View résumé (PDF)](files/James-Moran-Resume.pdf){.portfolio-button} [About me](about.qmd){.portfolio-link} [LinkedIn](https://www.linkedin.com/in/james-moran-/){.portfolio-link}
+:::
+
+## GIS and Environmental Analysis
+
+::: {.portfolio-card}
 ### Brazilian Peppertree Biological Control Mapping
 
-RStudio and GIS-based mapping used to visualize biological control agent releases, damage sightings, and establishment patterns across Florida.
+I organized field monitoring records and used R and GIS to map site visits, thrips detections, and biological control releases across Florida.
 
-[View project](projects/brazilian-peppertree.qmd)
+[Open county release map](assets/Maps/total-thrips-released-by-county.html){.portfolio-button} [Open site visits map](assets/Maps/peppertree-site-visits-thrips-detections.html){.portfolio-link} [Read the project](projects/brazilian-peppertree.qmd){.portfolio-link}
+:::
 
-### Green Infrastructure, Urban Heat, and Flooding Analysis
+::: {.portfolio-card}
+### Chicago Green Infrastructure, Urban Heat, and Flood Risk
 
-Spatial and statistical analysis of environmental stressors using R, ArcGIS Pro, and ecological datasets.
+[![Chicago census-block map, regression figure, and scatterplot](assets/images/CHI.png){.portfolio-preview fig-alt="Maps of Chicago census blocks, a regression coefficient plot, and a scatterplot of green infrastructure density and flood susceptibility."}](projects/chicago-gi.qmd)
 
-[View project](projects/chicago-gi.qmd)
+I combined census, green infrastructure, and environmental data to identify Chicago census blocks with high environmental risk and limited green infrastructure.
 
-### Soil Health and Sustainable Agriculture Research
+[View the Chicago analysis](projects/chicago-gi.qmd){.portfolio-button} [Open workflow diagram](assets/images/methodology.png){.portfolio-link}
+:::
 
-USDA SARE project involving soil health, compost samples, beneficial microorganisms, Rhizobium, and sustainable agriculture outreach.
+## Conservation and Applied Research
 
-[View project](projects/soil-health.qmd)
+::: {.portfolio-card}
+### Soil Health and Sustainable Agriculture
 
-### Applied Statistics and Environmental Data Analysis
+I supported USDA SARE research through soil and compost sampling, field plot maintenance, and outreach to Florida growers.
 
-Selected R and JMP projects demonstrating regression, ANOVA, visualization, model interpretation, and data communication.
+[Read about the soil health research](projects/soil-health.qmd){.portfolio-button}
+:::
 
-### Eutrophication and Invasive Aquatic Plants
+::: {.portfolio-card}
+### Invasive Aquatic Plants and Eutrophication
 
-[View project](projects/P2P.qmd)
+I compared published case studies on invasive aquatic plants and synthesized how biological control fits into freshwater restoration.
+
+[Open research presentation (PDF)](files/P2P.pdf){.portfolio-button} [Read the research summary](projects/P2P.qmd){.portfolio-link}
+:::
+
+## Contact
+
+[Email](mailto:james.f.moran3@gmail.com) · [LinkedIn](https://www.linkedin.com/in/james-moran-/) · [GitHub](https://github.com/jamesfmoran3)
+
+::::
