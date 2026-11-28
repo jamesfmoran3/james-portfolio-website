@@ -2,18 +2,16 @@
 title: "About"
 ---
 
-# About
+I am an M.S. candidate in Forest Resources and Conservation with a concentration in Geomatics at the University of Florida. I am simultaneously obtaining my Geospatial Analysis certificate. My work combines GIS, environmental monitoring, ecological fieldwork, invasive species programs, plant health, biological control, ecosystem restoration, data visualization, and public outreach.
 
-I am an M.S. candidate in Forest Resources and Conservation with a concentration in Geomatics at the University of Florida. My work combines GIS, environmental monitoring, ecological fieldwork, invasive species programs, plant health, biological control, ecosystem restoration, data visualization, and public outreach.
-
-I have supported state agency and university research programs through field observations, spatial data organization, map production, records management, technical documentation, greenhouse and field support, laboratory procedures, and communication with scientists, land managers, agencies, stakeholders, students, and public audiences.
+I have supported state agency and university research programs through field work, spatial data organization, map production, records management, technical documentation, greenhouse and field support, laboratory procedures, and communication with scientists, land managers, agencies, stakeholders, students, and public audiences.
 
 ## Career Interests
 
-- Conservation GIS and land stewardship mapping
-- Environmental monitoring and natural resource data management
+- Conservation GIS 
+- Environmental monitoring and natural resource management
 - Forest resources, forest health, and restoration
-- Water resources, stormwater, green infrastructure, and climate resilience
+- Urban conservation - infrastructure, climate resilience, land-use planning
 - Ecological consulting, field surveys, and technical reporting
 - Invasive species management and biological control
 - Plant science, soil health, and sustainable agriculture
@@ -22,5 +20,5 @@ I have supported state agency and university research programs through field obs
 ## What I Bring
 
 ::: {.project-card}
-I connect field-based environmental experience with GIS, R, data visualization, and communication to create decision-ready products for conservation, restoration, monitoring, and public service.
+I connect field-based environmental experience with GIS, R, data visualization, and communication to create decision-ready products for conservation, restoration, monitoring, and outreach education.
 :::
