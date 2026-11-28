@@ -329,32 +329,116 @@
     "text": "This project demonstrates my ability to convert environmental field data into spatial products that support conservation research, biological control tracking, and communication with land managers, agencies, and stakeholders."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "James Moran",
+    "objectID": "presentations.html",
+    "href": "presentations.html",
+    "title": "Presentations",
     "section": "",
-    "text": "GIS · R · Environmental Data Analysis · Conservation Research\nI am a graduate student in Forest Resources and Conservation at the University of Florida. I use spatial analysis, applied statistics, and ecological monitoring data to study environmental change and share the results through maps, figures, and research presentations.\nView résumé (PDF) About me LinkedIn\n\n\n\n\n\nI organized field monitoring records and used R and GIS to map site visits, thrips detections, and biological control releases across Florida.\nOpen county release map Open site visits map Read the project\n\n\n\n\n\n\nChicago census-block map, regression figure, and scatterplot\n\n\nI combined census, green infrastructure, and environmental data to identify Chicago census blocks with high environmental risk and limited green infrastructure.\nView the Chicago analysis Open workflow diagram\n\n\n\nI used Python, ArcPy, GeoPandas, and Shapely to work with road networks, geodatabases, rasters, and GPS tracks. Explore 11 assignments with the concepts, tools, and code for each.\nExplore GIS programming assignments\n\n\n\n\n\n\nI supported USDA SARE research through soil and compost sampling, field plot maintenance, and outreach to Florida growers.\nRead about the soil health research\n\n\n\nI compared published case studies on invasive aquatic plants and synthesized how biological control fits into freshwater restoration.\nOpen research presentation (PDF) Read the research summary\n\n\n\n\nEmail · LinkedIn · GitHub"
+    "text": "FNR 6615C · Ecological Data Visualization\nR figures connect the urban heat island effect, census-block green infrastructure, and socioeconomic vulnerability.\nView presentation (PDF) View project\n\n\n\nFNR 5405 · GIS presentation\nA spatial analysis of green infrastructure distribution and climate susceptibility, with maps comparing proposed areas of priority.\nView presentation (PDF)\n\n\n\nFNR 5015 · Principles to Practice\nA literature-based presentation on invasive aquatic plants, biological control, and freshwater restoration.\nView presentation (PDF) Read the project summary\n\n\n\nStakeholder presentation · UF Master Gardeners\nA presentation for the UF Master Gardeners in Levy County on Brazilian peppertree biological control.\nView public project maps Original StoryMap (ArcGIS sign-in)\n\n\n\nDCP 2001 · GIS presentation\nA StoryMap and comparison of elementary school grades and student demographic indicators in 2019 and 2021.\nView the map series Open StoryMap\n\n\n\nBiology research proposal · 2022\nA research proposal on how severe weather and runoff may affect microplastic contamination in Florida marine environments. This copy contains the slides.\nDownload slides (PowerPoint)\n\n\n\nBotanical photography and plant identification\nA photographic presentation on plants observed in Golden Gate Park, including the Japanese Tea Garden and San Francisco Botanical Garden.\nDownload presentation (PowerPoint)"
   },
   {
-    "objectID": "index.html#gis-and-environmental-analysis",
-    "href": "index.html#gis-and-environmental-analysis",
-    "title": "James Moran",
+    "objectID": "presentations.html#green-infrastructure-planning-in-chicago",
+    "href": "presentations.html#green-infrastructure-planning-in-chicago",
+    "title": "Presentations",
     "section": "",
-    "text": "I organized field monitoring records and used R and GIS to map site visits, thrips detections, and biological control releases across Florida.\nOpen county release map Open site visits map Read the project\n\n\n\n\n\n\nChicago census-block map, regression figure, and scatterplot\n\n\nI combined census, green infrastructure, and environmental data to identify Chicago census blocks with high environmental risk and limited green infrastructure.\nView the Chicago analysis Open workflow diagram\n\n\n\nI used Python, ArcPy, GeoPandas, and Shapely to work with road networks, geodatabases, rasters, and GPS tracks. Explore 11 assignments with the concepts, tools, and code for each.\nExplore GIS programming assignments"
+    "text": "FNR 6615C · Ecological Data Visualization\nR figures connect the urban heat island effect, census-block green infrastructure, and socioeconomic vulnerability.\nView presentation (PDF) View project"
   },
   {
-    "objectID": "index.html#conservation-and-applied-research",
-    "href": "index.html#conservation-and-applied-research",
-    "title": "James Moran",
+    "objectID": "presentations.html#green-infrastructure-and-climate-susceptibility-in-chicago",
+    "href": "presentations.html#green-infrastructure-and-climate-susceptibility-in-chicago",
+    "title": "Presentations",
     "section": "",
-    "text": "I supported USDA SARE research through soil and compost sampling, field plot maintenance, and outreach to Florida growers.\nRead about the soil health research\n\n\n\nI compared published case studies on invasive aquatic plants and synthesized how biological control fits into freshwater restoration.\nOpen research presentation (PDF) Read the research summary"
+    "text": "FNR 5405 · GIS presentation\nA spatial analysis of green infrastructure distribution and climate susceptibility, with maps comparing proposed areas of priority.\nView presentation (PDF)"
   },
   {
-    "objectID": "index.html#contact",
-    "href": "index.html#contact",
-    "title": "James Moran",
+    "objectID": "presentations.html#biological-control-and-eutrophication",
+    "href": "presentations.html#biological-control-and-eutrophication",
+    "title": "Presentations",
     "section": "",
-    "text": "Email · LinkedIn · GitHub"
+    "text": "FNR 5015 · Principles to Practice\nA literature-based presentation on invasive aquatic plants, biological control, and freshwater restoration.\nView presentation (PDF) Read the project summary"
+  },
+  {
+    "objectID": "presentations.html#brazilian-peppertree-biological-control",
+    "href": "presentations.html#brazilian-peppertree-biological-control",
+    "title": "Presentations",
+    "section": "",
+    "text": "Stakeholder presentation · UF Master Gardeners\nA presentation for the UF Master Gardeners in Levy County on Brazilian peppertree biological control.\nView public project maps Original StoryMap (ArcGIS sign-in)"
+  },
+  {
+    "objectID": "presentations.html#covid-19-and-elementary-school-performance-in-miami-dade-county",
+    "href": "presentations.html#covid-19-and-elementary-school-performance-in-miami-dade-county",
+    "title": "Presentations",
+    "section": "",
+    "text": "DCP 2001 · GIS presentation\nA StoryMap and comparison of elementary school grades and student demographic indicators in 2019 and 2021.\nView the map series Open StoryMap"
+  },
+  {
+    "objectID": "presentations.html#microplastics-in-florida-marine-ecosystems",
+    "href": "presentations.html#microplastics-in-florida-marine-ecosystems",
+    "title": "Presentations",
+    "section": "",
+    "text": "Biology research proposal · 2022\nA research proposal on how severe weather and runoff may affect microplastic contamination in Florida marine environments. This copy contains the slides.\nDownload slides (PowerPoint)"
+  },
+  {
+    "objectID": "presentations.html#plants-gardens-and-san-francisco",
+    "href": "presentations.html#plants-gardens-and-san-francisco",
+    "title": "Presentations",
+    "section": "",
+    "text": "Botanical photography and plant identification\nA photographic presentation on plants observed in Golden Gate Park, including the Japanese Tea Garden and San Francisco Botanical Garden.\nDownload presentation (PowerPoint)"
+  },
+  {
+    "objectID": "maps-outreach.html",
+    "href": "maps-outreach.html",
+    "title": "Maps and Outreach",
+    "section": "",
+    "text": "Maps, field photos, and outreach materials from my earlier portfolio. Select an image to view it at full size."
+  },
+  {
+    "objectID": "maps-outreach.html#chicago-green-infrastructure",
+    "href": "maps-outreach.html#chicago-green-infrastructure",
+    "title": "Maps and Outreach",
+    "section": "Chicago Green Infrastructure",
+    "text": "Chicago Green Infrastructure\nThese figures come from two stages of my Chicago green infrastructure work. The earlier map compares several environmental indicators, while the later figure pairs a census-block map with regression and flood susceptibility plots.\n\n\n\n\nChicago green infrastructure and climate susceptibility maps\n\n\n\n\n\nAnnotated Chicago green infrastructure analysis figure\n\n\n\nRead the Chicago project"
+  },
+  {
+    "objectID": "maps-outreach.html#miami-dade-county",
+    "href": "maps-outreach.html#miami-dade-county",
+    "title": "Maps and Outreach",
+    "section": "Miami-Dade County",
+    "text": "Miami-Dade County\nI mapped elementary school grades and student demographic indicators for 2019 and 2021. The paired maps show changes across years and provide geographic context for the StoryMap.\n\nElementary school grades\n\n\n\n\n2019 elementary school grades\n\n\n\n\n\n2021 elementary school grades\n\n\n\n\n\nStudent demographics\n\n\n\n\n2019 percentage of minority elementary school students\n\n\n\n\n\n2021 percentage of minority elementary school students\n\n\n\n\n\nEconomic disadvantage\n\n\n\n\n2019 percentage of economically disadvantaged elementary school students\n\n\n\n\n\n2021 percentage of economically disadvantaged elementary school students\n\n\n\nOpen the Miami-Dade StoryMap"
+  },
+  {
+    "objectID": "maps-outreach.html#invasive-plant-outreach",
+    "href": "maps-outreach.html#invasive-plant-outreach",
+    "title": "Maps and Outreach",
+    "section": "Invasive Plant Outreach",
+    "text": "Invasive Plant Outreach\nAt a UF Center for Invasive Aquatic Plants outreach event, I spoke with visitors about invasive plant and insect management. A lab teammate and I built the hands-on thrips toss activity. I also worked with the biological control team and scientists on outreach materials.\n\n\n\n\nDivision of Plant Industry outreach table at the UF event\n\n\n\n\n\nBrazilian peppertree thrips toss activity\n\n\n\n\n\nClose-up field photograph from my original portfolio\n\n\n\n\nBrochures and coloring pages\n\n\n\n\nChinese tallowtree brochure front\n\n\n\n\n\nChinese tallowtree brochure back\n\n\n\n\n\nClassical biological control infographic front\n\n\n\n\n\nClassical biological control infographic back\n\n\n\n\n\nBrazilian peppertree activity sheet\n\n\n\n\n\nChinese tallowtree activity sheet"
+  },
+  {
+    "objectID": "maps-outreach.html#outreach-and-event-fliers",
+    "href": "maps-outreach.html#outreach-and-event-fliers",
+    "title": "Maps and Outreach",
+    "section": "Outreach and Event Fliers",
+    "text": "Outreach and Event Fliers\nDesign samples for staff events and the Florida State Collection of Arthropods tour program.\n\n\n\n\nValentine’s Day staff event flier\n\n\n\n\n\nMystery bingo staff event flier\n\n\n\n\n\nFlorida State Collection of Arthropods tour flier"
+  },
+  {
+    "objectID": "maps-outreach.html#sustainable-agriculture-outreach",
+    "href": "maps-outreach.html#sustainable-agriculture-outreach",
+    "title": "Maps and Outreach",
+    "section": "Sustainable Agriculture Outreach",
+    "text": "Sustainable Agriculture Outreach\nI helped update the UF/IFAS USDA SARE project website and its educational materials. The topic images below are credited to the UF/IFAS project site.\n\n\n\n\nCover crops\n\n\n\n\n\nCash crops\n\n\n\n\n\nCommunity composting\n\n\n\n\n\nComposting 101\n\n\n\nVisit the UF/IFAS project · Read about my soil health work"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "James Moran\nGainesville, Florida\nEmail: james.f.moran3@gmail.com\nLinkedIn: https://www.linkedin.com/in/james-moran-/\nGitHub: https://github.com/jamesfmoran3\n\n\nI am interested in conservation GIS, environmental monitoring, ecological restoration, forest resources, invasive species management, public works GIS, water resources, urban forestry, and applied environmental data analysis."
+  },
+  {
+    "objectID": "contact.html#professional-interests",
+    "href": "contact.html#professional-interests",
+    "title": "Contact",
+    "section": "",
+    "text": "I am interested in conservation GIS, environmental monitoring, ecological restoration, forest resources, invasive species management, public works GIS, water resources, urban forestry, and applied environmental data analysis."
   },
   {
     "objectID": "about.html",
@@ -378,18 +462,88 @@
     "text": "I connect field-based environmental experience with GIS, R, data visualization, and communication to create decision-ready products for conservation, restoration, monitoring, and public service."
   },
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "James Moran",
     "section": "",
-    "text": "James Moran\nGainesville, Florida\nEmail: james.f.moran3@gmail.com\nLinkedIn: https://www.linkedin.com/in/james-moran-/\nGitHub: https://github.com/jamesfmoran3\n\n\nI am interested in conservation GIS, environmental monitoring, ecological restoration, forest resources, invasive species management, public works GIS, water resources, urban forestry, and applied environmental data analysis."
+    "text": "GIS · R · Environmental Data Analysis · Conservation Research\nI am a graduate student in Forest Resources and Conservation at the University of Florida. I use spatial analysis, applied statistics, and ecological monitoring data to study environmental change and share the results through maps, figures, and research presentations.\nView résumé (PDF) About me LinkedIn\n\n\n\n\n\nI organized field monitoring records and used R and GIS to map site visits, thrips detections, and biological control releases across Florida.\nOpen county release map Open site visits map Read the project\n\n\n\n\n\n\nChicago census-block map, regression figure, and scatterplot\n\n\nI combined census, green infrastructure, and environmental data to identify Chicago census blocks with high environmental risk and limited green infrastructure.\nView the Chicago analysis Open workflow diagram\n\n\n\nI used Python, ArcPy, GeoPandas, and Shapely to work with road networks, geodatabases, rasters, and GPS tracks. Explore 11 assignments with the concepts, tools, and code for each.\nExplore GIS programming assignments\n\n\n\n\n\n\nI supported USDA SARE research through soil and compost sampling, field plot maintenance, and outreach to Florida growers.\nRead about the soil health research\n\n\n\nI compared published case studies on invasive aquatic plants and synthesized how biological control fits into freshwater restoration.\nOpen research presentation (PDF) Read the research summary\n\n\n\n\n\n\nSlides and interactive presentations on Chicago green infrastructure, invasive plants, Florida water quality, and GIS.\nBrowse presentations\n\n\n\n\n\n\nRead my work on Chicago green infrastructure, butternut canker, tree health, and agricultural impacts on water quality.\nBrowse papers\n\n\n\n\n\n\nExplore my Chicago and Miami-Dade map series, invasive plant outreach materials, and field photos.\nBrowse maps and outreach\n\n\n\n\nEmail · LinkedIn · GitHub"
   },
   {
-    "objectID": "contact.html#professional-interests",
-    "href": "contact.html#professional-interests",
-    "title": "Contact",
+    "objectID": "index.html#gis-and-environmental-analysis",
+    "href": "index.html#gis-and-environmental-analysis",
+    "title": "James Moran",
     "section": "",
-    "text": "I am interested in conservation GIS, environmental monitoring, ecological restoration, forest resources, invasive species management, public works GIS, water resources, urban forestry, and applied environmental data analysis."
+    "text": "I organized field monitoring records and used R and GIS to map site visits, thrips detections, and biological control releases across Florida.\nOpen county release map Open site visits map Read the project\n\n\n\n\n\n\nChicago census-block map, regression figure, and scatterplot\n\n\nI combined census, green infrastructure, and environmental data to identify Chicago census blocks with high environmental risk and limited green infrastructure.\nView the Chicago analysis Open workflow diagram\n\n\n\nI used Python, ArcPy, GeoPandas, and Shapely to work with road networks, geodatabases, rasters, and GPS tracks. Explore 11 assignments with the concepts, tools, and code for each.\nExplore GIS programming assignments"
+  },
+  {
+    "objectID": "index.html#conservation-and-applied-research",
+    "href": "index.html#conservation-and-applied-research",
+    "title": "James Moran",
+    "section": "",
+    "text": "I supported USDA SARE research through soil and compost sampling, field plot maintenance, and outreach to Florida growers.\nRead about the soil health research\n\n\n\nI compared published case studies on invasive aquatic plants and synthesized how biological control fits into freshwater restoration.\nOpen research presentation (PDF) Read the research summary"
+  },
+  {
+    "objectID": "index.html#presentations",
+    "href": "index.html#presentations",
+    "title": "James Moran",
+    "section": "",
+    "text": "Slides and interactive presentations on Chicago green infrastructure, invasive plants, Florida water quality, and GIS.\nBrowse presentations"
+  },
+  {
+    "objectID": "index.html#papers",
+    "href": "index.html#papers",
+    "title": "James Moran",
+    "section": "",
+    "text": "Read my work on Chicago green infrastructure, butternut canker, tree health, and agricultural impacts on water quality.\nBrowse papers"
+  },
+  {
+    "objectID": "index.html#maps-and-outreach",
+    "href": "index.html#maps-and-outreach",
+    "title": "James Moran",
+    "section": "",
+    "text": "Explore my Chicago and Miami-Dade map series, invasive plant outreach materials, and field photos.\nBrowse maps and outreach"
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "James Moran",
+    "section": "",
+    "text": "Email · LinkedIn · GitHub"
+  },
+  {
+    "objectID": "papers.html",
+    "href": "papers.html",
+    "title": "Papers",
+    "section": "",
+    "text": "FNR 6615C · Spatial analysis paper\nCourse research on how green infrastructure, surface temperature, flood susceptibility, and income vary across Chicago. Includes the analysis workflow and figures.\nRead paper (PDF) View project\n\n\n\nFNR 6505 · Forest pathology literature review\nA review of butternut canker, its effects on native butternut populations, and approaches to monitoring and conservation.\nRead paper (PDF)\n\n\n\nFNR 6505 · Field report\nPhotographic observations of tree health in Gainesville, with field notes distinguishing signs, symptoms, and possible causes at tree and stand scales.\nRead field report (PDF)\n\n\n\nSWS 4233 · Course paper\nA course paper on pathways by which agricultural waste and runoff affect water quality, with discussion of management practices.\nRead paper (PDF)"
+  },
+  {
+    "objectID": "papers.html#green-infrastructure-planning-to-reduce-climate-and-socioeconomic-adversities-in-chicago",
+    "href": "papers.html#green-infrastructure-planning-to-reduce-climate-and-socioeconomic-adversities-in-chicago",
+    "title": "Papers",
+    "section": "",
+    "text": "FNR 6615C · Spatial analysis paper\nCourse research on how green infrastructure, surface temperature, flood susceptibility, and income vary across Chicago. Includes the analysis workflow and figures.\nRead paper (PDF) View project"
+  },
+  {
+    "objectID": "papers.html#butternut-canker",
+    "href": "papers.html#butternut-canker",
+    "title": "Papers",
+    "section": "",
+    "text": "FNR 6505 · Forest pathology literature review\nA review of butternut canker, its effects on native butternut populations, and approaches to monitoring and conservation.\nRead paper (PDF)"
+  },
+  {
+    "objectID": "papers.html#tree-health-field-assessment",
+    "href": "papers.html#tree-health-field-assessment",
+    "title": "Papers",
+    "section": "",
+    "text": "FNR 6505 · Field report\nPhotographic observations of tree health in Gainesville, with field notes distinguishing signs, symptoms, and possible causes at tree and stand scales.\nRead field report (PDF)"
+  },
+  {
+    "objectID": "papers.html#factory-farms-and-their-impact-on-water-quality",
+    "href": "papers.html#factory-farms-and-their-impact-on-water-quality",
+    "title": "Papers",
+    "section": "",
+    "text": "SWS 4233 · Course paper\nA course paper on pathways by which agricultural waste and runoff affect water quality, with discussion of management practices.\nRead paper (PDF)"
   },
   {
     "objectID": "projects/P2P.html",

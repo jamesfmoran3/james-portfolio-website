@@ -21,6 +21,14 @@ website:
         text: Home
       - href: projects/projects.qmd
         text: Projects
+      - text: Work Samples
+        menu:
+          - href: presentations.qmd
+            text: Presentations
+          - href: papers.qmd
+            text: Papers
+          - href: maps-outreach.qmd
+            text: Maps and Outreach
       - href: projects/resume.qmd
         text: Resume
       - href: about.qmd

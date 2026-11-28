@@ -4,6 +4,8 @@ I use GIS, R, and field monitoring data to study environmental change and commun
 
 [Résumé (PDF)](files/James-Moran-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/james-moran-/)
 
+[Live portfolio](https://jamesfmoran3.github.io/james-portfolio-website/) · [Presentations](https://jamesfmoran3.github.io/james-portfolio-website/presentations.html) · [Papers](https://jamesfmoran3.github.io/james-portfolio-website/papers.html) · [Maps and outreach](https://jamesfmoran3.github.io/james-portfolio-website/maps-outreach.html)
+
 ## Selected projects
 
 | Project | What I did | Skills |

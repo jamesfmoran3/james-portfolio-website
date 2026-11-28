@@ -1,0 +1,78 @@
+---
+title: "Presentations"
+toc: false
+---
+
+:::: {.portfolio-library}
+
+::: {.portfolio .portfolio-card .portfolio-library-item}
+## Green Infrastructure Planning in Chicago
+
+**FNR 6615C · Ecological Data Visualization**
+
+R figures connect the urban heat island effect, census-block green infrastructure, and socioeconomic vulnerability.
+
+[View presentation (PDF)](files/presentations/ecological-data-visualization.pdf){.portfolio-button} [View project](projects/chicago-gi.qmd){.portfolio-link}
+:::
+
+::: {.portfolio .portfolio-card .portfolio-library-item}
+## Green Infrastructure and Climate Susceptibility in Chicago
+
+**FNR 5405 · GIS presentation**
+
+A spatial analysis of green infrastructure distribution and climate susceptibility, with maps comparing proposed areas of priority.
+
+[View presentation (PDF)](files/presentations/chicago-climate-susceptibility.pdf){.portfolio-button}
+:::
+
+::: {.portfolio .portfolio-card .portfolio-library-item}
+## Biological Control and Eutrophication
+
+**FNR 5015 · Principles to Practice**
+
+A literature-based presentation on invasive aquatic plants, biological control, and freshwater restoration.
+
+[View presentation (PDF)](files/P2P.pdf){.portfolio-button} [Read the project summary](projects/P2P.qmd){.portfolio-link}
+:::
+
+::: {.portfolio .portfolio-card .portfolio-library-item}
+## Brazilian Peppertree Biological Control
+
+**Stakeholder presentation · UF Master Gardeners**
+
+A presentation for the UF Master Gardeners in Levy County on Brazilian peppertree biological control.
+
+[View public project maps](projects/brazilian-peppertree.qmd){.portfolio-button} [Original StoryMap (ArcGIS sign-in)](https://storymaps.arcgis.com/stories/f1fc2e1264cb4337bab525dafbcde8a1){.portfolio-link}
+:::
+
+::: {.portfolio .portfolio-card .portfolio-library-item}
+## COVID-19 and Elementary School Performance in Miami-Dade County
+
+**DCP 2001 · GIS presentation**
+
+A StoryMap and comparison of elementary school grades and student demographic indicators in 2019 and 2021.
+
+[View the map series](maps-outreach.qmd#miami-dade-county){.portfolio-button} [Open StoryMap](https://storymaps.arcgis.com/stories/cf82c330c0954dc1a355e297ee4107bc){.portfolio-link}
+:::
+
+::: {.portfolio .portfolio-card .portfolio-library-item}
+## Microplastics in Florida Marine Ecosystems
+
+**Biology research proposal · 2022**
+
+A research proposal on how severe weather and runoff may affect microplastic contamination in Florida marine environments. This copy contains the slides.
+
+[Download slides (PowerPoint)](files/presentations/florida-microplastics-research-proposal.pptx){.portfolio-button}
+:::
+
+::: {.portfolio .portfolio-card .portfolio-library-item}
+## Plants, Gardens, and San Francisco
+
+**Botanical photography and plant identification**
+
+A photographic presentation on plants observed in Golden Gate Park, including the Japanese Tea Garden and San Francisco Botanical Garden.
+
+[Download presentation (PowerPoint)](files/presentations/plants-gardens-san-francisco.pptx){.portfolio-button}
+:::
+
+::::

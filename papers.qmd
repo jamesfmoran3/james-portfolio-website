@@ -1,0 +1,48 @@
+---
+title: "Papers"
+toc: false
+---
+
+:::: {.portfolio-library}
+
+::: {.portfolio .portfolio-card .portfolio-library-item}
+## Green Infrastructure Planning to Reduce Climate and Socioeconomic Adversities in Chicago
+
+**FNR 6615C · Spatial analysis paper**
+
+Course research on how green infrastructure, surface temperature, flood susceptibility, and income vary across Chicago. Includes the analysis workflow and figures.
+
+[Read paper (PDF)](files/papers/chicago-green-infrastructure.pdf){.portfolio-button} [View project](projects/chicago-gi.qmd){.portfolio-link}
+:::
+
+::: {.portfolio .portfolio-card .portfolio-library-item}
+## Butternut Canker
+
+**FNR 6505 · Forest pathology literature review**
+
+A review of butternut canker, its effects on native butternut populations, and approaches to monitoring and conservation.
+
+[Read paper (PDF)](files/papers/butternut-canker.pdf){.portfolio-button}
+:::
+
+::: {.portfolio .portfolio-card .portfolio-library-item}
+## Tree Health Field Assessment
+
+**FNR 6505 · Field report**
+
+Photographic observations of tree health in Gainesville, with field notes distinguishing signs, symptoms, and possible causes at tree and stand scales.
+
+[Read field report (PDF)](files/papers/tree-health-field-assessment.pdf){.portfolio-button}
+:::
+
+::: {.portfolio .portfolio-card .portfolio-library-item}
+## Factory Farms and Their Impact on Water Quality
+
+**SWS 4233 · Course paper**
+
+A course paper on pathways by which agricultural waste and runoff affect water quality, with discussion of management practices.
+
+[Read paper (PDF)](files/papers/animal-agriculture-water-quality.pdf){.portfolio-button}
+:::
+
+::::

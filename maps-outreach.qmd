@@ -1,0 +1,120 @@
+---
+title: "Maps and Outreach"
+toc: true
+---
+
+Maps, field photos, and outreach materials from my earlier portfolio. Select an image to view it at full size.
+
+## Chicago Green Infrastructure
+
+These figures come from two stages of my Chicago green infrastructure work. The earlier map compares several environmental indicators, while the later figure pairs a census-block map with regression and flood susceptibility plots.
+
+::: {.archive-grid}
+
+[![Chicago green infrastructure and climate susceptibility maps](assets/portfolio-archive/chicago-climate-map.png){fig-alt="Chicago green infrastructure and climate susceptibility maps" loading=lazy}](assets/portfolio-archive/chicago-climate-map.png)
+
+[![Annotated Chicago green infrastructure analysis figure](assets/portfolio-archive/chicago-analysis.png){fig-alt="Annotated Chicago green infrastructure analysis figure" loading=lazy}](assets/portfolio-archive/chicago-analysis.png)
+
+:::
+
+[Read the Chicago project](projects/chicago-gi.qmd)
+
+## Miami-Dade County {#miami-dade-county}
+
+I mapped elementary school grades and student demographic indicators for 2019 and 2021. The paired maps show changes across years and provide geographic context for the StoryMap.
+
+### Elementary school grades
+
+::: {.archive-grid}
+
+[![2019 elementary school grades](assets/portfolio-archive/miami-grades-2019.png){fig-alt="2019 elementary school grades" loading=lazy}](assets/portfolio-archive/miami-grades-2019.png)
+
+[![2021 elementary school grades](assets/portfolio-archive/miami-grades-2021.png){fig-alt="2021 elementary school grades" loading=lazy}](assets/portfolio-archive/miami-grades-2021.png)
+
+:::
+
+### Student demographics
+
+::: {.archive-grid}
+
+[![2019 percentage of minority elementary school students](assets/portfolio-archive/miami-demographics-2019.png){fig-alt="2019 percentage of minority elementary school students" loading=lazy}](assets/portfolio-archive/miami-demographics-2019.png)
+
+[![2021 percentage of minority elementary school students](assets/portfolio-archive/miami-demographics-2021.png){fig-alt="2021 percentage of minority elementary school students" loading=lazy}](assets/portfolio-archive/miami-demographics-2021.png)
+
+:::
+
+### Economic disadvantage
+
+::: {.archive-grid}
+
+[![2019 percentage of economically disadvantaged elementary school students](assets/portfolio-archive/miami-economic-2019.png){fig-alt="2019 percentage of economically disadvantaged elementary school students" loading=lazy}](assets/portfolio-archive/miami-economic-2019.png)
+
+[![2021 percentage of economically disadvantaged elementary school students](assets/portfolio-archive/miami-economic-2021.png){fig-alt="2021 percentage of economically disadvantaged elementary school students" loading=lazy}](assets/portfolio-archive/miami-economic-2021.png)
+
+:::
+
+[Open the Miami-Dade StoryMap](https://storymaps.arcgis.com/stories/cf82c330c0954dc1a355e297ee4107bc)
+
+## Invasive Plant Outreach
+
+At a UF Center for Invasive Aquatic Plants outreach event, I spoke with visitors about invasive plant and insect management. A lab teammate and I built the hands-on thrips toss activity. I also worked with the biological control team and scientists on outreach materials.
+
+::: {.archive-grid}
+
+[![Division of Plant Industry outreach table at the UF event](assets/portfolio-archive/outreach-event.jpg){fig-alt="Division of Plant Industry outreach table at the UF event" loading=lazy}](assets/portfolio-archive/outreach-event.jpg)
+
+[![Brazilian peppertree thrips toss activity](assets/portfolio-archive/thrips-toss.jpg){fig-alt="Brazilian peppertree thrips toss activity" loading=lazy}](assets/portfolio-archive/thrips-toss.jpg)
+
+[![Close-up field photograph from my original portfolio](assets/portfolio-archive/notion-cover.jpg){fig-alt="Close-up field photograph from my original portfolio" loading=lazy}](assets/portfolio-archive/notion-cover.jpg)
+
+:::
+
+### Brochures and coloring pages
+
+::: {.archive-grid}
+
+[![Chinese tallowtree brochure front](assets/portfolio-archive/tallow-brochure-front.jpg){fig-alt="Chinese tallowtree brochure front" loading=lazy}](assets/portfolio-archive/tallow-brochure-front.jpg)
+
+[![Chinese tallowtree brochure back](assets/portfolio-archive/tallow-brochure-back.jpg){fig-alt="Chinese tallowtree brochure back" loading=lazy}](assets/portfolio-archive/tallow-brochure-back.jpg)
+
+[![Classical biological control infographic front](assets/portfolio-archive/biocontrol-infographic-front.jpg){fig-alt="Classical biological control infographic front" loading=lazy}](assets/portfolio-archive/biocontrol-infographic-front.jpg)
+
+[![Classical biological control infographic back](assets/portfolio-archive/biocontrol-infographic-back.jpg){fig-alt="Classical biological control infographic back" loading=lazy}](assets/portfolio-archive/biocontrol-infographic-back.jpg)
+
+[![Brazilian peppertree activity sheet](assets/portfolio-archive/peppertree-coloring.png){fig-alt="Brazilian peppertree activity sheet" loading=lazy}](assets/portfolio-archive/peppertree-coloring.png)
+
+[![Chinese tallowtree activity sheet](assets/portfolio-archive/tallow-coloring.png){fig-alt="Chinese tallowtree activity sheet" loading=lazy}](assets/portfolio-archive/tallow-coloring.png)
+
+:::
+
+## Outreach and Event Fliers
+
+Design samples for staff events and the Florida State Collection of Arthropods tour program.
+
+::: {.archive-grid}
+
+[![Valentine’s Day staff event flier](assets/portfolio-archive/valentines-flier.png){fig-alt="Valentine’s Day staff event flier" loading=lazy}](assets/portfolio-archive/valentines-flier.png)
+
+[![Mystery bingo staff event flier](assets/portfolio-archive/bingo-flier.png){fig-alt="Mystery bingo staff event flier" loading=lazy}](assets/portfolio-archive/bingo-flier.png)
+
+[![Florida State Collection of Arthropods tour flier](assets/portfolio-archive/arthropods-tour-flier.png){fig-alt="Florida State Collection of Arthropods tour flier" loading=lazy}](assets/portfolio-archive/arthropods-tour-flier.png)
+
+:::
+
+## Sustainable Agriculture Outreach
+
+I helped update the UF/IFAS USDA SARE project website and its educational materials. The topic images below are credited to the UF/IFAS project site.
+
+::: {.archive-grid}
+
+[![Cover crops](assets/portfolio-archive/sare-cover-crops.png){fig-alt="Cover crops" loading=lazy}](assets/portfolio-archive/sare-cover-crops.png)
+
+[![Cash crops](assets/portfolio-archive/sare-cash-crops.png){fig-alt="Cash crops" loading=lazy}](assets/portfolio-archive/sare-cash-crops.png)
+
+[![Community composting](assets/portfolio-archive/sare-community-composting.png){fig-alt="Community composting" loading=lazy}](assets/portfolio-archive/sare-community-composting.png)
+
+[![Composting 101](assets/portfolio-archive/sare-composting-101.png){fig-alt="Composting 101" loading=lazy}](assets/portfolio-archive/sare-composting-101.png)
+
+:::
+
+[Visit the UF/IFAS project](https://programs.ifas.ufl.edu/sare/about-us/) · [Read about my soil health work](projects/soil-health.qmd)

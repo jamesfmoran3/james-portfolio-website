@@ -62,6 +62,36 @@ I compared published case studies on invasive aquatic plants and synthesized how
 [Open research presentation (PDF)](files/P2P.pdf){.portfolio-button} [Read the research summary](projects/P2P.qmd){.portfolio-link}
 :::
 
+## Presentations
+
+::: {.portfolio-card}
+### Research Presentations and StoryMaps
+
+Slides and interactive presentations on Chicago green infrastructure, invasive plants, Florida water quality, and GIS.
+
+[Browse presentations](presentations.qmd){.portfolio-button}
+:::
+
+## Papers
+
+::: {.portfolio-card}
+### Course Papers and Field Reports
+
+Read my work on Chicago green infrastructure, butternut canker, tree health, and agricultural impacts on water quality.
+
+[Browse papers](papers.qmd){.portfolio-button}
+:::
+
+## Maps and Outreach
+
+::: {.portfolio-card}
+### Maps, Field Photos, and Outreach Materials
+
+Explore my Chicago and Miami-Dade map series, invasive plant outreach materials, and field photos.
+
+[Browse maps and outreach](maps-outreach.qmd){.portfolio-button}
+:::
+
 ## Contact
 
 [Email](mailto:james.f.moran3@gmail.com) · [LinkedIn](https://www.linkedin.com/in/james-moran-/) · [GitHub](https://github.com/jamesfmoran3)

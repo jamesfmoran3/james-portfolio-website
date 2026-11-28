@@ -83,3 +83,49 @@
   outline: 2px solid var(--portfolio-accent);
   outline-offset: 3px;
 }
+
+.portfolio-library {
+  max-width: 56rem;
+  margin-inline: auto;
+}
+
+.portfolio .portfolio-library-item,
+.portfolio-library .portfolio-library-item {
+  padding: clamp(1rem, 4vw, 1.5rem);
+}
+
+.portfolio-library .portfolio-library-item h2 {
+  margin-top: 0;
+}
+
+.archive-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 1rem;
+  max-width: 65rem;
+  margin-bottom: 1.5rem;
+}
+
+.archive-grid .quarto-figure {
+  display: grid;
+  align-content: start;
+  margin: 0;
+  padding: 0.75rem;
+  border: 1px solid #d6e0dc;
+  border-radius: 0.6rem;
+  background: #f7faf8;
+}
+
+.archive-grid .quarto-figure p {
+  margin-bottom: 0.5rem;
+}
+
+.archive-grid .quarto-figure img {
+  width: 100%;
+  height: min(55vw, 19rem);
+  object-fit: contain;
+}
+
+.archive-grid .quarto-figure figcaption {
+  color: #294a41;
+}
