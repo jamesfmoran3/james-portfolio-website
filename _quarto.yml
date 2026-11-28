@@ -29,13 +29,13 @@ website:
             text: Papers
           - href: maps-outreach.qmd
             text: Maps and Outreach
-      - href: projects/resume.qmd
-        text: Resume
       - href: about.qmd
         text: About
+    right:
+      - href: projects/resume.qmd
+        text: Résumé
       - href: contact.qmd
         text: Contact
-    right:
       - icon: linkedin
         href: https://www.linkedin.com/in/james-moran-/
         aria-label: LinkedIn

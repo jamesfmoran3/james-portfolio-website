@@ -1,7 +1,6 @@
 ---
 title: "James Moran"
 pagetitle: "GIS & Environmental Data Portfolio"
-navbar: false
 toc: false
 link-external-icon: false
 ---
