@@ -1,0 +1,83 @@
+---
+title: "Loops and Object-Oriented Foundations"
+subtitle: "GIS 6103 · Assignment 2"
+toc: true
+code-copy: true
+code-overflow: scroll
+---
+
+[All GIS programming assignments](index.qmd)
+
+I built a Python program that validates an integer and calculates its factorial two ways.
+
+## What I learned
+
+- I used a validation function and a sentinel value to keep asking until the input was an integer from 1 through 20.
+- I compared an accumulator in a `while` loop with one in a `for` loop and used their matching results as a check.
+- I practiced distinguishing a class initializer, methods, parameters, arguments, and instance attributes in the companion exercise.
+
+## Python tools
+
+`input`, `str.isdigit`, `int`, `range`, functions, conditional branches, and `while` and `for` loops.
+
+## Spatial analysis tools
+
+This exercise developed input validation and iteration in standalone Python before applying those patterns to GIS datasets.
+
+## Code
+
+[Download Python script](../../files/gis-programming/assignment-02.py){download=""}
+
+```python
+# Assignment 2: Loops
+# GIS 6103 9/3/26
+
+def stringCheck(s):
+    """Check whether the user's input is an integer from 1 through 20."""
+    if s.isdigit():
+        n = int(s)
+        if 1 <= n <= 20:
+            return n
+        else:
+            print("Invalid input. Please enter a number between 1 and 20.")
+    else:
+        print("Invalid input. Please enter a valid integer.")
+
+    return -1
+
+
+def whileLoop(n):
+    """Calculate n! using a while loop."""
+    fact = 1
+    i = n
+
+    while i > 1:
+        fact = fact * i
+        i = i - 1
+
+    return fact
+
+
+def forLoop(n):
+    """Calculate n! using a for loop."""
+    fact = 1
+
+    for i in range(1, n + 1):
+        fact = fact * i
+
+    return fact
+
+
+# main code
+n = -1
+
+while n == -1:
+    userInput = input("Please enter a number between 1 and 20: ")
+    n = stringCheck(userInput)
+
+whileResult = whileLoop(n)
+forResult = forLoop(n)
+
+print("Factorial of", n, "calculated using while loop:", whileResult)
+print("Factorial of", n, "calculated using for loop:", forResult)
+```

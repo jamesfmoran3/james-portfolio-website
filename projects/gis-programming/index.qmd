@@ -1,0 +1,50 @@
+---
+title: "GIS Programming Coursework"
+toc: false
+---
+
+In GIS 6103, I used Python to work with road networks, feature classes, raster scenarios, and GPS tracks. These pages describe what I learned and show the code behind each exercise.
+
+### [Assignment 1 · ArcGIS Pro Python Setup](assignment-01.qmd)
+
+I configured the ArcGIS Pro Python environment in VS Code and IDLE and verified it by running a supplied feature-selection script.
+
+### [Assignment 2 · Loops and Object-Oriented Foundations](assignment-02.qmd)
+
+I built a Python program that validates an integer and calculates its factorial two ways.
+
+### [Assignment 3 · Road Network Node Degree](assignment-03.qmd)
+
+I read a road-segment table and built a lookup that reports the number of segments connected to a selected node.
+
+### [Assignment 4 · Kernel Density and Raster Masking](assignment-04.qmd)
+
+I projected termite observation points, built a kernel density surface, and masked it to Miami’s boundary.
+
+### [Assignment 5 · Spatial Data Management and Inventory](assignment-05.qmd)
+
+I created a powerline feature class and wrote a script to inventory the spatial datasets in a Wilson, North Carolina workspace.
+
+### [Assignment 6 · ArcPy Cursors and Parcel Proximity](assignment-06.qmd)
+
+I used cursors to clean a parcel layer, query property attributes, and count parcel centroids near a school in Coral Gables.
+
+### [Assignment 7 · Polygon Geometry from GPS Points](assignment-07.qmd)
+
+I converted GPS vertices grouped by street block into polygon features, then reported their areas.
+
+### [Assignment 8 · Raster Inundation Scenarios](assignment-08.qmd)
+
+I combined three sea-level-rise rasters with three hurricane inundation rasters and measured the effect on residential cells across nine scenarios.
+
+### [Assignment 9 · Parameterized K-Means Script Tool](assignment-09.qmd)
+
+I built an ArcGIS Pro script tool that clusters selected San Francisco crime records by projected coordinates and summarizes the share of Sunday incidents within each cluster.
+
+### [Assignment 10 · U.S. Port Analysis in Jupyter](assignment-10.qmd)
+
+I built a Jupyter notebook that assigned shipping ports to U.S. states and classified each port by the closest river, lake, or coastline feature.
+
+### [Assignment 11 · GPS Track Analysis with GeoPandas and Shapely](assignment-11.qmd)
+
+I converted timestamped GPS measurements into a route and exported the route and activity statistics as a shapefile.

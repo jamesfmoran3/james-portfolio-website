@@ -1,0 +1,129 @@
+---
+title: "Polygon Geometry from GPS Points"
+subtitle: "GIS 6103 · Assignment 7"
+toc: true
+code-copy: true
+code-overflow: scroll
+---
+
+[All GIS programming assignments](index.qmd)
+
+I converted GPS vertices grouped by street block into polygon features, then reported their areas.
+
+## What I learned
+
+- I grouped point geometries by block ID and built one polygon from each block’s vertex array.
+- I inherited the point layer’s spatial reference and used all the supplied vertices in their read order.
+- I wrote the block ID alongside each geometry, then rounded the polygon area for reporting.
+
+## Python tools
+
+`pathlib.Path`, dictionaries, `.items()`, context managers, and `round`.
+
+## Spatial analysis tools
+
+ArcPy Describe, `SHAPE@`, `Array`, `Polygon`, a search cursor, an insert cursor, Create Feature Class, and Add Field.
+
+## Code
+
+The script expects `Landpolygons.gdb` and recreates its `Blockpolygons` output on reruns.
+
+[Download Python script](../../files/gis-programming/assignment-07.py){download=""}
+
+```python
+import arcpy
+from pathlib import Path
+
+
+#paths
+
+arcpy.env.overwriteOutput = True
+
+scriptDir = Path.cwd()
+dbDir = scriptDir / "Landpolygons.gdb"
+
+gps = dbDir / "GPS"
+outputFC = dbDir / "Blockpolygons"
+
+
+#delete existing outputs
+
+if arcpy.Exists(str(outputFC)):
+    arcpy.management.Delete(str(outputFC))
+
+
+#GPS spatial reference
+
+desc = arcpy.Describe(str(gps))
+spatialRef = desc.spatialReference
+
+
+#create polygons
+
+arcpy.management.CreateFeatureclass(
+    str(dbDir),
+    "Blockpolygons",
+    "POLYGON",
+    spatial_reference=spatialRef
+)
+
+
+#add BlockID
+
+arcpy.management.AddField(
+    str(outputFC),
+    "BlockID",
+    "TEXT"
+)
+
+
+#Group points by BlockID
+
+blocks = {}
+
+fields = ("SHAPE@", "Block")
+
+with arcpy.da.SearchCursor(
+    str(gps),
+    fields
+) as cursor:
+
+    for row in cursor:
+
+        pointGeometry = row[0]
+        blockID = row[1]
+
+        point = pointGeometry.firstPoint
+
+        if blockID not in blocks:
+            blocks[blockID] = arcpy.Array()
+
+        blocks[blockID].add(point)
+
+
+#insert polygons into output feature class
+
+fields = ("SHAPE@", "BlockID")
+
+with arcpy.da.InsertCursor(
+    str(outputFC),
+    fields
+) as cursor:
+
+    for blockID, pointArray in blocks.items():
+
+        polygon = arcpy.Polygon(
+            pointArray,
+            spatialRef
+        )
+
+        cursor.insertRow(
+            (polygon, blockID)
+        )
+
+        area = round(polygon.area)
+
+        print(
+            f"Area for polygon {blockID} is {area} sqm"
+        )
+```

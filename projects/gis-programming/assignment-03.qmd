@@ -1,0 +1,92 @@
+---
+title: "Road Network Node Degree"
+subtitle: "GIS 6103 · Assignment 3"
+toc: true
+code-copy: true
+code-overflow: scroll
+---
+
+[All GIS programming assignments](index.qmd)
+
+I read a road-segment table and built a lookup that reports the number of segments connected to a selected node.
+
+## What I learned
+
+- I represented a road network as edges with FROM and TO endpoints. Each segment contributes to the degree of both endpoints.
+- I used a dictionary to accumulate counts by node ID and handled missing IDs in an interactive lookup.
+- I resolved the input path relative to the script so the project could move as a folder.
+
+## Python tools
+
+`pathlib.Path`, `read_text`, `splitlines`, dictionaries, string splitting, and a sentinel-controlled input loop.
+
+## Spatial analysis tools
+
+Network topology and node degree calculated from a road-segment edge list.
+
+## Code
+
+The script expects `streets.txt` next to it, with the feature ID and endpoint IDs in comma-separated columns.
+
+[Download Python script](../../files/gis-programming/assignment-03.py){download=""}
+
+```python
+from pathlib import Path
+
+# Build a path to streets.txt relative to this Python script
+script_folder = Path(__file__).parent
+streets_file = script_folder / "streets.txt"
+
+# Dictionary: node ID (string) -> degree (integer)
+node_degree = {}
+
+# Read the text file and split it into individual lines
+lines = streets_file.read_text().splitlines()
+
+# The first line contains the column headings, so skip it
+roads_loaded = 0
+
+for line in lines[1:]:
+    if line.strip() == "":
+        continue
+
+    elements = line.split(",")
+
+    from_node = elements[1]
+    to_node = elements[2]
+
+    roads_loaded += 1
+
+    # Update the degree of the FROM-node
+    if from_node in node_degree:
+        node_degree[from_node] += 1
+    else:
+        node_degree[from_node] = 1
+
+    # Update the degree of the TO-node
+    if to_node in node_degree:
+        node_degree[to_node] += 1
+    else:
+        node_degree[to_node] = 1
+
+# Display information about the road network
+print("Roads loaded:", roads_loaded)
+print("Distinct nodes in the road network:", len(node_degree))
+print("List of all distinct node IDs:", list(node_degree.keys()))
+
+# Ask the user for node IDs until -1 is entered
+node_id = ""
+
+while node_id != "-1":
+    node_id = input("Enter a node ID to get its degree (Enter -1 to exit): ")
+
+    if node_id == "-1":
+        break
+
+    if node_id in node_degree:
+        print("Degree of node", node_id + ":", node_degree[node_id])
+    else:
+        print("Node", node_id, "not found.")
+
+print("Program finished")
+```

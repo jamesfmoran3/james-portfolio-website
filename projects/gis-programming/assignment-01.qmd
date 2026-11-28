@@ -1,0 +1,32 @@
+---
+title: "ArcGIS Pro Python Setup"
+subtitle: "GIS 6103 · Assignment 1"
+toc: true
+code-copy: true
+code-overflow: scroll
+---
+
+[All GIS programming assignments](index.qmd)
+
+I configured the ArcGIS Pro Python environment in VS Code and IDLE and verified it by running a supplied feature-selection script.
+
+## What I learned
+
+- I learned to select the ArcGIS Pro interpreter so an IDE could import ArcPy from the correct environment.
+- I compared how the same script runs in the VS Code terminal and the IDLE shell.
+
+## Python tools
+
+ArcGIS Pro’s `arcgispro-py3` interpreter, VS Code Python and Python Debugger extensions, and IDLE.
+
+## Spatial analysis tools
+
+The supplied ArcPy example selected streets within 500 meters of fire stations and reported the feature count using Select Layer By Location and Get Count.
+
+## Code
+
+The course supplied `FeatureSelection.py` and the input geodatabase. This was an environment setup exercise. The command below runs the course example from its extracted folder with the ArcGIS Pro interpreter active.
+
+```sh
+python FeatureSelection.py
+```

@@ -46,14 +46,224 @@
     "href": "projects/projects.html",
     "title": "Projects",
     "section": "",
-    "text": "RStudio maps and GIS workflows used to track biological control releases, damage sightings, and establishment patterns across Florida.\nSkills: R, GIS, ecological monitoring, spatial data cleaning, invasive species research\n\n\n\n\nSpatial and statistical analysis of green infrastructure, urban heat, flooding, and socioeconomic variables.\nSkills: ArcGIS Pro, R, regression, raster/vector analysis, environmental data visualization\n\n\n\n\nSustainable agriculture research involving soil health, compost samples, beneficial microorganisms, and grower outreach.\nSkills: soil science, agricultural data, field research, research communication\n\n\n\n\nSelected coursework and research examples using R and JMP for statistical analysis, visualization, and interpretation.\nSkills: R, JMP, ANOVA, regression, experimental design, model interpretation\n\n\n\n\nA review of invasive aquatic plants, biological control, and eutrophication management."
+    "text": "RStudio maps and GIS workflows used to track biological control releases, damage sightings, and establishment patterns across Florida.\nSkills: R, GIS, ecological monitoring, spatial data cleaning, invasive species research\n\n\n\n\nSpatial and statistical analysis of green infrastructure, urban heat, flooding, and socioeconomic variables.\nSkills: ArcGIS Pro, R, regression, raster/vector analysis, environmental data visualization\n\n\n\n\nSustainable agriculture research involving soil health, compost samples, beneficial microorganisms, and grower outreach.\nSkills: soil science, agricultural data, field research, research communication\n\n\n\n\nSelected coursework and research examples using R and JMP for statistical analysis, visualization, and interpretation.\nSkills: R, JMP, ANOVA, regression, experimental design, model interpretation\n\n\n\n\nA review of invasive aquatic plants, biological control, and eutrophication management.\n\n\n\n\nEleven GIS 6103 assignments covering Python fundamentals, ArcPy geoprocessing, raster analysis, Jupyter, GeoPandas, and Shapely."
   },
   {
     "objectID": "projects/projects.html#featured-projects",
     "href": "projects/projects.html#featured-projects",
     "title": "Projects",
     "section": "",
-    "text": "RStudio maps and GIS workflows used to track biological control releases, damage sightings, and establishment patterns across Florida.\nSkills: R, GIS, ecological monitoring, spatial data cleaning, invasive species research\n\n\n\n\nSpatial and statistical analysis of green infrastructure, urban heat, flooding, and socioeconomic variables.\nSkills: ArcGIS Pro, R, regression, raster/vector analysis, environmental data visualization\n\n\n\n\nSustainable agriculture research involving soil health, compost samples, beneficial microorganisms, and grower outreach.\nSkills: soil science, agricultural data, field research, research communication\n\n\n\n\nSelected coursework and research examples using R and JMP for statistical analysis, visualization, and interpretation.\nSkills: R, JMP, ANOVA, regression, experimental design, model interpretation\n\n\n\n\nA review of invasive aquatic plants, biological control, and eutrophication management."
+    "text": "RStudio maps and GIS workflows used to track biological control releases, damage sightings, and establishment patterns across Florida.\nSkills: R, GIS, ecological monitoring, spatial data cleaning, invasive species research\n\n\n\n\nSpatial and statistical analysis of green infrastructure, urban heat, flooding, and socioeconomic variables.\nSkills: ArcGIS Pro, R, regression, raster/vector analysis, environmental data visualization\n\n\n\n\nSustainable agriculture research involving soil health, compost samples, beneficial microorganisms, and grower outreach.\nSkills: soil science, agricultural data, field research, research communication\n\n\n\n\nSelected coursework and research examples using R and JMP for statistical analysis, visualization, and interpretation.\nSkills: R, JMP, ANOVA, regression, experimental design, model interpretation\n\n\n\n\nA review of invasive aquatic plants, biological control, and eutrophication management.\n\n\n\n\nEleven GIS 6103 assignments covering Python fundamentals, ArcPy geoprocessing, raster analysis, Jupyter, GeoPandas, and Shapely."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-11.html",
+    "href": "projects/gis-programming/assignment-11.html",
+    "title": "GPS Track Analysis with GeoPandas and Shapely",
+    "section": "",
+    "text": "All GIS programming assignments\nI converted timestamped GPS measurements into a route and exported the route and activity statistics as a shapefile."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-11.html#what-i-learned",
+    "href": "projects/gis-programming/assignment-11.html#what-i-learned",
+    "title": "GPS Track Analysis with GeoPandas and Shapely",
+    "section": "What I learned",
+    "text": "What I learned\n\nI parsed and sorted timestamps before connecting the GPS points, then checked coordinate bounds and minimum point count.\nI reprojected WGS 84 coordinates to UTM Zone 17N for length measurement and calculated distance, average speed, and average pace from elapsed time.\nI used a class to organize geometry, statistics, centroid, and export operations. I reported centroid coordinates in the original WGS 84 system."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-11.html#python-tools",
+    "href": "projects/gis-programming/assignment-11.html#python-tools",
+    "title": "GPS Track Analysis with GeoPandas and Shapely",
+    "section": "Python tools",
+    "text": "Python tools\ncsv.DictReader, datetime.strptime, pathlib.Path, sorting, and an ActivityHandler class."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-11.html#spatial-analysis-tools",
+    "href": "projects/gis-programming/assignment-11.html#spatial-analysis-tools",
+    "title": "GPS Track Analysis with GeoPandas and Shapely",
+    "section": "Spatial analysis tools",
+    "text": "Spatial analysis tools\nShapely LineString and centroid, GeoPandas GeoSeries.to_crs and GeoDataFrame.to_file, EPSG:4326 and EPSG:32617, and ESRI Shapefile export."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-11.html#code",
+    "href": "projects/gis-programming/assignment-11.html#code",
+    "title": "GPS Track Analysis with GeoPandas and Shapely",
+    "section": "Code",
+    "text": "Code\nThe script expects the course gps_track.csv beside it and writes activity.shp and its companion files to that folder.\nDownload Python script\nimport csv\nfrom datetime import datetime\nfrom pathlib import Path\n\nimport geopandas as gpd\nfrom shapely.geometry import LineString\n\n# Locate CSV\nwork_dir = Path(__file__).resolve().parent\ncsv_path = work_dir / \"gps_track.csv\"\n\nprint(\"CSV location:\", csv_path)\nprint(\"CSV exists:\", csv_path.exists())\n\n#create activity handler class\nclass ActivityHandler:\n    def __init__(self):\n        self.input_crs = \"EPSG:4326\"\n        self.measurement_crs = \"EPSG:32617\"\n\n    def build_path(self, points):\n        #require at least two valid long/lat pairs.\n        if len(points) &lt; 2:\n            raise ValueError(\"The path requires at least two valid points.\")\n\n        for longitude, latitude in points:\n            if not (-180 &lt;= longitude &lt;= 180 and -90 &lt;= latitude &lt;= 90):\n                raise ValueError(\"Invalid longitude or latitude.\")\n\n        #connect the coordinates in their supplied order\n        line = LineString(points)\n\n        print(\"Points used to build the path:\", len(points))\n        return line\n    def calculate_stats(self, line, start_time, end_time):\n        # Calculate total elapsed time, including any pauses.\n        elapsed_seconds = (end_time - start_time).total_seconds()\n\n        if elapsed_seconds &lt;= 0:\n            raise ValueError(\"Elapsed time must be greater than zero.\")\n\n        elapsed_hours = elapsed_seconds / 3600\n        elapsed_minutes = elapsed_seconds / 60\n\n        # transform WGS84 coordinates to UTM\n        line_geoseries = gpd.GeoSeries([line], crs=self.input_crs)\n        projected_line = line_geoseries.to_crs(self.measurement_crs)\n\n        #convert meters to miles.\n        distance_miles = projected_line.length.iloc[0] / 1609.344\n\n        if distance_miles &lt;= 0:\n            raise ValueError(\"Distance must be greater than zero.\")\n\n        average_speed = distance_miles / elapsed_hours\n        average_pace = elapsed_minutes / distance_miles\n\n        stats = {\n            \"dist_mi\": distance_miles,\n            \"avg_mph\": average_speed,\n            \"pace_min\": average_pace\n        }\n\n        print(f\"Elapsed time: {elapsed_minutes:.2f} minutes\")\n        print(f\"Distance: {distance_miles:.3f} miles\")\n        print(f\"Average speed: {average_speed:.3f} miles/hour\")\n        print(f\"Average pace: {average_pace:.3f} minutes/mile\")\n\n        return stats\n    def get_centroid(self, geometry):\n        if geometry.is_empty:\n            raise ValueError(\"Cannot calculate the centroid of empty geometry.\")\n\n        centroid = geometry.centroid\n\n        print(\"Centroid coordinate system: WGS84 (EPSG:4326)\")\n        print(f\"Centroid longitude: {centroid.x:.6f}\")\n        print(f\"Centroid latitude: {centroid.y:.6f}\")\n\n        return centroid\n    def export_activity(self, path, stats):\n        # Create one row containing the statistics and route geometry.\n        activity = gpd.GeoDataFrame(\n            [stats],\n            geometry=[path],\n            crs=self.input_crs\n        )\n\n        #save to same directory as the script\n        output_path = work_dir / \"activity.shp\"\n\n        activity.to_file(\n            output_path,\n            driver=\"ESRI Shapefile\",\n            index=False\n        )\n\n        print(\"Shapefile saved to:\", output_path)\n        print(activity[[\"dist_mi\", \"avg_mph\", \"pace_min\"]])\n\n        return activity\n\nif __name__ == \"__main__\":\n#read timestamps and coordinates\n    records = []\n\n    with csv_path.open(newline=\"\", encoding=\"utf-8-sig\") as csv_file:\n        reader = csv.DictReader(csv_file)\n\n        for row in reader:\n            timestamp = datetime.strptime(\n                row[\"time\"],\n                \"%Y/%m/%d %H:%M:%S.%f\"\n            )\n\n            longitude = float(row[\"longitude\"])\n            latitude = float(row[\"latitude\"])\n\n            records.append((timestamp, (longitude, latitude)))\n\n    # Sort chronologically \n    records.sort(key=lambda record: record[0])\n\n    # Create lists of coordinates and timestamps\n    coordinate_list = [record[1] for record in records]\n    timestamps = [record[0] for record in records]\n\n    print(\"Number of GPS records:\", len(records))\n    print(\"Start time:\", timestamps[0])\n    print(\"End time:\", timestamps[-1])\n    print(\"First coordinate:\", coordinate_list[0])\n\n    # Create an instance of the class\n    handler = ActivityHandler()\n\n    # Build the route using the sorted coordinates\n    activity_path = handler.build_path(coordinate_list)\n\n    print(\"Geometry type:\", activity_path.geom_type)\n    print(\"Geometry is valid:\", activity_path.is_valid)\n\n    # Calculate statistics using the first and last recorded times\n    activity_stats = handler.calculate_stats(\n        activity_path,\n        timestamps[0],\n        timestamps[-1]\n    )\n\n    # Find the centroid of the original WGS84 route\n    activity_centroid = handler.get_centroid(activity_path)\n\n    print(\"Centroid geometry type:\", activity_centroid.geom_type)\n\n    # Export the route and its statistics\n    activity_gdf = handler.export_activity(\n        activity_path,\n        activity_stats\n    )"
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-09.html",
+    "href": "projects/gis-programming/assignment-09.html",
+    "title": "Parameterized K-Means Script Tool",
+    "section": "",
+    "text": "All GIS programming assignments\nI built an ArcGIS Pro script tool that clusters selected San Francisco crime records by projected coordinates and summarizes the share of Sunday incidents within each cluster."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-09.html#what-i-learned",
+    "href": "projects/gis-programming/assignment-09.html#what-i-learned",
+    "title": "Parameterized K-Means Script Tool",
+    "section": "What I learned",
+    "text": "What I learned\n\nI exposed the input layer, crime category, and cluster count as tool parameters and checked the feasible cluster range against the selected feature count.\nI used projected x/y coordinates as K-means input and joined the weekday back using the original feature IDs.\nI calculated the Sunday percentage within each cluster and reported it in the geoprocessing messages. Random seeds can change the clusters between runs."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-09.html#python-tools",
+    "href": "projects/gis-programming/assignment-09.html#python-tools",
+    "title": "Parameterized K-Means Script Tool",
+    "section": "Python tools",
+    "text": "Python tools\npathlib.Path, sys.exit, parameter parsing, SQL string construction, loops, and formatted messages."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-09.html#spatial-analysis-tools",
+    "href": "projects/gis-programming/assignment-09.html#spatial-analysis-tools",
+    "title": "Parameterized K-Means Script Tool",
+    "section": "Spatial analysis tools",
+    "text": "Spatial analysis tools\nGetParameterAsText, Select Layer By Attribute, Get Count, Multivariate Clustering with K-means, Make Feature Layer, Join Field, and arcpy.da.SearchCursor."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-09.html#code",
+    "href": "projects/gis-programming/assignment-09.html#code",
+    "title": "Parameterized K-Means Script Tool",
+    "section": "Code",
+    "text": "Code\nThe script can be launched from an ArcGIS Pro script tool configured with the three inputs, or run with the defaults shown in the code against Crimes.gdb.\nDownload Python script\n###INSTRUCTIONS - MAKING A CLUSTER SCRIPT TOOL FOR AGP---------------------------------------\n#Choose one crime category\n#        ↓\n#Select only those crime points\n#        ↓\n#Check whether cluster number is valid\n#        ↓\n#K-means cluster points using X_pr and Y_pr\n#        ↓\n#Create SF_Crimes_KMeans\n#        ↓\n#Join DayOfWeek back onto clustered output\n#        ↓\n#Loop through each cluster\n#        ↓\n#Count Sunday crimes\n#        ↓\n#Report % Sunday crime for each cluster\n\n#Code starts here:\n\n### ASSIGNMENT 9 - CRIME CLUSTER SCRIPT TOOL --------------------------------------------\n\n#imports\nimport arcpy\nimport sys\nfrom pathlib import Path\n\n\n#paths\n\narcpy.env.overwriteOutput = True\n\n# Use the location of this .py file instead of the current terminal directory.\n# This is more reliable when the script is launched from an ArcGIS Pro Script Tool.\nscriptDir = Path(__file__).resolve().parent\ndbDir = scriptDir / \"Crimes.gdb\"\n\narcpy.env.workspace = str(dbDir)\n\n\n# ---------------------------------------------------------------------------------------\n# READ SCRIPT TOOL PARAMETERS\n# Parameter 0 = Input Features\n# Parameter 1 = Crime Category\n# Parameter 2 = Number of Clusters\n# ---------------------------------------------------------------------------------------\n\n# read parameters\nparam0 = arcpy.GetParameterAsText(0)\nparam1 = arcpy.GetParameterAsText(1)\nparam2 = arcpy.GetParameterAsText(2)\n\n# if parameters, use them, if blank, run in vscode\nrunning_as_tool = bool(param0 or param1 or param2)\n\nif running_as_tool:\n    inputFC = param0\n    crimeCategory = param1\n\n    if param2 == \"\":\n        arcpy.AddError(\"Number of Clusters is required.\")\n        sys.exit()\n\n    nrCluster = int(param2)\n\nelse:\n    # Development/test values used only when running this .py file directly\n    inputFC = \"SF_Crimes\"\n    crimeCategory = \"ROBBERY\"\n    nrCluster = 7\n\n    print(\"Running in VS Code test mode:\")\n    print(f\"Input Features: {inputFC}\")\n    print(f\"Crime Category: {crimeCategory}\")\n    print(f\"Number of Clusters: {nrCluster}\")\n\n\n# Get information \n# catalogPath points to th source feature class.\ninputDesc = arcpy.Describe(inputFC)\noriginalFC = inputDesc.catalogPath\ninputName = inputDesc.baseName\n\n\n#select the crime category\n\nsqlQuery = f\"Category = '{crimeCategory}'\"\n\nselCrimes = arcpy.management.SelectLayerByAttribute(\n    inputFC,\n    \"NEW_SELECTION\",\n    sqlQuery\n).getOutput(0)\n\n\n#count crimes and validate # of clusters\n\nfcount = arcpy.management.GetCount(selCrimes)\nn = int(fcount.getOutput(0))\n\n# Stop if the selected category has no records.\nif n == 0:\n    arcpy.AddError(\n        f\"No crime records were found for category: {crimeCategory}\"\n    )\n    sys.exit()\n\n# Assignment rule: maximum clusters = number of selected crimes - 1\nmaxClusters = n - 1\n\nif nrCluster &lt; 2 or nrCluster &gt; maxClusters:\n\n    arcpy.AddError(\n        f\"The number of clusters needs to be between 2 and {maxClusters}\"\n    )\n\n    sys.exit()\n\n\n#k means fields\n\nxf = \"X_pr\"\nyf = \"Y_pr\"\n\nanalysisFields = [xf, yf]\n\n\n#output feature class name\n\noutName = inputName + \"_KMeans\"\noutFC = dbDir / outName\n\n\n#run k means clustering\n\nkmResult = arcpy.stats.MultivariateClustering(\n    selCrimes,\n    str(outFC),\n    analysisFields,\n    \"K_MEANS\",\n    \"RANDOM_SEED_LOCATIONS\",\n    None,\n    nrCluster\n)\n\n\n#create feature layer from k means output\n\nkmLayer = arcpy.management.MakeFeatureLayer(\n    kmResult.getOutput(0),\n    \"kmLayer\"\n).getOutput(0)\n\n\n#join day of week back onto the clustered output so we can analyze it\n\narcpy.management.JoinField(\n    kmLayer,\n    \"SOURCE_ID\",\n    originalFC,\n    \"OBJECTID\",\n    [\"DayOfWeek\"]\n)\n\n\n#loop through each cluster and count the number of Sunday crimes\n\nfor c in range(1, nrCluster + 1):\n\n    # Select the current cluster.\n    sqlwhere = f'\"CLUSTER_ID\" = {c}'\n\n    selCluster = arcpy.management.SelectLayerByAttribute(\n        kmLayer,\n        \"NEW_SELECTION\",\n        sqlwhere\n    ).getOutput(0)\n\n    # Count all crimes in this cluster.\n    clusterTotal = int(\n        arcpy.management.GetCount(selCluster).getOutput(0)\n    )\n\n    sundayCount = 0\n\n    # Count records where DayOfWeek is Sunday.\n    with arcpy.da.SearchCursor(\n        selCluster,\n        [\"DayOfWeek\"]\n    ) as cursor:\n\n        for row in cursor:\n\n            if row[0] == \"Sunday\":\n                sundayCount += 1\n\n    # Avoid division by zero, although normally every generated cluster\n    # should contain at least one feature.\n    if clusterTotal &gt; 0:\n\n        percentage = (\n            sundayCount / clusterTotal\n        ) * 100\n\n        message = (\n            f\"Cluster {c} has {percentage:.1f} % of \"\n            f\"{crimeCategory} crimes on Sunday\"\n        )\n\n        if running_as_tool:\n            arcpy.AddMessage(message)\n        else:\n            print(message)\n\n\n#final message\n\nfinal_message = (\n    f\"Crime clustering completed: {nrCluster} clusters created for {crimeCategory}.\"\n)\n\nif running_as_tool:\n    arcpy.AddMessage(final_message)\nelse:\n    print(final_message)"
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-07.html",
+    "href": "projects/gis-programming/assignment-07.html",
+    "title": "Polygon Geometry from GPS Points",
+    "section": "",
+    "text": "All GIS programming assignments\nI converted GPS vertices grouped by street block into polygon features, then reported their areas."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-07.html#what-i-learned",
+    "href": "projects/gis-programming/assignment-07.html#what-i-learned",
+    "title": "Polygon Geometry from GPS Points",
+    "section": "What I learned",
+    "text": "What I learned\n\nI grouped point geometries by block ID and built one polygon from each block’s vertex array.\nI inherited the point layer’s spatial reference and used all the supplied vertices in their read order.\nI wrote the block ID alongside each geometry, then rounded the polygon area for reporting."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-07.html#python-tools",
+    "href": "projects/gis-programming/assignment-07.html#python-tools",
+    "title": "Polygon Geometry from GPS Points",
+    "section": "Python tools",
+    "text": "Python tools\npathlib.Path, dictionaries, .items(), context managers, and round."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-07.html#spatial-analysis-tools",
+    "href": "projects/gis-programming/assignment-07.html#spatial-analysis-tools",
+    "title": "Polygon Geometry from GPS Points",
+    "section": "Spatial analysis tools",
+    "text": "Spatial analysis tools\nArcPy Describe, SHAPE@, Array, Polygon, a search cursor, an insert cursor, Create Feature Class, and Add Field."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-07.html#code",
+    "href": "projects/gis-programming/assignment-07.html#code",
+    "title": "Polygon Geometry from GPS Points",
+    "section": "Code",
+    "text": "Code\nThe script expects Landpolygons.gdb and recreates its Blockpolygons output on reruns.\nDownload Python script\nimport arcpy\nfrom pathlib import Path\n\n\n#paths\n\narcpy.env.overwriteOutput = True\n\nscriptDir = Path.cwd()\ndbDir = scriptDir / \"Landpolygons.gdb\"\n\ngps = dbDir / \"GPS\"\noutputFC = dbDir / \"Blockpolygons\"\n\n\n#delete existing outputs\n\nif arcpy.Exists(str(outputFC)):\n    arcpy.management.Delete(str(outputFC))\n\n\n#GPS spatial reference\n\ndesc = arcpy.Describe(str(gps))\nspatialRef = desc.spatialReference\n\n\n#create polygons\n\narcpy.management.CreateFeatureclass(\n    str(dbDir),\n    \"Blockpolygons\",\n    \"POLYGON\",\n    spatial_reference=spatialRef\n)\n\n\n#add BlockID\n\narcpy.management.AddField(\n    str(outputFC),\n    \"BlockID\",\n    \"TEXT\"\n)\n\n\n#Group points by BlockID\n\nblocks = {}\n\nfields = (\"SHAPE@\", \"Block\")\n\nwith arcpy.da.SearchCursor(\n    str(gps),\n    fields\n) as cursor:\n\n    for row in cursor:\n\n        pointGeometry = row[0]\n        blockID = row[1]\n\n        point = pointGeometry.firstPoint\n\n        if blockID not in blocks:\n            blocks[blockID] = arcpy.Array()\n\n        blocks[blockID].add(point)\n\n\n#insert polygons into output feature class\n\nfields = (\"SHAPE@\", \"BlockID\")\n\nwith arcpy.da.InsertCursor(\n    str(outputFC),\n    fields\n) as cursor:\n\n    for blockID, pointArray in blocks.items():\n\n        polygon = arcpy.Polygon(\n            pointArray,\n            spatialRef\n        )\n\n        cursor.insertRow(\n            (polygon, blockID)\n        )\n\n        area = round(polygon.area)\n\n        print(\n            f\"Area for polygon {blockID} is {area} sqm\"\n        )"
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-05.html",
+    "href": "projects/gis-programming/assignment-05.html",
+    "title": "Spatial Data Management and Inventory",
+    "section": "",
+    "text": "All GIS programming assignments\nI created a powerline feature class and wrote a script to inventory the spatial datasets in a Wilson, North Carolina workspace."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-05.html#what-i-learned",
+    "href": "projects/gis-programming/assignment-05.html#what-i-learned",
+    "title": "Spatial Data Management and Inventory",
+    "section": "What I learned",
+    "text": "What I learned\n\nI inherited a spatial reference from an existing county layer when creating the polyline schema.\nI distinguished points, polylines, polygons, raster datasets, standalone tables, and shapefiles while walking nested workspaces.\nI excluded shapefile sidecar tables from the standalone table count and inspected coordinate systems for root-level polyline feature classes."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-05.html#python-tools",
+    "href": "projects/gis-programming/assignment-05.html#python-tools",
+    "title": "Spatial Data Management and Inventory",
+    "section": "Python tools",
+    "text": "Python tools\npathlib.Path, conditional checks, nested loops, counters, and ArcPy Describe dictionaries and objects."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-05.html#spatial-analysis-tools",
+    "href": "projects/gis-programming/assignment-05.html#spatial-analysis-tools",
+    "title": "Spatial Data Management and Inventory",
+    "section": "Spatial analysis tools",
+    "text": "Spatial analysis tools\narcpy.da.Describe, arcpy.da.Walk, arcpy.ListFeatureClasses, and Create Feature Class."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-05.html#code",
+    "href": "projects/gis-programming/assignment-05.html#code",
+    "title": "Spatial Data Management and Inventory",
+    "section": "Code",
+    "text": "Code\nThe script expects the Wilson_NC course workspace and recreates the Powerlines output on reruns.\nDownload Python script\nimport arcpy\nfrom pathlib import Path\n\n# Assignment 5: Spatial Data Management\n# GIS 6103 - Fall 2026\n# ------------------------------------------------------------\n\n# Allow outputs to be overwritten while testing/rerunning.\narcpy.env.overwriteOutput = True\n\n\n# 1. Set up relative paths\n\n\n# The assignment expects the script to be run from the directory\n# that contains both this .py file and the Wilson_NC folder.\nscriptDir = Path.cwd()\nWilsonDir = scriptDir / \"Wilson_NC\"\nWilsonGDB = WilsonDir / \"Wilson_NC.gdb\"\n\nif not WilsonDir.exists():\n    raise FileNotFoundError(\n        f\"Could not find the Wilson_NC folder in the current working directory:\\n{scriptDir}\"\n    )\n\nif not WilsonGDB.exists():\n    raise FileNotFoundError(\n        f\"Could not find Wilson_NC.gdb here:\\n{WilsonGDB}\"\n    )\n\n\n# 2. Create Powerlines polyline feature class\n#    using County's spatial reference programmatically\n\n\ncounty = WilsonGDB / \"County\"\npowerlines = WilsonGDB / \"Powerlines\"\n\n# arcpy.da.Describe() returns dataset properties in dictionary form.\ncounty_desc = arcpy.da.Describe(str(county))\ncounty_sr = county_desc[\"spatialReference\"]\n\n# Delete Powerlines if it already exists so the script can be rerun.\nif arcpy.Exists(str(powerlines)):\n    arcpy.management.Delete(str(powerlines))\n\narcpy.management.CreateFeatureclass(\n    out_path=str(WilsonGDB),\n    out_name=\"Powerlines\",\n    geometry_type=\"POLYLINE\",\n    spatial_reference=county_sr\n)\n\n\n# 3. Traverse Wilson_NC with arcpy.da.Walk()\n#    and count requested dataset types\n\npoint_count = 0\npolyline_count = 0\npolygon_count = 0\nraster_count = 0\ntable_count = 0\nshapefile_count = 0\n\nwalk = arcpy.da.Walk(\n    str(WilsonDir),\n    topdown=True,\n    datatype=[\"FeatureClass\", \"Table\", \"RasterDataset\"]\n)\n\nfor dirpath, dirnames, filenames in walk:\n    for filename in filenames:\n\n        full_path = Path(dirpath) / filename\n        desc = arcpy.Describe(str(full_path))\n\n        # Count feature classes by geometry.\n        # This includes both geodatabase feature classes and shapefiles.\n        if desc.dataType in [\"FeatureClass\", \"ShapeFile\"]:\n            if desc.shapeType == \"Point\":\n                point_count += 1\n            elif desc.shapeType == \"Polyline\":\n                polyline_count += 1\n            elif desc.shapeType == \"Polygon\":\n                polygon_count += 1\n\n        # Count shapefiles separately.\n        if full_path.suffix.lower() == \".shp\":\n            shapefile_count += 1\n\n        # Count raster datasets.\n        if desc.dataType == \"RasterDataset\":\n            raster_count += 1\n\n        # Count standalone tables, but do not count a .dbf that belongs\n        # to a shapefile with the same base name.\n        if desc.dataType == \"Table\":\n            if full_path.suffix.lower() == \".dbf\":\n                matching_shp = full_path.with_suffix(\".shp\")\n                if matching_shp.exists():\n                    continue\n\n            table_count += 1\n\n# Print requested totals.\nprint(\"Content of Wilson_NC folder:\")\nprint(f\"Point feature classes: {point_count}\")\nprint(f\"Polyline feature classes: {polyline_count}\")\nprint(f\"Polygon feature classes: {polygon_count}\")\nprint(f\"Raster datasets: {raster_count}\")\nprint(f\"Tables: {table_count}\")\nprint(f\"Shapefiles: {shapefile_count}\")\n\n# 4. List standalone polyline feature classes in Wilson_NC.gdb\n#    and print each spatial reference\n\n# Setting the workspace to the ROOT of the geodatabase means\n# ListFeatureClasses() will list the standalone feature classes \n# Feature classes inside the Water feature dataset excluded.\narcpy.env.workspace = str(WilsonGDB)\n\nline_feature_classes = arcpy.ListFeatureClasses(feature_type=\"Polyline\")\n\nprint()\nprint(\"Standalone polyline feature classes in gdb:\")\n\nfor feature_class in line_feature_classes:\n    fc_desc = arcpy.Describe(feature_class)\n    print(f\"{feature_class}: {fc_desc.spatialReference.name}\")"
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-03.html",
+    "href": "projects/gis-programming/assignment-03.html",
+    "title": "Road Network Node Degree",
+    "section": "",
+    "text": "All GIS programming assignments\nI read a road-segment table and built a lookup that reports the number of segments connected to a selected node."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-03.html#what-i-learned",
+    "href": "projects/gis-programming/assignment-03.html#what-i-learned",
+    "title": "Road Network Node Degree",
+    "section": "What I learned",
+    "text": "What I learned\n\nI represented a road network as edges with FROM and TO endpoints. Each segment contributes to the degree of both endpoints.\nI used a dictionary to accumulate counts by node ID and handled missing IDs in an interactive lookup.\nI resolved the input path relative to the script so the project could move as a folder."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-03.html#python-tools",
+    "href": "projects/gis-programming/assignment-03.html#python-tools",
+    "title": "Road Network Node Degree",
+    "section": "Python tools",
+    "text": "Python tools\npathlib.Path, read_text, splitlines, dictionaries, string splitting, and a sentinel-controlled input loop."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-03.html#spatial-analysis-tools",
+    "href": "projects/gis-programming/assignment-03.html#spatial-analysis-tools",
+    "title": "Road Network Node Degree",
+    "section": "Spatial analysis tools",
+    "text": "Spatial analysis tools\nNetwork topology and node degree calculated from a road-segment edge list."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-03.html#code",
+    "href": "projects/gis-programming/assignment-03.html#code",
+    "title": "Road Network Node Degree",
+    "section": "Code",
+    "text": "Code\nThe script expects streets.txt next to it, with the feature ID and endpoint IDs in comma-separated columns.\nDownload Python script\nfrom pathlib import Path\n\n# Build a path to streets.txt relative to this Python script\nscript_folder = Path(__file__).parent\nstreets_file = script_folder / \"streets.txt\"\n\n# Dictionary: node ID (string) -&gt; degree (integer)\nnode_degree = {}\n\n# Read the text file and split it into individual lines\nlines = streets_file.read_text().splitlines()\n\n# The first line contains the column headings, so skip it\nroads_loaded = 0\n\nfor line in lines[1:]:\n    if line.strip() == \"\":\n        continue\n\n    elements = line.split(\",\")\n\n    from_node = elements[1]\n    to_node = elements[2]\n\n    roads_loaded += 1\n\n    # Update the degree of the FROM-node\n    if from_node in node_degree:\n        node_degree[from_node] += 1\n    else:\n        node_degree[from_node] = 1\n\n    # Update the degree of the TO-node\n    if to_node in node_degree:\n        node_degree[to_node] += 1\n    else:\n        node_degree[to_node] = 1\n\n# Display information about the road network\nprint(\"Roads loaded:\", roads_loaded)\nprint(\"Distinct nodes in the road network:\", len(node_degree))\nprint(\"List of all distinct node IDs:\", list(node_degree.keys()))\n\n# Ask the user for node IDs until -1 is entered\nnode_id = \"\"\n\nwhile node_id != \"-1\":\n    node_id = input(\"Enter a node ID to get its degree (Enter -1 to exit): \")\n\n    if node_id == \"-1\":\n        break\n\n    if node_id in node_degree:\n        print(\"Degree of node\", node_id + \":\", node_degree[node_id])\n    else:\n        print(\"Node\", node_id, \"not found.\")\n\nprint(\"Program finished\")"
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-01.html",
+    "href": "projects/gis-programming/assignment-01.html",
+    "title": "ArcGIS Pro Python Setup",
+    "section": "",
+    "text": "All GIS programming assignments\nI configured the ArcGIS Pro Python environment in VS Code and IDLE and verified it by running a supplied feature-selection script."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-01.html#what-i-learned",
+    "href": "projects/gis-programming/assignment-01.html#what-i-learned",
+    "title": "ArcGIS Pro Python Setup",
+    "section": "What I learned",
+    "text": "What I learned\n\nI learned to select the ArcGIS Pro interpreter so an IDE could import ArcPy from the correct environment.\nI compared how the same script runs in the VS Code terminal and the IDLE shell."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-01.html#python-tools",
+    "href": "projects/gis-programming/assignment-01.html#python-tools",
+    "title": "ArcGIS Pro Python Setup",
+    "section": "Python tools",
+    "text": "Python tools\nArcGIS Pro’s arcgispro-py3 interpreter, VS Code Python and Python Debugger extensions, and IDLE."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-01.html#spatial-analysis-tools",
+    "href": "projects/gis-programming/assignment-01.html#spatial-analysis-tools",
+    "title": "ArcGIS Pro Python Setup",
+    "section": "Spatial analysis tools",
+    "text": "Spatial analysis tools\nThe supplied ArcPy example selected streets within 500 meters of fire stations and reported the feature count using Select Layer By Location and Get Count."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-01.html#code",
+    "href": "projects/gis-programming/assignment-01.html#code",
+    "title": "ArcGIS Pro Python Setup",
+    "section": "Code",
+    "text": "Code\nThe course supplied FeatureSelection.py and the input geodatabase. This was an environment setup exercise. The command below runs the course example from its extracted folder with the ArcGIS Pro interpreter active.\npython FeatureSelection.py"
   },
   {
     "objectID": "projects/brazilian-peppertree.html",
@@ -123,14 +333,14 @@
     "href": "index.html",
     "title": "James Moran",
     "section": "",
-    "text": "GIS · R · Environmental Data Analysis · Conservation Research\nI am a graduate student in Forest Resources and Conservation at the University of Florida. I use spatial analysis, applied statistics, and ecological monitoring data to study environmental change and share the results through maps, figures, and research presentations.\nView résumé (PDF) About me LinkedIn\n\n\n\n\n\nI organized field monitoring records and used R and GIS to map site visits, thrips detections, and biological control releases across Florida.\nOpen county release map Open site visits map Read the project\n\n\n\n\n\n\nChicago census-block map, regression figure, and scatterplot\n\n\nI combined census, green infrastructure, and environmental data to identify Chicago census blocks with high environmental risk and limited green infrastructure.\nView the Chicago analysis Open workflow diagram\n\n\n\n\n\n\nI supported USDA SARE research through soil and compost sampling, field plot maintenance, and outreach to Florida growers.\nRead about the soil health research\n\n\n\nI compared published case studies on invasive aquatic plants and synthesized how biological control fits into freshwater restoration.\nOpen research presentation (PDF) Read the research summary\n\n\n\n\nEmail · LinkedIn · GitHub"
+    "text": "GIS · R · Environmental Data Analysis · Conservation Research\nI am a graduate student in Forest Resources and Conservation at the University of Florida. I use spatial analysis, applied statistics, and ecological monitoring data to study environmental change and share the results through maps, figures, and research presentations.\nView résumé (PDF) About me LinkedIn\n\n\n\n\n\nI organized field monitoring records and used R and GIS to map site visits, thrips detections, and biological control releases across Florida.\nOpen county release map Open site visits map Read the project\n\n\n\n\n\n\nChicago census-block map, regression figure, and scatterplot\n\n\nI combined census, green infrastructure, and environmental data to identify Chicago census blocks with high environmental risk and limited green infrastructure.\nView the Chicago analysis Open workflow diagram\n\n\n\nI used Python, ArcPy, GeoPandas, and Shapely to work with road networks, geodatabases, rasters, and GPS tracks. Explore 11 assignments with the concepts, tools, and code for each.\nExplore GIS programming assignments\n\n\n\n\n\n\nI supported USDA SARE research through soil and compost sampling, field plot maintenance, and outreach to Florida growers.\nRead about the soil health research\n\n\n\nI compared published case studies on invasive aquatic plants and synthesized how biological control fits into freshwater restoration.\nOpen research presentation (PDF) Read the research summary\n\n\n\n\nEmail · LinkedIn · GitHub"
   },
   {
     "objectID": "index.html#gis-and-environmental-analysis",
     "href": "index.html#gis-and-environmental-analysis",
     "title": "James Moran",
     "section": "",
-    "text": "I organized field monitoring records and used R and GIS to map site visits, thrips detections, and biological control releases across Florida.\nOpen county release map Open site visits map Read the project\n\n\n\n\n\n\nChicago census-block map, regression figure, and scatterplot\n\n\nI combined census, green infrastructure, and environmental data to identify Chicago census blocks with high environmental risk and limited green infrastructure.\nView the Chicago analysis Open workflow diagram"
+    "text": "I organized field monitoring records and used R and GIS to map site visits, thrips detections, and biological control releases across Florida.\nOpen county release map Open site visits map Read the project\n\n\n\n\n\n\nChicago census-block map, regression figure, and scatterplot\n\n\nI combined census, green infrastructure, and environmental data to identify Chicago census blocks with high environmental risk and limited green infrastructure.\nView the Chicago analysis Open workflow diagram\n\n\n\nI used Python, ArcPy, GeoPandas, and Shapely to work with road networks, geodatabases, rasters, and GPS tracks. Explore 11 assignments with the concepts, tools, and code for each.\nExplore GIS programming assignments"
   },
   {
     "objectID": "index.html#conservation-and-applied-research",
@@ -348,6 +558,188 @@
     "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
     "section": "Why This Matters",
     "text": "Why This Matters\nThis project demonstrates my ability to combine environmental datasets, census information, raster data, and green infrastructure records to evaluate climate and socioeconomic vulnerability. The analysis connects spatial data science with real-world planning questions related to urban heat, flooding, infrastructure equity, and climate resilience.\nBy identifying areas with high environmental risk and low green infrastructure availability, this type of analysis can help planners prioritize neighborhoods where additional trees, parks, green roofs, gardens, or natural areas may provide the greatest benefit."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-02.html",
+    "href": "projects/gis-programming/assignment-02.html",
+    "title": "Loops and Object-Oriented Foundations",
+    "section": "",
+    "text": "All GIS programming assignments\nI built a Python program that validates an integer and calculates its factorial two ways."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-02.html#what-i-learned",
+    "href": "projects/gis-programming/assignment-02.html#what-i-learned",
+    "title": "Loops and Object-Oriented Foundations",
+    "section": "What I learned",
+    "text": "What I learned\n\nI used a validation function and a sentinel value to keep asking until the input was an integer from 1 through 20.\nI compared an accumulator in a while loop with one in a for loop and used their matching results as a check.\nI practiced distinguishing a class initializer, methods, parameters, arguments, and instance attributes in the companion exercise."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-02.html#python-tools",
+    "href": "projects/gis-programming/assignment-02.html#python-tools",
+    "title": "Loops and Object-Oriented Foundations",
+    "section": "Python tools",
+    "text": "Python tools\ninput, str.isdigit, int, range, functions, conditional branches, and while and for loops."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-02.html#spatial-analysis-tools",
+    "href": "projects/gis-programming/assignment-02.html#spatial-analysis-tools",
+    "title": "Loops and Object-Oriented Foundations",
+    "section": "Spatial analysis tools",
+    "text": "Spatial analysis tools\nThis exercise developed input validation and iteration in standalone Python before applying those patterns to GIS datasets."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-02.html#code",
+    "href": "projects/gis-programming/assignment-02.html#code",
+    "title": "Loops and Object-Oriented Foundations",
+    "section": "Code",
+    "text": "Code\nDownload Python script\n# Assignment 2: Loops\n# GIS 6103 9/3/26\n\ndef stringCheck(s):\n    \"\"\"Check whether the user's input is an integer from 1 through 20.\"\"\"\n    if s.isdigit():\n        n = int(s)\n        if 1 &lt;= n &lt;= 20:\n            return n\n        else:\n            print(\"Invalid input. Please enter a number between 1 and 20.\")\n    else:\n        print(\"Invalid input. Please enter a valid integer.\")\n\n    return -1\n\n\ndef whileLoop(n):\n    \"\"\"Calculate n! using a while loop.\"\"\"\n    fact = 1\n    i = n\n\n    while i &gt; 1:\n        fact = fact * i\n        i = i - 1\n\n    return fact\n\n\ndef forLoop(n):\n    \"\"\"Calculate n! using a for loop.\"\"\"\n    fact = 1\n\n    for i in range(1, n + 1):\n        fact = fact * i\n\n    return fact\n\n\n# main code\nn = -1\n\nwhile n == -1:\n    userInput = input(\"Please enter a number between 1 and 20: \")\n    n = stringCheck(userInput)\n\nwhileResult = whileLoop(n)\nforResult = forLoop(n)\n\nprint(\"Factorial of\", n, \"calculated using while loop:\", whileResult)\nprint(\"Factorial of\", n, \"calculated using for loop:\", forResult)"
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-04.html",
+    "href": "projects/gis-programming/assignment-04.html",
+    "title": "Kernel Density and Raster Masking",
+    "section": "",
+    "text": "All GIS programming assignments\nI projected termite observation points, built a kernel density surface, and masked it to Miami’s boundary."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-04.html#what-i-learned",
+    "href": "projects/gis-programming/assignment-04.html#what-i-learned",
+    "title": "Kernel Density and Raster Masking",
+    "section": "What I learned",
+    "text": "What I learned\n\nI learned to project geographic input coordinates into WGS 84 / UTM Zone 17N and inspect the projection’s central meridian and linear units.\nI used a 100-unit grid for the density surface and compared mean raster values before and after masking."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-04.html#python-tools",
+    "href": "projects/gis-programming/assignment-04.html#python-tools",
+    "title": "Kernel Density and Raster Masking",
+    "section": "Python tools",
+    "text": "Python tools\nArcPy and pathlib.Path, including geodatabase discovery and ArcPy result objects."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-04.html#spatial-analysis-tools",
+    "href": "projects/gis-programming/assignment-04.html#spatial-analysis-tools",
+    "title": "Kernel Density and Raster Masking",
+    "section": "Spatial analysis tools",
+    "text": "Spatial analysis tools\nSpatialReference(32617), Project, Describe, Spatial Analyst Kernel Density, Extract by Mask, and Get Raster Properties."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-04.html#code",
+    "href": "projects/gis-programming/assignment-04.html#code",
+    "title": "Kernel Density and Raster Masking",
+    "section": "Code",
+    "text": "Code\nThis workflow expects the course file geodatabase in the working folder and ArcGIS Pro with Spatial Analyst.\nDownload Python script\nimport arcpy\nfrom arcpy.sa import *\nfrom pathlib import Path\n\nwork_folder = Path.cwd()\n\n# geodatabase\ngdb = next(work_folder.glob(\"*.gdb\"))\n\n# set workspace\narcpy.env.workspace = str(gdb)\n\n# allow overwriting outputs\narcpy.env.overwriteOutput = True\n\nprint(\"Using geodatabase:\", gdb)\n\n# reproject termite points to UTM17N\ninFC = \"Termites_WGS84\"\noutFC = \"Termites_UTM17\"\n\nnewSR = arcpy.SpatialReference(32617)\n\narcpy.management.Project(\n    inFC,\n    outFC,\n    newSR\n)\n#spatial reference\ndesc = arcpy.Describe(outFC)\nsr = desc.spatialReference\n\nprint(\"new projection:\", sr.name)\nprint(\"CM:\", sr.centralMeridian)\nprint(\"Unit:\", sr.linearUnitName)\n\n#kernel density \nKDERas = KernelDensity(\n    outFC,\n    None,\n    100\n)\n#save raster\nkde_path = str(gdb / \"KDE\")\nKDERas.save(kde_path)\n\n#mean of KDE raster\nmeanKDE = arcpy.management.GetRasterProperties(\n    kde_path,\n    \"MEAN\"\n)\n\nprint(\"KDE Mean value:\", meanKDE.getOutput(0))\n\n#Clip KDE using Miami boundary\nmask = \"Miami_boundary\"\n\nclippedRas = ExtractByMask(\n    kde_path,\n    mask\n)\n\n#Save clipped KDE\nclip_path = str(gdb / \"KDE_Clip\")\nclippedRas.save(clip_path)\n\n#Mean of clipped KDE\nmeanClip = arcpy.management.GetRasterProperties(\n    clip_path,\n    \"MEAN\"\n)\n\nprint(\"Clip KDE Mean value:\", meanClip.getOutput(0))"
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-06.html",
+    "href": "projects/gis-programming/assignment-06.html",
+    "title": "ArcPy Cursors and Parcel Proximity",
+    "section": "",
+    "text": "All GIS programming assignments\nI used cursors to clean a parcel layer, query property attributes, and count parcel centroids near a school in Coral Gables."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-06.html#what-i-learned",
+    "href": "projects/gis-programming/assignment-06.html#what-i-learned",
+    "title": "ArcPy Cursors and Parcel Proximity",
+    "section": "What I learned",
+    "text": "What I learned\n\nI used an update cursor to remove zero-lot-size rows and a compound SQL filter to identify high-density hotel parcels valued above $3 million.\nI stored parcel centroid coordinates in attributes and computed straight-line distance from each centroid to the school.\nI checked the coordinate fields existed before adding them and handled the case where the school lookup returned no coordinates."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-06.html#python-tools",
+    "href": "projects/gis-programming/assignment-06.html#python-tools",
+    "title": "ArcPy Cursors and Parcel Proximity",
+    "section": "Python tools",
+    "text": "Python tools\npathlib.Path, math.sqrt, SQL where clauses, context managers, and counters."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-06.html#spatial-analysis-tools",
+    "href": "projects/gis-programming/assignment-06.html#spatial-analysis-tools",
+    "title": "ArcPy Cursors and Parcel Proximity",
+    "section": "Spatial analysis tools",
+    "text": "Spatial analysis tools\narcpy.da.SearchCursor, arcpy.da.UpdateCursor, the SHAPE@XY token, Add Field, and planar centroid-to-point distance."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-06.html#code",
+    "href": "projects/gis-programming/assignment-06.html#code",
+    "title": "ArcPy Cursors and Parcel Proximity",
+    "section": "Code",
+    "text": "Code\nThe 200-meter threshold assumes the supplied coordinate fields use meters. Use a working copy of PropertyAppraiser.gdb because the script edits parcel records.\nDownload Python script\nimport arcpy\nimport math\nfrom pathlib import Path\n\n\n\n# Set up file paths\n\n\nscriptDir = Path.cwd()\ndbDir = scriptDir / \"PropertyAppraiser.gdb\"\n\nproperties = dbDir / \"Properties\"\nschools = dbDir / \"Schools\"\n\n\n# Remove records where LotSize = 0\n\n\nfields = [\"LotSize\"]\nsqlwhere = \"LotSize = 0\"\n\nwith arcpy.da.UpdateCursor(\n    str(properties),\n    fields,\n    sqlwhere\n) as cursor:\n\n    for row in cursor:\n        cursor.deleteRow()\n\n\n# Find high-density hotels worth more than $3 million\n\nsqlwhere = \"\"\"\nZoning = '5002 - HOTELS & MOTELS - GENERAL High Density'\nAND Total &gt; 3000000\n\"\"\"\n\nfields = (\"Folio\", \"Total\")\n\ncount = 0\n\nwith arcpy.da.SearchCursor(\n    str(properties),\n    fields,\n    sqlwhere\n) as cursor:\n\n    for row in cursor:\n\n        folio = row[0]\n        val = row[1]\n\n        print(f\"Folio {folio} has a total value of {val}\")\n\n        count += 1\n\n\nprint(\n    f\"Total number of hotels in high density zoning worth &gt; $3 mio.: {count}\"\n)\n\n\n\n# Add x_centroid and y_centroid fields\n\n\nfnx = \"x_centroid\"\nfny = \"y_centroid\"\n\n# Get existing fields so the program can safely be run again\nexisting_fields = [field.name for field in arcpy.ListFields(str(properties))]\n\nif fnx not in existing_fields:\n    arcpy.management.AddField(\n        str(properties),\n        fnx,\n        \"DOUBLE\"\n    )\n\nif fny not in existing_fields:\n    arcpy.management.AddField(\n        str(properties),\n        fny,\n        \"DOUBLE\"\n    )\n\n\n\n# Calculate and store parcel centroid coordinates\n\n\nfields = (\"SHAPE@XY\", fnx, fny)\n\nwith arcpy.da.UpdateCursor(\n    str(properties),\n    fields\n) as cursor:\n\n    for row in cursor:\n\n        # SHAPE@XY returns (X, Y)\n        x = row[0][0]\n        y = row[0][1]\n\n        # Put X into x_centroid\n        row[1] = x\n\n        # Put Y into y_centroid\n        row[2] = y\n\n        # Save changes to the record\n        cursor.updateRow(row)\n\n\n# Get Somerset Gables Academy coordinates\n\n\nschool_fields = (\"POINT_X\", \"POINT_Y\")\n\nschool_sql = \"NAME = 'Somerset Gables Academy'\"\n\nschool_x = None\nschool_y = None\n\nwith arcpy.da.SearchCursor(\n    str(schools),\n    school_fields,\n    school_sql\n) as cursor:\n\n    for row in cursor:\n\n        school_x = row[0]\n        school_y = row[1]\n\n\n# Make sure the school was found\nif school_x is None or school_y is None:\n    raise ValueError(\"Somerset Gables Academy was not found.\")\n\n\n\n\n# Count parcels within 200 meters of the school\n\n\nfields = (\"Folio\", \"x_centroid\", \"y_centroid\")\n\nnear_count = 0\n\nwith arcpy.da.SearchCursor(\n    str(properties),\n    fields\n) as cursor:\n\n    for row in cursor:\n\n        folio = row[0]\n        property_x = row[1]\n        property_y = row[2]\n\n        # Pythagorean \n        dist = math.sqrt(\n            (property_x - school_x) ** 2\n            +\n            (property_y - school_y) ** 2\n        )\n\n        if dist &lt; 200:\n            near_count += 1\n\n\nprint(\n    f\"Number of folios within 200m from Somerset Gables Academy: {near_count}\"\n)"
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-08.html",
+    "href": "projects/gis-programming/assignment-08.html",
+    "title": "Raster Inundation Scenarios",
+    "section": "",
+    "text": "All GIS programming assignments\nI combined three sea-level-rise rasters with three hurricane inundation rasters and measured the effect on residential cells across nine scenarios."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-08.html#what-i-learned",
+    "href": "projects/gis-programming/assignment-08.html#what-i-learned",
+    "title": "Raster Inundation Scenarios",
+    "section": "What I learned",
+    "text": "What I learned\n\nI used cell-by-cell map algebra to add the simulated depths and derived output names from the input scenarios.\nI counted residential cells with more than four feet of combined inundation.\nI used a writable raster and a cell iterator to classify severity for the two-foot sea-level-rise and Category 1 hurricane scenario, checking for NoData first."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-08.html#python-tools",
+    "href": "projects/gis-programming/assignment-08.html#python-tools",
+    "title": "Raster Inundation Scenarios",
+    "section": "Python tools",
+    "text": "Python tools\npathlib.Path, nested loops, string splitting, conditionals, counters, and math.isnan."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-08.html#spatial-analysis-tools",
+    "href": "projects/gis-programming/assignment-08.html#spatial-analysis-tools",
+    "title": "Raster Inundation Scenarios",
+    "section": "Spatial analysis tools",
+    "text": "Spatial analysis tools\nArcPy Spatial Analyst Raster and Con, implicit Raster Cell Iterator, List Rasters, Get Raster Properties, and conditional reclassification."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-08.html#code",
+    "href": "projects/gis-programming/assignment-08.html#code",
+    "title": "Raster Inundation Scenarios",
+    "section": "Code",
+    "text": "Code\nThis workflow expects Inundation_handout.gdb and ArcGIS Pro with Spatial Analyst.\nDownload Python script\n# imports----------------------------------------------------------------------------------\n\n# GIS tools\nimport arcpy\n\n# needed for math.isnan\nimport math\n\nfrom pathlib import Path\n\n# spatial analyst tools like Raster and Con\nfrom arcpy.sa import *\n\n\n# paths--------------------------------------------------------------------------------\nscriptDir = Path.cwd()\ndbDir = scriptDir / \"Inundation_handout.gdb\"\n\n# set workspace\narcpy.env.workspace = str(dbDir)\narcpy.env.overwriteOutput = True\n\n\n# list rasters----------------------------------------------------------------------------------\nrasterList = arcpy.ListRasters()\n\nprint(rasterList)\n\n\n# filter rasters into SLR and SLOSH lists----------------------------------------------------------------------------------\nslrList = []\nsloshList = []\n\nfor rasterName in rasterList:\n\n    if rasterName in [\"CG_2ft_SLR\", \"CG_4ft_SLR\", \"CG_6ft_SLR\"]:\n        slrList.append(rasterName)\n\n    if rasterName in [\"CG_SLOSH_C1\", \"CG_SLOSH_C2\", \"CG_SLOSH_C3\"]:\n        sloshList.append(rasterName)\n\n\n# add land use raster----------------------------------------------------------------------------------\nluRas = Raster(\"LURaster\")\n\n\n# create counter----------------------------------------------------------------------------------\ncombined_count = 0\n\n\n# start nested loops to combine SLR and SLOSH rasters----------------------------------------------------------------------------------\nfor slrName in slrList:\n\n    for sloshName in sloshList:\n\n        # take the SLR and SLOSH rasters and convert them to raster objects\n        ras1 = Raster(slrName)\n        ras2 = Raster(sloshName)\n\n        # extract ft value from SLR raster name\n        slrPart = slrName.split(\"_\")[1]\n\n        # extract the category from the SLOSH raster name\n        catPart = sloshName.split(\"_\")[-1]\n\n        # create output name\n        outName = f\"SLR_{slrPart}_SUM_{catPart}\"\n\n        # map algebra to sum the SLR and SLOSH rasters\n        sumRas = ras1 + ras2\n\n        # save combined raster\n        outPath = dbDir / outName\n        sumRas.save(str(outPath))\n\n        combined_count += 1\n\n\n        # get the mean----------------------------------------------------------------------------------------------\n        meanResult = arcpy.management.GetRasterProperties(\n            str(outPath),\n            \"MEAN\"\n        )\n\n        meanValue = float(meanResult.getOutput(0))\n\n\n        # highly inundated residential areas----------------------------------------------------------------------------------\n        # 1 = combined inundation &gt; 4 ft AND residential land use (11)\n        # 0 = all other cells\n        res4ft = Con(\n            (sumRas &gt; 4) & (luRas == 11),\n            1,\n            0\n        )\n\n\n        # count cells with value 1 using an implicit Raster Cell Iterator--------------------------------------------\n        res_count = 0\n\n        for i, j in res4ft:\n\n            if res4ft[i, j] == 1:\n                res_count += 1\n\n\n        # print results for this combined raster---------------------------------------------------------------------\n        print(\n            f\"Raster: {outName}, \"\n            f\"mean value: {meanValue}, \"\n            f\"residential cells &gt; 4ft: {res_count}\"\n        )\n\n\n        # create the severity raster ONLY for the first combination:\n        # 2 ft SLR + Hurricane Category 1----------------------------------------------------------------------------\n        if slrPart == \"2ft\" and catPart == \"C1\":\n\n            # retain combined inundation values only for residential cells;\n            # non-residential cells become NoData\n            temp_ras = Con(\n                luRas == 11,\n                sumRas\n            )\n\n            # get raster info from the temp raster to use for the output raster\n            out_resid = Raster(\n                temp_ras.getRasterInfo()\n            )\n\n\n            # loop through the temp raster and assign severity values\n            for i, j in temp_ras:\n\n                value = temp_ras[i, j]\n\n                # NoData check\n                if not math.isnan(value):\n\n                    # severity 1: greater than 0 through 2 ft\n                    if value &gt; 0 and value &lt;= 2:\n                        out_resid[i, j] = 1\n\n                    # severity 2: greater than 2 through 5 ft\n                    elif value &gt; 2 and value &lt;= 5:\n                        out_resid[i, j] = 2\n\n                    # severity 3: greater than 5 ft\n                    elif value &gt; 5:\n                        out_resid[i, j] = 3\n\n\n            # save the raster\n            severityPath = dbDir / \"Severity_raster\"\n\n            out_resid.save(\n                str(severityPath)\n            )\n\n\n# print # of combined layers generated----------------------------------------------------------------------------------\nprint(\n    f\"{combined_count} combined layers generated\"\n)"
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-10.html",
+    "href": "projects/gis-programming/assignment-10.html",
+    "title": "U.S. Port Analysis in Jupyter",
+    "section": "",
+    "text": "All GIS programming assignments\nI built a Jupyter notebook that assigned shipping ports to U.S. states and classified each port by the closest river, lake, or coastline feature."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-10.html#what-i-learned",
+    "href": "projects/gis-programming/assignment-10.html#what-i-learned",
+    "title": "U.S. Port Analysis in Jupyter",
+    "section": "What I learned",
+    "text": "What I learned\n\nI broke an end-to-end workflow into notebook cells for downloading data, converting formats, performing analysis, and presenting results.\nI used spatial intersection to assign ports to states and distinguished geodesic proximity from a planar distance calculation.\nI summarized the resulting port types by state in a stacked bar chart."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-10.html#python-tools",
+    "href": "projects/gis-programming/assignment-10.html#python-tools",
+    "title": "U.S. Port Analysis in Jupyter",
+    "section": "Python tools",
+    "text": "Python tools\nJupyter, pathlib.Path, urllib.request.urlretrieve, shutil.copyfile, dictionaries, and ArcPy cursors."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-10.html#spatial-analysis-tools",
+    "href": "projects/gis-programming/assignment-10.html#spatial-analysis-tools",
+    "title": "U.S. Port Analysis in Jupyter",
+    "section": "Spatial analysis tools",
+    "text": "Spatial analysis tools\nNatural Earth GeoJSON, JSON To Features, Intersect, Near with the geodesic method, and arcpy.charts.Bar."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-10.html#code",
+    "href": "projects/gis-programming/assignment-10.html#code",
+    "title": "U.S. Port Analysis in Jupyter",
+    "section": "Code",
+    "text": "Code\nRun the notebook in an ArcPy-enabled Jupyter kernel with Ports.gdb in the notebook’s working folder. The published notebook starts with cleared outputs and uses the current working folder for its paths.\nDownload Jupyter notebook\n\nImports and workspace\n#imports and workspace\nfrom pathlib import Path\nimport urllib.request\nimport shutil\nimport arcpy\n\nwkDir = Path.cwd()\ngdb = wkDir / \"Ports.gdb\"\n\narcpy.env.workspace = str(gdb)\narcpy.env.overwriteOutput = True\n\nprint(\"Workspace:\", wkDir)\nprint(\"Geodatabase exists:\", arcpy.Exists(str(gdb)))\n\n\nGet Natural Earth data\n#download data\nbase = \"https://d2ad6b4ur7yvpq.cloudfront.net/naturalearth-3.3.0/\"\n\ndatasets = {\n    \"ports\": \"ne_10m_ports.geojson\",\n    \"rivers\": \"ne_50m_rivers_lake_centerlines.geojson\",\n    \"lakes\": \"ne_10m_lakes.geojson\",\n    \"coastline\": \"ne_50m_coastline.geojson\",\n    \"states\": \"ne_110m_admin_1_states_provinces.geojson\"\n}\n\nfor name, source in datasets.items():\n    urllib.request.urlretrieve(\n        base + source,\n        str(wkDir / f\"{name}.json\")\n    )\n    print(f\"Downloaded {name}\")\n\n\nConvert GeoJSON to feature classes\n#convert JSON to feature classes\ngeometry_types = {\n    \"ports\": \"POINT\",\n    \"rivers\": \"POLYLINE\",\n    \"lakes\": \"POLYGON\",\n    \"coastline\": \"POLYLINE\",\n    \"states\": \"POLYGON\"\n}\n\nfor name, geometry in geometry_types.items():\n    conversion_file = wkDir / f\"{name}.geojson\"\n    shutil.copyfile(wkDir / f\"{name}.json\", conversion_file)\n\n    arcpy.conversion.JSONToFeatures(\n        str(conversion_file),\n        str(gdb / name),\n        geometry\n    )\n    print(f\"Created {name}\")\n\n\nAssign ports to states\n#assign ports to states using intersect\narcpy.analysis.Intersect(\n    [\"ports\", \"states\"],\n    str(gdb / \"USPorts\"),\n    \"ALL\"\n)\n\nprint(\"US port records:\", arcpy.management.GetCount(\"USPorts\")[0])\nprint([field.name for field in arcpy.ListFields(\"USPorts\")])\n\n\nFind the nearest water feature\n#find nearest water feature \narcpy.analysis.Near(\n    in_features=\"USPorts\",\n    near_features=[\"rivers\", \"lakes\", \"coastline\"],\n    method=\"GEODESIC\"\n)\n\n\nCount port categories\n#label/count categories\nif \"NearClass\" not in [f.name for f in arcpy.ListFields(\"USPorts\")]:\n    arcpy.management.AddField(\n        \"USPorts\", \"NearClass\", \"TEXT\", field_length=20\n    )\n\nwith arcpy.da.UpdateCursor(\n    \"USPorts\", [\"NEAR_FC\", \"NearClass\"]\n) as cursor:\n    for row in cursor:\n        row[1] = Path(row[0]).name if row[0] else \"Unknown\"\n        cursor.updateRow(row)\n\ncounts = {\"rivers\": 0, \"lakes\": 0, \"coastline\": 0, \"Unknown\": 0}\n\nwith arcpy.da.SearchCursor(\"USPorts\", [\"NearClass\"]) as cursor:\n    for (category,) in cursor:\n        counts[category] += 1\n\ndescription = (\n    f\"River ports: {counts['rivers']}; \"\n    f\"lake ports: {counts['lakes']}; \"\n    f\"coastline ports: {counts['coastline']}\"\n)\n\nprint(description)\nprint(\"Unclassified:\", counts[\"Unknown\"])\n\n\nCreate the stacked bar chart\n#create stacked bar chart\nstate_field = \"name_1\"\n\nc = arcpy.charts.Bar(\n    x=state_field,\n    aggregation=\"COUNT\",\n    splitCategory=\"NearClass\",\n    multiSeriesDisplay=\"stacked\",\n    title=\"Ports in US States\",\n    xTitle=\"State\",\n    yTitle=\"Number of ports\",\n    description=description,\n    dataSource=str(gdb / \"USPorts\")\n)\n\nprint(description)\nc"
+  },
+  {
+    "objectID": "projects/gis-programming/index.html",
+    "href": "projects/gis-programming/index.html",
+    "title": "GIS Programming Coursework",
+    "section": "",
+    "text": "In GIS 6103, I used Python to work with road networks, feature classes, raster scenarios, and GPS tracks. These pages describe what I learned and show the code behind each exercise.\n\nAssignment 1 · ArcGIS Pro Python Setup\nI configured the ArcGIS Pro Python environment in VS Code and IDLE and verified it by running a supplied feature-selection script.\n\n\nAssignment 2 · Loops and Object-Oriented Foundations\nI built a Python program that validates an integer and calculates its factorial two ways.\n\n\nAssignment 3 · Road Network Node Degree\nI read a road-segment table and built a lookup that reports the number of segments connected to a selected node.\n\n\nAssignment 4 · Kernel Density and Raster Masking\nI projected termite observation points, built a kernel density surface, and masked it to Miami’s boundary.\n\n\nAssignment 5 · Spatial Data Management and Inventory\nI created a powerline feature class and wrote a script to inventory the spatial datasets in a Wilson, North Carolina workspace.\n\n\nAssignment 6 · ArcPy Cursors and Parcel Proximity\nI used cursors to clean a parcel layer, query property attributes, and count parcel centroids near a school in Coral Gables.\n\n\nAssignment 7 · Polygon Geometry from GPS Points\nI converted GPS vertices grouped by street block into polygon features, then reported their areas.\n\n\nAssignment 8 · Raster Inundation Scenarios\nI combined three sea-level-rise rasters with three hurricane inundation rasters and measured the effect on residential cells across nine scenarios.\n\n\nAssignment 9 · Parameterized K-Means Script Tool\nI built an ArcGIS Pro script tool that clusters selected San Francisco crime records by projected coordinates and summarizes the share of Sunday incidents within each cluster.\n\n\nAssignment 10 · U.S. Port Analysis in Jupyter\nI built a Jupyter notebook that assigned shipping ports to U.S. states and classified each port by the closest river, lake, or coastline feature.\n\n\nAssignment 11 · GPS Track Analysis with GeoPandas and Shapely\nI converted timestamped GPS measurements into a route and exported the route and activity statistics as a shapefile."
   },
   {
     "objectID": "projects/resume.html",

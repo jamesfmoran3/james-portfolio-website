@@ -39,3 +39,9 @@ Selected coursework and research examples using R and JMP for statistical analys
 ### [Eutrophication and Invasive Aquatic Plants](P2P.qmd)
 
 A review of invasive aquatic plants, biological control, and eutrophication management.
+
+------------------------------------------------------------------------
+
+### [GIS Programming Coursework](gis-programming/index.qmd)
+
+Eleven GIS 6103 assignments covering Python fundamentals, ArcPy geoprocessing, raster analysis, Jupyter, GeoPandas, and Shapely.

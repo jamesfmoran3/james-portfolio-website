@@ -36,6 +36,14 @@ I combined census, green infrastructure, and environmental data to identify Chic
 [View the Chicago analysis](projects/chicago-gi.qmd){.portfolio-button} [Open workflow diagram](assets/images/methodology.png){.portfolio-link}
 :::
 
+::: {.portfolio-card}
+### GIS Programming Coursework
+
+I used Python, ArcPy, GeoPandas, and Shapely to work with road networks, geodatabases, rasters, and GPS tracks. Explore 11 assignments with the concepts, tools, and code for each.
+
+[Explore GIS programming assignments](projects/gis-programming/index.qmd){.portfolio-button}
+:::
+
 ## Conservation and Applied Research
 
 ::: {.portfolio-card}

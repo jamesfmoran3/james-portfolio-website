@@ -4,6 +4,7 @@ project:
   render:
     - "*.qmd"
     - "projects/*.qmd"
+    - "projects/gis-programming/*.qmd"
   resources:
     - assets/
     - files/

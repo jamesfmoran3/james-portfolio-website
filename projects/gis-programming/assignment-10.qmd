@@ -1,0 +1,175 @@
+---
+title: "U.S. Port Analysis in Jupyter"
+subtitle: "GIS 6103 · Assignment 10"
+toc: true
+code-copy: true
+code-overflow: scroll
+---
+
+[All GIS programming assignments](index.qmd)
+
+I built a Jupyter notebook that assigned shipping ports to U.S. states and classified each port by the closest river, lake, or coastline feature.
+
+## What I learned
+
+- I broke an end-to-end workflow into notebook cells for downloading data, converting formats, performing analysis, and presenting results.
+- I used spatial intersection to assign ports to states and distinguished geodesic proximity from a planar distance calculation.
+- I summarized the resulting port types by state in a stacked bar chart.
+
+## Python tools
+
+Jupyter, `pathlib.Path`, `urllib.request.urlretrieve`, `shutil.copyfile`, dictionaries, and ArcPy cursors.
+
+## Spatial analysis tools
+
+Natural Earth GeoJSON, JSON To Features, Intersect, Near with the geodesic method, and `arcpy.charts.Bar`.
+
+## Code
+
+Run the notebook in an ArcPy-enabled Jupyter kernel with `Ports.gdb` in the notebook’s working folder. The published notebook starts with cleared outputs and uses the current working folder for its paths.
+
+[Download Jupyter notebook](../../files/gis-programming/assignment-10-ports.ipynb){download=""}
+
+### Imports and workspace
+
+```python
+#imports and workspace
+from pathlib import Path
+import urllib.request
+import shutil
+import arcpy
+
+wkDir = Path.cwd()
+gdb = wkDir / "Ports.gdb"
+
+arcpy.env.workspace = str(gdb)
+arcpy.env.overwriteOutput = True
+
+print("Workspace:", wkDir)
+print("Geodatabase exists:", arcpy.Exists(str(gdb)))
+```
+
+### Get Natural Earth data
+
+```python
+#download data
+base = "https://d2ad6b4ur7yvpq.cloudfront.net/naturalearth-3.3.0/"
+
+datasets = {
+    "ports": "ne_10m_ports.geojson",
+    "rivers": "ne_50m_rivers_lake_centerlines.geojson",
+    "lakes": "ne_10m_lakes.geojson",
+    "coastline": "ne_50m_coastline.geojson",
+    "states": "ne_110m_admin_1_states_provinces.geojson"
+}
+
+for name, source in datasets.items():
+    urllib.request.urlretrieve(
+        base + source,
+        str(wkDir / f"{name}.json")
+    )
+    print(f"Downloaded {name}")
+```
+
+### Convert GeoJSON to feature classes
+
+```python
+#convert JSON to feature classes
+geometry_types = {
+    "ports": "POINT",
+    "rivers": "POLYLINE",
+    "lakes": "POLYGON",
+    "coastline": "POLYLINE",
+    "states": "POLYGON"
+}
+
+for name, geometry in geometry_types.items():
+    conversion_file = wkDir / f"{name}.geojson"
+    shutil.copyfile(wkDir / f"{name}.json", conversion_file)
+
+    arcpy.conversion.JSONToFeatures(
+        str(conversion_file),
+        str(gdb / name),
+        geometry
+    )
+    print(f"Created {name}")
+```
+
+### Assign ports to states
+
+```python
+#assign ports to states using intersect
+arcpy.analysis.Intersect(
+    ["ports", "states"],
+    str(gdb / "USPorts"),
+    "ALL"
+)
+
+print("US port records:", arcpy.management.GetCount("USPorts")[0])
+print([field.name for field in arcpy.ListFields("USPorts")])
+```
+
+### Find the nearest water feature
+
+```python
+#find nearest water feature 
+arcpy.analysis.Near(
+    in_features="USPorts",
+    near_features=["rivers", "lakes", "coastline"],
+    method="GEODESIC"
+)
+```
+
+### Count port categories
+
+```python
+#label/count categories
+if "NearClass" not in [f.name for f in arcpy.ListFields("USPorts")]:
+    arcpy.management.AddField(
+        "USPorts", "NearClass", "TEXT", field_length=20
+    )
+
+with arcpy.da.UpdateCursor(
+    "USPorts", ["NEAR_FC", "NearClass"]
+) as cursor:
+    for row in cursor:
+        row[1] = Path(row[0]).name if row[0] else "Unknown"
+        cursor.updateRow(row)
+
+counts = {"rivers": 0, "lakes": 0, "coastline": 0, "Unknown": 0}
+
+with arcpy.da.SearchCursor("USPorts", ["NearClass"]) as cursor:
+    for (category,) in cursor:
+        counts[category] += 1
+
+description = (
+    f"River ports: {counts['rivers']}; "
+    f"lake ports: {counts['lakes']}; "
+    f"coastline ports: {counts['coastline']}"
+)
+
+print(description)
+print("Unclassified:", counts["Unknown"])
+```
+
+### Create the stacked bar chart
+
+```python
+#create stacked bar chart
+state_field = "name_1"
+
+c = arcpy.charts.Bar(
+    x=state_field,
+    aggregation="COUNT",
+    splitCategory="NearClass",
+    multiSeriesDisplay="stacked",
+    title="Ports in US States",
+    xTitle="State",
+    yTitle="Number of ports",
+    description=description,
+    dataSource=str(gdb / "USPorts")
+)
+
+print(description)
+c
+```
