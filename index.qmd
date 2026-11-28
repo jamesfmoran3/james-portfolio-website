@@ -5,7 +5,7 @@ toc: false
 link-external-icon: false
 ---
 
-:::: {.portfolio}
+::::: {.portfolio .portfolio-home-layout}
 
 ::: {.portfolio-intro}
 GIS · R · Python · Environmental Data Analysis · Conservation Research
@@ -14,6 +14,13 @@ I use GIS, R, and Python to study environmental change and communicate findings 
 
 [View résumé (PDF)](files/James-Moran-Resume.pdf){.portfolio-button} [About me](about.qmd){.portfolio-link} [LinkedIn](https://www.linkedin.com/in/james-moran-/){.portfolio-link}
 :::
+
+<aside class="portfolio-photos" aria-label="Photos of James Moran">
+  <img src="assets/images/james-graduation.jpg" width="800" height="1200" alt="James Moran in a University of Florida graduation cap and gown">
+  <img src="assets/images/james-outdoors.jpg" width="900" height="1200" alt="James Moran standing beside tall yellow flowers">
+</aside>
+
+:::: {.portfolio-main}
 
 ## GIS and Environmental Analysis
 
@@ -96,3 +103,5 @@ Explore my Chicago and Miami-Dade map series, invasive plant outreach materials,
 [Email](mailto:james.f.moran3@gmail.com) · [LinkedIn](https://www.linkedin.com/in/james-moran-/) · [GitHub](https://github.com/jamesfmoran3)
 
 ::::
+
+:::::
