@@ -8,7 +8,7 @@ You can download my current resume here:
 
 ## Technical Skills
 
-**Programming & Statistics:** R, RStudio, tidyverse, ggplot2, JMP, Excel, regression, ANOVA, experimental design, data visualization
+**Programming & Statistics:** R, RStudio, tidyverse, ggplot2, Python, ArcPy, Jupyter, JMP, Excel, regression, ANOVA, experimental design, data visualization
 
 **GIS & Spatial Analysis:** ArcGIS Pro, ArcGIS Online, ArcGIS StoryMaps, sf, terra, raster/vector workflows, spatial data visualization
 
