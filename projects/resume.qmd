@@ -12,4 +12,4 @@ You can download my current resume here:
 
 **GIS & Spatial Analysis:** ArcGIS Pro, ArcGIS Online, ArcGIS StoryMaps, sf, terra, raster/vector workflows, spatial data visualization
 
-**Research Areas:** environmental datasets, ecological monitoring, invasive species, biological control, soil health, sustainable agriculture, forest health, conservation outreach
+**Research Areas:** environmental datasets, ecological monitoring, invasive species, biological control, soil health, sustainable agriculture, forest health, conservation outreach, climate adaptation, green infrastructure, urban forestry conservation
