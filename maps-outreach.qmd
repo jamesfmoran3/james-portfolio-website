@@ -21,7 +21,9 @@ These figures come from two stages of my Chicago green infrastructure work. The 
 
 ## Miami-Dade County {#miami-dade-county}
 
-I mapped elementary school grades and student demographic indicators for 2019 and 2021. The paired maps show changes across years and provide geographic context for the StoryMap.
+Alexandria O’Donovan and I used GIS to examine how academic performance at Miami-Dade County public elementary schools changed from 2019, before COVID-19, to 2021, after school closures and the shift to remote learning. We used Florida’s school grades, which incorporate standardized assessment results, as a school-level measure of student performance.
+
+In our comparison, the share of schools earning an A or B fell from 76.6% to 18.2%. We also built a weighted raster index from 2021 school grades and the percentages of economically disadvantaged students and students from racial and ethnic minority groups. The index helped identify school zones where lower grades and higher levels of disadvantage overlapped, highlighting areas that could benefit from additional support.
 
 ### Elementary school grades
 

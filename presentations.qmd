@@ -50,7 +50,7 @@ A presentation for the UF Master Gardeners in Levy County on Brazilian peppertre
 
 **DCP 2001 · GIS presentation**
 
-A StoryMap and comparison of elementary school grades and student demographic indicators in 2019 and 2021.
+Alexandria O’Donovan and I compared Miami-Dade County public elementary school performance in 2019, before COVID-19, with 2021, after school closures and the shift to remote learning. Using Florida’s school grades, which incorporate standardized test results, we mapped changes in performance and used a weighted raster analysis to identify school zones that could benefit from additional support.
 
 [View the map series](maps-outreach.qmd#miami-dade-county){.portfolio-button} [Open StoryMap](https://storymaps.arcgis.com/stories/cf82c330c0954dc1a355e297ee4107bc){.portfolio-link}
 :::
