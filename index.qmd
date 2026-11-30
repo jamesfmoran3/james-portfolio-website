@@ -4,6 +4,7 @@ pagetitle: "GIS & Environmental Data Portfolio"
 toc: false
 css:
   - styles.css
+  - portfolio-motifs.css
   - homepage-photos.css
 link-external-icon: false
 ---

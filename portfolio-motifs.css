@@ -1,0 +1,149 @@
+:root {
+  --field-ink: #183a31;
+  --field-green: #24564e;
+  --field-accent: #89a64d;
+  --field-line: #cddbc9;
+  --field-contours: repeating-radial-gradient(
+    ellipse at 88% 105%,
+    transparent 0 0.78rem,
+    var(--contour-ink) 0.8rem 0.86rem,
+    transparent 0.88rem 1.5rem
+  );
+}
+
+body.quarto-light {
+  background-color: #f9fbf7;
+  background-image:
+    linear-gradient(90deg, transparent, #f9fbf7 18% 82%, transparent),
+    repeating-linear-gradient(0deg, #214c3a0c 0 1px, transparent 1px 32px),
+    repeating-linear-gradient(90deg, #214c3a0c 0 1px, transparent 1px 32px);
+}
+
+#quarto-header .navbar {
+  --contour-ink: #d8ebc42c;
+  background-color: #183c33;
+  background-image: linear-gradient(90deg, #183c33 35%, transparent), var(--field-contours);
+  border-block-end: 2px solid #9fb56f;
+}
+
+#quarto-header .navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+#quarto-header .navbar-brand::before {
+  content: "";
+  width: 0.78rem;
+  height: 1.18rem;
+  flex: none;
+  border-radius: 90% 0 90% 0;
+  background: linear-gradient(135deg, #d7e7ae 0 48%, #a4bf69 50% 100%);
+  transform: rotate(13deg);
+}
+
+#quarto-header .navbar-nav .nav-link:hover,
+#quarto-header .navbar-nav .nav-link:focus-visible {
+  color: #e2efb8;
+}
+
+#quarto-document-content #title-block-header {
+  --contour-ink: #456c5033;
+  background-color: #edf4e9;
+  background-image: linear-gradient(100deg, #edf4e9 55%, #edf4e940), var(--field-contours);
+  border: 1px solid var(--field-line);
+  border-inline-start: 0.35rem solid var(--field-accent);
+  border-radius: 0.85rem;
+  padding: clamp(1rem, 3vw, 1.8rem);
+  margin-block-end: clamp(1rem, 3vw, 1.85rem);
+}
+
+#quarto-document-content #title-block-header .title {
+  color: var(--field-ink);
+  margin-block-end: 0;
+}
+
+#quarto-document-content #title-block-header .subtitle {
+  color: #34564a;
+  margin-block: 0.4rem 0;
+}
+
+.portfolio-card {
+  border-color: var(--field-line);
+  border-inline-start: 0.25rem solid var(--field-accent);
+  background: linear-gradient(145deg, #ffffff, #f2f7ee);
+}
+
+.portfolio h2,
+#quarto-document-content section.level2 > h2 {
+  border-block-end-color: var(--field-line);
+}
+
+.portfolio a.portfolio-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.48rem;
+  max-width: 100%;
+  border-radius: 0.55rem;
+  background-color: var(--field-green);
+  box-shadow: 0 2px 0 #17393233;
+}
+
+.portfolio a.portfolio-button::before,
+#quarto-header .dropdown-item[href$="maps-outreach.html"]::before {
+  font-family: "bootstrap-icons";
+  font-weight: normal;
+  font-style: normal;
+  line-height: 1;
+  flex: none;
+}
+
+.portfolio a.portfolio-button::before {
+  content: "\f2d1" / "";
+}
+
+.portfolio a.portfolio-button:is([href$=".pdf"], [href$=".pptx"], [href$="papers.html"])::before {
+  content: "\f38b" / "";
+}
+
+.portfolio a.portfolio-button:is([href*="/Maps/"], [href*="maps-outreach.html"], [href$="chicago-gi.html"])::before,
+#quarto-header .dropdown-item[href$="maps-outreach.html"]::before {
+  content: "\f47f" / "";
+}
+
+.portfolio a.portfolio-button:is([href$="soil-health.html"], [href$="brazilian-peppertree.html"])::before {
+  content: "\f3cd" / "";
+}
+
+#quarto-header .dropdown-item[href$="maps-outreach.html"]::before {
+  margin-inline-end: 0.4rem;
+}
+
+.portfolio a.portfolio-button:focus-visible {
+  outline: 2px solid #355d3a;
+  outline-offset: 3px;
+}
+
+#quarto-header a:focus-visible {
+  outline: 2px solid #c0d990;
+  outline-offset: 3px;
+}
+
+.archive-grid .quarto-figure,
+.portfolio-photos img {
+  border: 1px solid var(--field-line);
+  box-shadow: 0 0.2rem 0.7rem #17393212;
+}
+
+.nav-footer {
+  --contour-ink: #456c502f;
+  background-color: #e8f0e4;
+  background-image: linear-gradient(90deg, #e8f0e4 42%, transparent), var(--field-contours);
+  border-block-start: 1px solid var(--field-line);
+  color: var(--field-ink);
+}
+
+.nav-footer p,
+.nav-footer a {
+  color: var(--field-ink);
+}
