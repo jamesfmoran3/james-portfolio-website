@@ -3,6 +3,11 @@
   --field-green: #24564e;
   --field-accent: #89a64d;
   --field-line: #cddbc9;
+}
+
+#quarto-header .navbar,
+#quarto-document-content #title-block-header,
+.nav-footer {
   --field-contours: repeating-radial-gradient(
     ellipse at 88% 105%,
     transparent 0 0.78rem,
