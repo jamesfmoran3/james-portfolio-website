@@ -11,13 +11,32 @@ link-external-icon: false
 
 ::::: {.portfolio .portfolio-home-layout}
 
-::: {.portfolio-intro}
+:::: {.portfolio-intro}
 GIS · R · Python · Environmental Data Analysis · Conservation Research
 
-I use GIS, R, and Python to study environmental change and communicate findings through maps, figures, and research presentations. I am pursuing an **M.S. in Forest Resources and Conservation** and a **Geospatial Analysis certificate** at the University of Florida. My graduate work focuses on geospatial analysis and applied conservation. I am a passionate environmental professional, my main goals in my career are to educate the public and government entities on environmental topics using GIS modeling, data visualizations, and informative graphics.
+I am a candidate for an **M.S. in Forest Resources and Conservation** with a concentration in Geomatics at the University of Florida. I am simultaneously obtaining my **Geospatial Analysis certificate**. My work combines GIS, environmental monitoring, ecological fieldwork, invasive species programs, plant health, biological control, ecosystem restoration, data visualization, and public outreach.
 
-[View résumé (PDF)](files/James-Moran-Resume.pdf){.portfolio-button} [About me](about.qmd){.portfolio-link} [LinkedIn](https://www.linkedin.com/in/james-moran-/){.portfolio-link}
+I have supported state agency and university research programs through field work, spatial data organization, map production, records management, technical documentation, greenhouse and field support, laboratory procedures, and communication with scientists, land managers, agencies, stakeholders, students, and public audiences.
+
+## Career Interests
+
+- Conservation GIS 
+- Environmental monitoring and natural resource management
+- Forest resources, forest health, and restoration
+- Urban conservation - infrastructure, climate resilience, land-use planning
+- Ecological consulting, field surveys, and technical reporting
+- Invasive species management and biological control
+- Plant science, soil health, and sustainable agriculture
+- Science communication and public-facing environmental education
+
+## What I Bring
+
+::: {.project-card}
+I connect field-based environmental experience with GIS, R, data visualization, and communication to create decision-ready products for conservation, restoration, monitoring, and outreach education.
 :::
+
+[View résumé (PDF)](files/James-Moran-Resume.pdf){.portfolio-button} [LinkedIn](https://www.linkedin.com/in/james-moran-/){.portfolio-link}
+::::
 
 ```{=html}
 <div class="portfolio-photos" role="group" aria-label="Photos of James Moran">

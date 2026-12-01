@@ -29,8 +29,6 @@ website:
             text: Papers
           - href: maps-outreach.qmd
             text: Maps and Outreach
-      - href: about.qmd
-        text: About
     right:
       - href: projects/resume.qmd
         text: Résumé
