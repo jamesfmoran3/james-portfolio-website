@@ -7,6 +7,10 @@
   min-inline-size: 0;
 }
 
+.portfolio-bio > :last-child {
+  margin-block-end: 0;
+}
+
 .portfolio-photos {
   display: grid;
   gap: 0.9rem;
@@ -25,8 +29,12 @@
   .portfolio-profile {
     display: grid;
     grid-template-columns: minmax(0, 1fr) clamp(6.5rem, 23%, 13rem);
-    gap: clamp(0.8rem, 2vw, 1.75rem);
+    column-gap: clamp(0.8rem, 2vw, 1.75rem);
     align-items: start;
+  }
+
+  .portfolio-profile > .portfolio-intro {
+    grid-column: 1 / -1;
   }
 
   .portfolio-photos {
