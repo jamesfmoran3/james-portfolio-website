@@ -5,7 +5,7 @@ toc: false
 css:
   - styles.css
   - portfolio-motifs.css
-  - homepage-columns.css
+  - homepage-profile.css
 link-external-icon: false
 ---
 
