@@ -7,8 +7,24 @@
   min-inline-size: 0;
 }
 
-.portfolio-bio > :last-child {
-  margin-block-end: 0;
+.profile-links > p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-block: 1.25rem 0;
+}
+
+.portfolio .profile-links .portfolio-button {
+  margin: 0;
+}
+
+.portfolio .profile-links .profile-linkedin::before {
+  content: "\f472" / "";
+}
+
+.portfolio .profile-links .profile-github::before {
+  content: "\f3ed" / "";
 }
 
 .portfolio-photos {
@@ -53,7 +69,7 @@
     width: 100%;
     max-width: 160rem;
     margin-inline: auto;
-    padding-inline: clamp(1.25rem, 3.5vw, 6rem);
+    padding-inline: clamp(1.5rem, 5vw, 8rem);
   }
 
   #quarto-document-content > .portfolio-home-layout {
