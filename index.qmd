@@ -35,7 +35,7 @@ I use GIS, R, and Python to study environmental change and communicate findings 
 
 I organized field monitoring records and used R and GIS to map site visits, thrips detections, and biological control releases across Florida.
 
-[Open county release map](assets/Maps/total-thrips-released-by-county.html){.portfolio-button} [Open site visits map](assets/Maps/peppertree-site-visits-thrips-detections.html){.portfolio-link} [Read the project](projects/brazilian-peppertree.qmd){.portfolio-link}
+[Open county release map](assets/Maps/total-thrips-released-by-county.html?basemap=osm){.portfolio-button} [Open site visits map](assets/Maps/peppertree-site-visits-thrips-detections.html?basemap=osm){.portfolio-link} [Read the project](projects/brazilian-peppertree.qmd){.portfolio-link}
 :::
 
 ::: {.portfolio-card}
