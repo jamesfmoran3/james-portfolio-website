@@ -5,11 +5,13 @@ toc: false
 css:
   - styles.css
   - portfolio-motifs.css
-  - homepage-photos.css
+  - homepage-layout.css
 link-external-icon: false
 ---
 
-::::: {.portfolio .portfolio-home-layout}
+:::::: {.portfolio .portfolio-home-layout}
+
+::::: {.portfolio-profile}
 
 :::: {.portfolio-intro}
 GIS · R · Python · Environmental Data Analysis · Conservation Research
@@ -45,7 +47,9 @@ I connect field-based environmental experience with GIS, R, data visualization, 
 </div>
 ```
 
-:::: {.portfolio-main}
+:::::
+
+:::: {.portfolio-main role="region" aria-label="Portfolio projects and work samples" tabindex="0"}
 
 ## GIS and Environmental Analysis
 
@@ -129,4 +133,4 @@ Explore my Chicago and Miami-Dade map series, invasive plant outreach materials,
 
 ::::
 
-:::::
+::::::
