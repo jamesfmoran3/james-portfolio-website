@@ -4,6 +4,14 @@ title: "Projects"
 
 ## Featured Projects
 
+### [Orange Creek Watershed Restoration Priority](orange-creek-restoration.qmd)
+
+A GIS suitability analysis that identified 181 wetland restoration priority zones and compared them with documented conservation and restoration lands in north-central Florida.
+
+**Skills:** ArcGIS Pro, Python, suitability modeling, spatial overlay, cartography
+
+------------------------------------------------------------------------
+
 ### [Brazilian Peppertree Biological Control Mapping](brazilian-peppertree.qmd)
 
 RStudio maps and GIS workflows used to track biological control releases, damage sightings, and establishment patterns across Florida.

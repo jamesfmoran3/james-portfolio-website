@@ -1,0 +1,42 @@
+---
+title: "Orange Creek Watershed Restoration Priority"
+subtitle: "Wetland restoration suitability in north-central Florida"
+---
+
+I built a GIS screening model to identify where wetland restoration could be investigated in the Orange Creek watershed (HUC10 `0308010213`). It identified **181 restoration priority zones totaling approximately 5,982 acres**. Four of the five largest zones cluster in the southern part of the study area near the Orange Lake outlet and surrounding wetlands.
+
+[![Orange Creek watershed map showing 181 restoration priority zones, with numbered callouts for the five largest](../assets/images/orange-creek-priority-map.png){fig-alt="Orange Creek watershed map showing 181 restoration priority zones, with numbered callouts for the five largest"}](../files/orange-creek-priority-map.pdf)
+
+[Download the full-resolution priority map (PDF)](../files/orange-creek-priority-map.pdf)
+
+## Site history
+
+Drainage and farming changed how water moves through the broader Orange Creek basin. Camps Canal redirected Prairie Creek flow toward Orange Lake in the 1920s. In the 1930s, Shands Dike and Shands Canal were built downstream of Orange Lake to provide access for farming. After acquiring the former Orange Creek Muck Farm in 1998, the St. Johns River Water Management District removed berms and filled farm ditches to restore shallow marsh at the Orange Creek Restoration Area. [District basin history](https://static.sjrwmd.com/sjrwmd/secure/technicalreports/SP/SJ97-SP8.pdf#page=48) · [2011 SWIM Plan, p. 63](https://aws.sjrwmd.com/SJRWMD/plans/2011_Orange_Creek_Basin_SWIM_Plan.pdf#page=71)
+
+## Current site status
+
+The district describes the Orange Creek Restoration Area as a mix of restored wetlands, wet prairies, pasture, and timberland. It is one managed property within the study area. In the broader basin, Florida DEP's 2025 Basin Management Action Plan addresses nutrient pollution in water bodies including Orange Lake, Lochloosa Lake, and Cross Creek. [Orange Creek Restoration Area](https://www.sjrwmd.com/lands/recreation/orange-creek/) · [2025 Basin Management Action Plan](https://floridadep.gov/sites/default/files/2025%20Orange%20Creek%20BMAP.pdf)
+
+## GIS analysis
+
+I used ArcGIS Pro to clip the source layers to the watershed, derive slope and distances to mapped streams and wetlands, and align the inputs to a common 30 m grid in NAD83 / UTM Zone 17N. Each input was scored from 1 to 5 and combined in a weighted sum.
+
+| Input | Weight | Role in the model |
+|---|---:|---|
+| Hydric soils | 35% | Favor soils with evidence of past saturation. |
+| Wetland proximity | 25% | Favor areas near mapped wetland habitat. |
+| Stream proximity | 15% | Screen for possible connections to surface water. |
+| Slope | 15% | Favor flatter terrain where water can spread or pond. |
+| Land cover | 10% | Favor pasture and cropland as potential restoration opportunities. |
+
+Open water, mapped wetland land-cover classes, and low- through high-intensity development were excluded during land-cover scoring. Cells with missing inputs remained unscored. In Python, I selected **Very High** cells, removed cells whose centers fell in National Wetlands Inventory polygons, and grouped cells that shared edges. Groups covering **at least five acres** became polygons, ranked by acreage with mean suitability breaking ties.
+
+![Workflow diagram showing the five input weights, suitability calculation, and rules for delineating restoration priority zones](../assets/images/orange-creek-methodology.png){fig-alt="Workflow diagram showing the five input weights, suitability calculation, and rules for delineating restoration priority zones" loading=lazy}
+
+## Findings and interpretation
+
+About **577 acres of the largest zone** overlap the district's Orange Creek Restoration Area. Across all zones, approximately **1,194 acres (20%)** overlap fee ownership or easement boundaries in the PAD-US 4.1 layers I checked. The overlap identifies places where prior restoration or management should inform any follow-up. [USGS PAD-US 4.1](https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-download)
+
+The 2011 district plan covers a broader basin than this HUC10 study. Its conservation map shows acquired lands, easements, and proposed acquisitions. Its potential projects are unranked. The overlap with a documented restoration site supports the geographic relevance of this screening approach. The priority map directs field review toward specific patches, where drainage structures, seasonal water levels, ownership, and prior work can be evaluated. [2011 SWIM Plan, Figure 49](https://aws.sjrwmd.com/SJRWMD/plans/2011_Orange_Creek_Basin_SWIM_Plan.pdf#page=154)
+
+**Skills:** ArcGIS Pro, Python, raster suitability modeling, vector overlay, and cartography.

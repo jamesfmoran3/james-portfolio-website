@@ -10,6 +10,7 @@ I use GIS, R, and Python to study environmental change and communicate findings 
 
 | Project | What I did | Skills |
 | --- | --- | --- |
+| [Orange Creek watershed restoration priority](https://jamesfmoran3.github.io/james-portfolio-website/projects/orange-creek-restoration.html) | Identified 181 potential wetland restoration zones using a weighted suitability model and compared them with documented conservation lands. | ArcGIS Pro, Python, raster modeling, spatial overlay |
 | [Chicago green infrastructure, urban heat, and flood risk](projects/chicago-gi.md) | Combined census, infrastructure, and environmental data to compare green infrastructure availability with heat and flood susceptibility across Chicago census blocks. | R, spatial joins, raster analysis, regression |
 | [Brazilian peppertree monitoring in Florida](projects/brazilian-peppertree.md) | Turned field monitoring records into maps of site visits, thrips detections, and county-level releases. | R, GIS, spatial data cleaning, ecological monitoring |
 | [Soil health and sustainable agriculture](projects/soil-health.md) | Supported USDA SARE research through soil and compost sampling, field plot maintenance, and grower outreach. | Field research, sample collection, research communication |

@@ -46,14 +46,14 @@
     "href": "projects/projects.html",
     "title": "Projects",
     "section": "",
-    "text": "RStudio maps and GIS workflows used to track biological control releases, damage sightings, and establishment patterns across Florida.\nSkills: R, GIS, ecological monitoring, spatial data cleaning, invasive species research\n\n\n\n\nSpatial and statistical analysis of green infrastructure, urban heat, flooding, and socioeconomic variables.\nSkills: ArcGIS Pro, R, regression, raster/vector analysis, environmental data visualization\n\n\n\n\nSustainable agriculture research involving soil health, compost samples, beneficial microorganisms, and grower outreach.\nSkills: soil science, agricultural data, field research, research communication\n\n\n\n\nSelected coursework and research examples using R and JMP for statistical analysis, visualization, and interpretation.\nSkills: R, JMP, ANOVA, regression, experimental design, model interpretation\n\n\n\n\nA review of invasive aquatic plants, biological control, and eutrophication management.\n\n\n\n\nEleven GIS 6103 assignments covering Python fundamentals, ArcPy geoprocessing, raster analysis, Jupyter, GeoPandas, and Shapely."
+    "text": "A GIS suitability analysis that identified 181 wetland restoration priority zones and compared them with documented conservation and restoration lands in north-central Florida.\nSkills: ArcGIS Pro, Python, suitability modeling, spatial overlay, cartography\n\n\n\n\nRStudio maps and GIS workflows used to track biological control releases, damage sightings, and establishment patterns across Florida.\nSkills: R, GIS, ecological monitoring, spatial data cleaning, invasive species research\n\n\n\n\nSpatial and statistical analysis of green infrastructure, urban heat, flooding, and socioeconomic variables.\nSkills: ArcGIS Pro, R, regression, raster/vector analysis, environmental data visualization\n\n\n\n\nSustainable agriculture research involving soil health, compost samples, beneficial microorganisms, and grower outreach.\nSkills: soil science, agricultural data, field research, research communication\n\n\n\n\nSelected coursework and research examples using R and JMP for statistical analysis, visualization, and interpretation.\nSkills: R, JMP, ANOVA, regression, experimental design, model interpretation\n\n\n\n\nA review of invasive aquatic plants, biological control, and eutrophication management.\n\n\n\n\nEleven GIS 6103 assignments covering Python fundamentals, ArcPy geoprocessing, raster analysis, Jupyter, GeoPandas, and Shapely."
   },
   {
     "objectID": "projects/projects.html#featured-projects",
     "href": "projects/projects.html#featured-projects",
     "title": "Projects",
     "section": "",
-    "text": "RStudio maps and GIS workflows used to track biological control releases, damage sightings, and establishment patterns across Florida.\nSkills: R, GIS, ecological monitoring, spatial data cleaning, invasive species research\n\n\n\n\nSpatial and statistical analysis of green infrastructure, urban heat, flooding, and socioeconomic variables.\nSkills: ArcGIS Pro, R, regression, raster/vector analysis, environmental data visualization\n\n\n\n\nSustainable agriculture research involving soil health, compost samples, beneficial microorganisms, and grower outreach.\nSkills: soil science, agricultural data, field research, research communication\n\n\n\n\nSelected coursework and research examples using R and JMP for statistical analysis, visualization, and interpretation.\nSkills: R, JMP, ANOVA, regression, experimental design, model interpretation\n\n\n\n\nA review of invasive aquatic plants, biological control, and eutrophication management.\n\n\n\n\nEleven GIS 6103 assignments covering Python fundamentals, ArcPy geoprocessing, raster analysis, Jupyter, GeoPandas, and Shapely."
+    "text": "A GIS suitability analysis that identified 181 wetland restoration priority zones and compared them with documented conservation and restoration lands in north-central Florida.\nSkills: ArcGIS Pro, Python, suitability modeling, spatial overlay, cartography\n\n\n\n\nRStudio maps and GIS workflows used to track biological control releases, damage sightings, and establishment patterns across Florida.\nSkills: R, GIS, ecological monitoring, spatial data cleaning, invasive species research\n\n\n\n\nSpatial and statistical analysis of green infrastructure, urban heat, flooding, and socioeconomic variables.\nSkills: ArcGIS Pro, R, regression, raster/vector analysis, environmental data visualization\n\n\n\n\nSustainable agriculture research involving soil health, compost samples, beneficial microorganisms, and grower outreach.\nSkills: soil science, agricultural data, field research, research communication\n\n\n\n\nSelected coursework and research examples using R and JMP for statistical analysis, visualization, and interpretation.\nSkills: R, JMP, ANOVA, regression, experimental design, model interpretation\n\n\n\n\nA review of invasive aquatic plants, biological control, and eutrophication management.\n\n\n\n\nEleven GIS 6103 assignments covering Python fundamentals, ArcPy geoprocessing, raster analysis, Jupyter, GeoPandas, and Shapely."
   },
   {
     "objectID": "projects/gis-programming/assignment-11.html",
@@ -894,5 +894,40 @@
     "title": "Resume",
     "section": "Technical Skills",
     "text": "Technical Skills\nProgramming & Statistics: R, RStudio, tidyverse, ggplot2, JMP, Excel, regression, ANOVA, experimental design, data visualization\nGIS & Spatial Analysis: ArcGIS Pro, ArcGIS Online, ArcGIS StoryMaps, sf, terra, raster/vector workflows, spatial data visualization\nResearch Areas: environmental datasets, ecological monitoring, invasive species, biological control, soil health, sustainable agriculture, forest health, conservation outreach"
+  },
+  {
+    "objectID": "projects/orange-creek-restoration.html",
+    "href": "projects/orange-creek-restoration.html",
+    "title": "Orange Creek Watershed Restoration Priority",
+    "section": "",
+    "text": "I built a GIS screening model to identify where wetland restoration could be investigated in the Orange Creek watershed (HUC10 0308010213). It identified 181 restoration priority zones totaling approximately 5,982 acres. Four of the five largest zones cluster in the southern part of the study area near the Orange Lake outlet and surrounding wetlands.\nDownload the full-resolution priority map (PDF)"
+  },
+  {
+    "objectID": "projects/orange-creek-restoration.html#site-history",
+    "href": "projects/orange-creek-restoration.html#site-history",
+    "title": "Orange Creek Watershed Restoration Priority",
+    "section": "Site history",
+    "text": "Site history\nDrainage and farming changed how water moves through the broader Orange Creek basin. Camps Canal redirected Prairie Creek flow toward Orange Lake in the 1920s. In the 1930s, Shands Dike and Shands Canal were built downstream of Orange Lake to provide access for farming. After acquiring the former Orange Creek Muck Farm in 1998, the St. Johns River Water Management District removed berms and filled farm ditches to restore shallow marsh at the Orange Creek Restoration Area. District basin history · 2011 SWIM Plan, p. 63"
+  },
+  {
+    "objectID": "projects/orange-creek-restoration.html#current-site-status",
+    "href": "projects/orange-creek-restoration.html#current-site-status",
+    "title": "Orange Creek Watershed Restoration Priority",
+    "section": "Current site status",
+    "text": "Current site status\nThe district describes the Orange Creek Restoration Area as a mix of restored wetlands, wet prairies, pasture, and timberland. It is one managed property within the study area. In the broader basin, Florida DEP’s 2025 Basin Management Action Plan addresses nutrient pollution in water bodies including Orange Lake, Lochloosa Lake, and Cross Creek. Orange Creek Restoration Area · 2025 Basin Management Action Plan"
+  },
+  {
+    "objectID": "projects/orange-creek-restoration.html#gis-analysis",
+    "href": "projects/orange-creek-restoration.html#gis-analysis",
+    "title": "Orange Creek Watershed Restoration Priority",
+    "section": "GIS analysis",
+    "text": "GIS analysis\nI used ArcGIS Pro to clip the source layers to the watershed, derive slope and distances to mapped streams and wetlands, and align the inputs to a common 30 m grid in NAD83 / UTM Zone 17N. Each input was scored from 1 to 5 and combined in a weighted sum.\n\n\n\n\n\n\n\n\nInput\nWeight\nRole in the model\n\n\n\n\nHydric soils\n35%\nFavor soils with evidence of past saturation.\n\n\nWetland proximity\n25%\nFavor areas near mapped wetland habitat.\n\n\nStream proximity\n15%\nScreen for possible connections to surface water.\n\n\nSlope\n15%\nFavor flatter terrain where water can spread or pond.\n\n\nLand cover\n10%\nFavor pasture and cropland as potential restoration opportunities.\n\n\n\nOpen water, mapped wetland land-cover classes, and low- through high-intensity development were excluded during land-cover scoring. Cells with missing inputs remained unscored. In Python, I selected Very High cells, removed cells whose centers fell in National Wetlands Inventory polygons, and grouped cells that shared edges. Groups covering at least five acres became polygons, ranked by acreage with mean suitability breaking ties.\n\n\n\nWorkflow diagram showing the five input weights, suitability calculation, and rules for delineating restoration priority zones"
+  },
+  {
+    "objectID": "projects/orange-creek-restoration.html#findings-and-interpretation",
+    "href": "projects/orange-creek-restoration.html#findings-and-interpretation",
+    "title": "Orange Creek Watershed Restoration Priority",
+    "section": "Findings and interpretation",
+    "text": "Findings and interpretation\nAbout 577 acres of the largest zone overlap the district’s Orange Creek Restoration Area. Across all zones, approximately 1,194 acres (20%) overlap fee ownership or easement boundaries in the PAD-US 4.1 layers I checked. The overlap identifies places where prior restoration or management should inform any follow-up. USGS PAD-US 4.1\nThe 2011 district plan covers a broader basin than this HUC10 study. Its conservation map shows acquired lands, easements, and proposed acquisitions. Its potential projects are unranked. The overlap with a documented restoration site supports the geographic relevance of this screening approach. The priority map directs field review toward specific patches, where drainage structures, seasonal water levels, ownership, and prior work can be evaluated. 2011 SWIM Plan, Figure 49\nSkills: ArcGIS Pro, Python, raster suitability modeling, vector overlay, and cartography."
   }
 ]
