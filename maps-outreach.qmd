@@ -3,7 +3,15 @@ title: "Maps and Outreach"
 toc: true
 ---
 
-Maps, field photos, and outreach materials from my earlier portfolio. Select an image to view it at full size.
+Maps, field photos, and outreach materials from my portfolio. Select an image to view it at full size.
+
+## Orange Creek Watershed Restoration Priority {#orange-creek-restoration}
+
+This suitability map shows 181 potential wetland restoration zones in north-central Florida. Numbered callouts identify the five largest zones.
+
+[![Orange Creek watershed priority map showing the five largest restoration zones](assets/images/orange-creek-priority-map.png){fig-alt="Map of Orange Creek restoration priority zones with five numbered callouts, a legend, and the screening criteria." width=900px}](files/orange-creek-priority-map.pdf)
+
+[View the priority map (PDF)](files/orange-creek-priority-map.pdf) · [Read the Orange Creek case study](projects/orange-creek-restoration.qmd)
 
 ## Chicago Green Infrastructure
 

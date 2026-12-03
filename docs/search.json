@@ -389,7 +389,7 @@
     "href": "maps-outreach.html",
     "title": "Maps and Outreach",
     "section": "",
-    "text": "Maps, field photos, and outreach materials from my earlier portfolio. Select an image to view it at full size."
+    "text": "Maps, field photos, and outreach materials from my portfolio. Select an image to view it at full size."
   },
   {
     "objectID": "maps-outreach.html#chicago-green-infrastructure",
@@ -437,22 +437,22 @@
     "objectID": "index.html#career-interests",
     "href": "index.html#career-interests",
     "title": "James Moran",
-    "section": "Career Interests",
-    "text": "Career Interests\n\nConservation GIS\nEnvironmental monitoring and natural resource management\nForest resources, forest health, and restoration\nUrban conservation - infrastructure, climate resilience, land-use planning\nEcological consulting, field surveys, and technical reporting\nInvasive species management and biological control\nPlant science, soil health, and sustainable agriculture\nScience communication and public-facing environmental education"
+    "section": "",
+    "text": "Conservation GIS\nEnvironmental monitoring and natural resource management\nForest resources, forest health, and restoration\nUrban conservation - infrastructure, climate resilience, land-use planning\nEcological consulting, field surveys, and technical reporting\nInvasive species management and biological control\nPlant science, soil health, and sustainable agriculture\nScience communication and public-facing environmental education"
   },
   {
     "objectID": "index.html#what-i-bring",
     "href": "index.html#what-i-bring",
     "title": "James Moran",
-    "section": "What I Bring",
-    "text": "What I Bring\n\nI connect field-based environmental experience with GIS, R, data visualization, and communication to create decision-ready products for conservation, restoration, monitoring, and outreach education."
+    "section": "",
+    "text": "I connect field-based environmental experience with GIS, R, data visualization, and communication to create decision-ready products for conservation, restoration, monitoring, and outreach education."
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "James Moran",
     "section": "",
-    "text": "GIS · R · Python · Environmental Data Analysis · Conservation Research\nI am a candidate for an M.S. in Forest Resources and Conservation with a concentration in Geomatics at the University of Florida. I am simultaneously obtaining my Geospatial Analysis certificate. My work combines GIS, environmental monitoring, ecological fieldwork, invasive species programs, plant health, biological control, ecosystem restoration, data visualization, and public outreach.\nI have supported state agency and university research programs through field work, spatial data organization, map production, records management, technical documentation, greenhouse and field support, laboratory procedures, and communication with scientists, land managers, agencies, stakeholders, students, and public audiences.\nRésumé (PDF) LinkedIn GitHub\n\n\n  \n  \n\n\n\n\n\n\nI organized field monitoring records and used R and GIS to map site visits, thrips detections, and biological control releases across Florida.\nOpen county release map Open site visits map Read the project\n\n\n\n\n\n\nChicago census-block map, regression figure, and scatterplot\n\n\nI combined census, green infrastructure, and environmental data to identify Chicago census blocks with high environmental risk and limited green infrastructure.\nView the Chicago analysis Open workflow diagram\n\n\n\nI used Python, ArcPy, GeoPandas, and Shapely to work with road networks, geodatabases, rasters, and GPS tracks. Explore 11 assignments with the concepts, tools, and code for each.\nExplore GIS programming assignments\n\n\n\n\n\n\nI supported USDA SARE research through soil and compost sampling, field plot maintenance, and outreach to Florida growers.\nRead about the soil health research\n\n\n\nI compared published case studies on invasive aquatic plants and synthesized how biological control fits into freshwater restoration.\nOpen research presentation (PDF) Read the research summary\n\n\n\n\n\n\nSlides and interactive presentations on Chicago green infrastructure, invasive plants, Florida water quality, and GIS.\nBrowse presentations\n\n\n\n\n\n\nRead my work on Chicago green infrastructure, butternut canker, tree health, and agricultural impacts on water quality.\nBrowse papers\n\n\n\n\n\n\nExplore my Chicago and Miami-Dade map series, invasive plant outreach materials, and field photos.\nBrowse maps and outreach\n\n\n\n\nEmail · LinkedIn · GitHub"
+    "text": "GIS · R · Python · Environmental Data Analysis · Conservation Research\nI am a candidate for an M.S. in Forest Resources and Conservation with a concentration in Geomatics at the University of Florida. I am simultaneously obtaining my Geospatial Analysis certificate. My work combines GIS, environmental monitoring, ecological fieldwork, invasive species programs, plant health, biological control, ecosystem restoration, data visualization, and public outreach.\nI have supported state agency and university research programs through field work, spatial data organization, map production, records management, technical documentation, greenhouse and field support, laboratory procedures, and communication with scientists, land managers, agencies, stakeholders, students, and public audiences.\n\nRésumé (PDF) LinkedIn GitHub\n\n\n\n  \n  \n\n\n\n\n\nConservation GIS\nEnvironmental monitoring and natural resource management\nForest resources, forest health, and restoration\nUrban conservation - infrastructure, climate resilience, land-use planning\nEcological consulting, field surveys, and technical reporting\nInvasive species management and biological control\nPlant science, soil health, and sustainable agriculture\nScience communication and public-facing environmental education\n\n\n\n\n\nI connect field-based environmental experience with GIS, R, data visualization, and communication to create decision-ready products for conservation, restoration, monitoring, and outreach education.\n\n\n\n\n\n\n\n\n\n\n\nOrange Creek watershed map highlighting restoration priority zones\n\n\nI used ArcGIS Pro and Python to identify 181 potential wetland restoration zones covering about 5,982 acres. I compared the results with the district’s restoration and conservation work to see where the model aligned with documented priorities.\nRead the Orange Creek case study View the priority map (PDF)\n\n\n\n\n\n\nI organized field monitoring records and used R and GIS to map site visits, thrips detections, and biological control releases across Florida.\nOpen county release map Open site visits map Read the project\n\n\n\n\n\n\nChicago census-block map, regression figure, and scatterplot\n\n\nI combined census, green infrastructure, and environmental data to identify Chicago census blocks with high environmental risk and limited green infrastructure.\nView the Chicago analysis Open workflow diagram\n\n\n\nI used Python, ArcPy, GeoPandas, and Shapely to work with road networks, geodatabases, rasters, and GPS tracks. Explore 11 assignments with the concepts, tools, and code for each.\nExplore GIS programming assignments\n\n\n\n\n\n\nI supported USDA SARE research through soil and compost sampling, field plot maintenance, and outreach to Florida growers.\nRead about the soil health research\n\n\n\nI compared published case studies on invasive aquatic plants and synthesized how biological control fits into freshwater restoration.\nOpen research presentation (PDF) Read the research summary\n\n\n\n\n\n\nSlides and interactive presentations on Chicago green infrastructure, invasive plants, Florida water quality, and GIS.\nBrowse presentations\n\n\n\n\n\n\nRead my work on Chicago green infrastructure, butternut canker, tree health, and agricultural impacts on water quality.\nBrowse papers\n\n\n\n\n\n\nExplore my Orange Creek, Chicago, and Miami-Dade maps, invasive plant outreach materials, and field photos.\nBrowse maps and outreach\n\n\n\n\nEmail · LinkedIn · GitHub"
   },
   {
     "objectID": "index.html#gis-and-environmental-analysis",
@@ -487,7 +487,7 @@
     "href": "index.html#maps-and-outreach",
     "title": "James Moran",
     "section": "",
-    "text": "Explore my Chicago and Miami-Dade map series, invasive plant outreach materials, and field photos.\nBrowse maps and outreach"
+    "text": "Explore my Orange Creek, Chicago, and Miami-Dade maps, invasive plant outreach materials, and field photos.\nBrowse maps and outreach"
   },
   {
     "objectID": "index.html#contact",
@@ -929,5 +929,19 @@
     "title": "Orange Creek Watershed Restoration Priority",
     "section": "Findings and interpretation",
     "text": "Findings and interpretation\nAbout 577 acres of the largest zone overlap the district’s Orange Creek Restoration Area. Across all zones, approximately 1,194 acres (20%) overlap fee ownership or easement boundaries in the PAD-US 4.1 layers I checked. The overlap identifies places where prior restoration or management should inform any follow-up. USGS PAD-US 4.1\nThe 2011 district plan covers a broader basin than this HUC10 study. Its conservation map shows acquired lands, easements, and proposed acquisitions. Its potential projects are unranked. The overlap with a documented restoration site supports the geographic relevance of this screening approach. The priority map directs field review toward specific patches, where drainage structures, seasonal water levels, ownership, and prior work can be evaluated. 2011 SWIM Plan, Figure 49\nSkills: ArcGIS Pro, Python, raster suitability modeling, vector overlay, and cartography."
+  },
+  {
+    "objectID": "index.html#orange-creek-watershed-restoration-priority",
+    "href": "index.html#orange-creek-watershed-restoration-priority",
+    "title": "James Moran",
+    "section": "",
+    "text": "Orange Creek watershed map highlighting restoration priority zones\n\n\nI used ArcGIS Pro and Python to identify 181 potential wetland restoration zones covering about 5,982 acres. I compared the results with the district’s restoration and conservation work to see where the model aligned with documented priorities.\nRead the Orange Creek case study View the priority map (PDF)"
+  },
+  {
+    "objectID": "maps-outreach.html#orange-creek-restoration",
+    "href": "maps-outreach.html#orange-creek-restoration",
+    "title": "Maps and Outreach",
+    "section": "Orange Creek Watershed Restoration Priority",
+    "text": "Orange Creek Watershed Restoration Priority\nThis suitability map shows 181 potential wetland restoration zones in north-central Florida. Numbered callouts identify the five largest zones.\n\n\n\nOrange Creek watershed priority map showing the five largest restoration zones\n\n\nView the priority map (PDF) · Read the Orange Creek case study"
   }
 ]
