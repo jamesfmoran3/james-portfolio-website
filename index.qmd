@@ -21,7 +21,7 @@ I am a candidate for an **M.S. in Forest Resources and Conservation** with a con
 I have supported state agency and university research programs through field work, spatial data organization, map production, records management, technical documentation, greenhouse and field support, laboratory procedures, and communication with scientists, land managers, agencies, stakeholders, students, and public audiences.
 
 ::: {.profile-links}
-[Résumé (PDF)](files/James-Moran-Resume.pdf){.portfolio-button} [LinkedIn](https://www.linkedin.com/in/james-moran-/){.portfolio-button .profile-linkedin} [GitHub](https://github.com/jamesfmoran3){.portfolio-button .profile-github}
+[CV (PDF)](files/James-Moran-Resume.pdf){.portfolio-button} [LinkedIn](https://www.linkedin.com/in/james-moran-/){.portfolio-button .profile-linkedin} [GitHub](https://github.com/jamesfmoran3){.portfolio-button .profile-github}
 :::
 ::::
 

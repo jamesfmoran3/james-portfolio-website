@@ -2,9 +2,9 @@
 title: "Resume"
 ---
 
-You can download my current resume here:
+Download my full curriculum vitae.
 
-[Download Resume](../files/James-Moran-Resume.pdf)
+[Download CV (PDF)](../files/James-Moran-Resume.pdf)
 
 ## Technical Skills
 
