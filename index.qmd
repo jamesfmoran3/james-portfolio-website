@@ -14,7 +14,7 @@ link-external-icon: false
 ::::: {.portfolio-profile}
 
 :::: {.portfolio-bio}
-GIS · R · Python · Environmental Data Analysis · Conservation Research
+GIS · R · Python · Environmental Data Analysis · Conservation Research · Urban Forestry
 
 I am a candidate for an **M.S. in Forest Resources and Conservation** with a concentration in Geomatics at the University of Florida. I am simultaneously obtaining my **Geospatial Analysis certificate**. My work combines GIS, environmental monitoring, ecological fieldwork, invasive species programs, plant health, biological control, ecosystem restoration, data visualization, and public outreach.
 

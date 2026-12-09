@@ -62,11 +62,15 @@ Urban heat island effects occur when built surfaces such as concrete, asphalt, r
 
 ![Conceptual diagram of the urban heat island effect](../assets/images/UHI.png)
 
+[Download R code for the urban heat island diagram (.R)](../files/chicago-gi/urban-heat-island-diagram.R){.btn .btn-outline-primary download="urban-heat-island-diagram.R"}
+
 ## Workflow Diagram
 
 The project workflow included data acquisition, data preparation, geospatial analysis in RStudio, hotspot classification, regression analysis, and final map/figure outputs.
 
 ![Workflow diagram for evaluating urban heat, income, flood risk, and green infrastructure planning in Chicago](../assets/images/methodology.png)
+
+[Download R code for the workflow diagram (.R)](../files/chicago-gi/chicago-workflow-diagram.R){.btn .btn-outline-primary download="chicago-workflow-diagram.R"}
 
 ## Selected Outputs
 
@@ -76,9 +80,13 @@ This figure shows census blocks classified by combined environmental risk and gr
 
 ![Chicago green infrastructure analysis map, regression figure, and scatterplot](../assets/images/CHI.png)
 
+[Download R code for the map, regression, and scatterplot (.R)](../files/chicago-gi/chicago-map-and-regression.R){.btn .btn-outline-primary download="chicago-map-and-regression.R"}
+
 ### Regression and Flood Susceptibility Analysis
 
 The regression output examined relationships between green infrastructure density and mean temperature, median income, and flood susceptibility. The scatterplot visualized the relationship between green infrastructure density and flood susceptibility across census blocks.
+
+The analysis script generates all three panels in the combined figure. To rerun the analysis and urban heat island scripts, put the original project data and illustration assets in the working directory using the paths in the scripts.
 
 ## Skills Demonstrated
 
