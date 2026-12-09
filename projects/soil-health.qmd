@@ -23,8 +23,9 @@ Soil health research connects biological, chemical, and physical soil processes 
 
 ## Skills Demonstrated
 
-<span class="tag">Soil health</span> <span class="tag">Sustainable agriculture</span> <span class="tag">Field research</span> <span class="tag">Soil sampling</span> <span class="tag">Plant-soil interactions</span> <span class="tag">Farmer outreach</span>
-
-## Relevance
-
-This experience supports environmental science, ecosystem restoration, agricultural certification, soil health, organic agriculture, watershed management, plant science, and conservation outreach roles.
+- Soil health
+- Sustainable agriculture
+- Microbiology
+- Molecular lab processes
+- Crop science
+- Stakeholder outreach
