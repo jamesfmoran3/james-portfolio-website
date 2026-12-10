@@ -68,14 +68,6 @@ I used ArcGIS Pro and Python to identify **181 potential wetland restoration zon
 ## GIS and Environmental Analysis
 
 ::: {.portfolio-card}
-### Brazilian Peppertree Biological Control Mapping
-
-I organized field monitoring records and used R and GIS to map site visits, thrips detections, and biological control releases across Florida.
-
-[Open county release map](assets/Maps/total-thrips-released-by-county.html?basemap=osm){.portfolio-button} [Open site visits map](assets/Maps/peppertree-site-visits-thrips-detections.html?basemap=osm){.portfolio-button} [Read the project](projects/brazilian-peppertree.qmd){.portfolio-link}
-:::
-
-::: {.portfolio-card}
 ### Chicago Green Infrastructure, Urban Heat, and Flood Risk
 
 [![Chicago census-block map, regression figure, and scatterplot](assets/images/CHI.png){.portfolio-preview fig-alt="Maps of Chicago census blocks, a regression coefficient plot, and a scatterplot of green infrastructure density and flood susceptibility."}](projects/chicago-gi.qmd)
@@ -88,58 +80,22 @@ I combined census, green infrastructure, and environmental data to identify Chic
 ::: {.portfolio-card}
 ### GIS Programming Coursework
 
-I used Python, ArcPy, GeoPandas, and Shapely to work with road networks, geodatabases, rasters, and GPS tracks. Explore 11 assignments with the concepts, tools, and code for each.
+I used Python, ArcPy, GeoPandas, Shapely, and PyQGIS to work with road networks, geodatabases, rasters, GPS tracks, and park boundaries. Explore 12 assignments with the concepts, tools, and code for each.
 
 [Explore GIS programming assignments](projects/gis-programming/index.qmd){.portfolio-button}
 :::
 
 ## Conservation and Applied Research
 
-::: {.portfolio-card}
-### Soil Health and Sustainable Agriculture
+- [Brazilian Peppertree Biological Control Mapping](projects/brazilian-peppertree.qmd) · [County release map](assets/Maps/total-thrips-released-by-county.html?basemap=osm) · [Site visits map](assets/Maps/peppertree-site-visits-thrips-detections.html?basemap=osm)
+- [Soil Health and Sustainable Agriculture](projects/soil-health.qmd) · USDA SARE fieldwork, sampling, and grower outreach
+- [Invasive Aquatic Plants and Eutrophication](projects/P2P.qmd) · [Research presentation (PDF)](files/P2P.pdf)
 
-I supported USDA SARE research through soil and compost sampling, field plot maintenance, and outreach to Florida growers.
+## Work Samples
 
-[Read about the soil health research](projects/soil-health.qmd){.portfolio-button}
-:::
-
-::: {.portfolio-card}
-### Invasive Aquatic Plants and Eutrophication
-
-I compared published case studies on invasive aquatic plants and synthesized how biological control fits into freshwater restoration.
-
-[Open research presentation (PDF)](files/P2P.pdf){.portfolio-button} [Read the research summary](projects/P2P.qmd){.portfolio-link}
-:::
-
-## Presentations
-
-::: {.portfolio-card}
-### Research Presentations and StoryMaps
-
-Slides and interactive presentations on Chicago green infrastructure, invasive plants, Florida water quality, and GIS.
-
-[Browse presentations](presentations.qmd){.portfolio-button}
-:::
-
-## Papers
-
-::: {.portfolio-card}
-### Course Papers and Field Reports
-
-Read my work on Chicago green infrastructure, butternut canker, tree health, and agricultural impacts on water quality.
-
-[Browse papers](papers.qmd){.portfolio-button}
-:::
-
-## Maps and Outreach
-
-::: {.portfolio-card}
-### Maps, Field Photos, and Outreach Materials
-
-Explore my Orange Creek, Chicago, and Miami-Dade maps, invasive plant outreach materials, and field photos.
-
-[Browse maps and outreach](maps-outreach.qmd){.portfolio-button}
-:::
+- [Presentations and StoryMaps](presentations.qmd)
+- [Papers and field reports](papers.qmd)
+- [Maps, field photos, and outreach materials](maps-outreach.qmd)
 
 ## Contact
 

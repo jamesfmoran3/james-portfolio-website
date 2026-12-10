@@ -48,3 +48,7 @@ I built a Jupyter notebook that assigned shipping ports to U.S. states and class
 ### [Assignment 11 · GPS Track Analysis with GeoPandas and Shapely](assignment-11.qmd)
 
 I converted timestamped GPS measurements into a route and exported the route and activity statistics as a shapefile.
+
+### [Assignment 12 · Park Convex Hulls with PyQGIS](assignment-12.qmd)
+
+I used PyQGIS to build a convex hull for each park, measure its area on the WGS 84 ellipsoid, and export the results as a shapefile.

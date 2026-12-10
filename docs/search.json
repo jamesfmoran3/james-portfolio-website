@@ -427,69 +427,6 @@
     "text": "Contact\nJames Moran\nGainesville, Florida\nEmail: james.f.moran3@gmail.com\nLinkedIn: https://www.linkedin.com/in/james-moran-/\nGitHub: https://github.com/jamesfmoran3"
   },
   {
-    "objectID": "index.html#career-interests",
-    "href": "index.html#career-interests",
-    "title": "James Moran",
-    "section": "",
-    "text": "Conservation GIS\nEnvironmental monitoring and natural resource management\nForest resources, forest health, and restoration\nUrban conservation - infrastructure, climate resilience, land-use planning\nEcological consulting, field surveys, and technical reporting\nInvasive species management and biological control\nPlant science, soil health, and sustainable agriculture\nScience communication and public-facing environmental education"
-  },
-  {
-    "objectID": "index.html#what-i-bring",
-    "href": "index.html#what-i-bring",
-    "title": "James Moran",
-    "section": "",
-    "text": "I connect field-based environmental experience with GIS, R, data visualization, and communication to create decision-ready products for conservation, restoration, monitoring, and outreach education."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "James Moran",
-    "section": "",
-    "text": "GIS · R · Python · Environmental Data Analysis · Conservation Research · Urban Forestry\nI am a candidate for an M.S. in Forest Resources and Conservation with a concentration in Geomatics at the University of Florida. I am simultaneously obtaining my Geospatial Analysis certificate. My work combines GIS, environmental monitoring, ecological fieldwork, invasive species programs, plant health, biological control, ecosystem restoration, data visualization, and public outreach.\nI have supported state agency and university research programs through field work, spatial data organization, map production, records management, technical documentation, greenhouse and field support, laboratory procedures, and communication with scientists, land managers, agencies, stakeholders, students, and public audiences.\n\nCV (PDF) LinkedIn GitHub\n\n\n\n  \n  \n\n\n\n\n\nConservation GIS\nEnvironmental monitoring and natural resource management\nForest resources, forest health, and restoration\nUrban conservation - infrastructure, climate resilience, land-use planning\nEcological consulting, field surveys, and technical reporting\nInvasive species management and biological control\nPlant science, soil health, and sustainable agriculture\nScience communication and public-facing environmental education\n\n\n\n\n\nI connect field-based environmental experience with GIS, R, data visualization, and communication to create decision-ready products for conservation, restoration, monitoring, and outreach education.\n\n\n\n\n\n\n\n\n\n\n\nOrange Creek watershed map highlighting restoration priority zones\n\n\nI used ArcGIS Pro and Python to identify 181 potential wetland restoration zones covering about 5,982 acres. I compared the results with the district’s restoration and conservation work to see where the model aligned with documented priorities.\nRead the Orange Creek case study View the priority map (PDF)\n\n\n\n\n\n\nI organized field monitoring records and used R and GIS to map site visits, thrips detections, and biological control releases across Florida.\nOpen county release map Open site visits map Read the project\n\n\n\n\n\n\nChicago census-block map, regression figure, and scatterplot\n\n\nI combined census, green infrastructure, and environmental data to identify Chicago census blocks with high environmental risk and limited green infrastructure.\nView the Chicago analysis Open workflow diagram\n\n\n\nI used Python, ArcPy, GeoPandas, and Shapely to work with road networks, geodatabases, rasters, and GPS tracks. Explore 11 assignments with the concepts, tools, and code for each.\nExplore GIS programming assignments\n\n\n\n\n\n\nI supported USDA SARE research through soil and compost sampling, field plot maintenance, and outreach to Florida growers.\nRead about the soil health research\n\n\n\nI compared published case studies on invasive aquatic plants and synthesized how biological control fits into freshwater restoration.\nOpen research presentation (PDF) Read the research summary\n\n\n\n\n\n\nSlides and interactive presentations on Chicago green infrastructure, invasive plants, Florida water quality, and GIS.\nBrowse presentations\n\n\n\n\n\n\nRead my work on Chicago green infrastructure, butternut canker, tree health, and agricultural impacts on water quality.\nBrowse papers\n\n\n\n\n\n\nExplore my Orange Creek, Chicago, and Miami-Dade maps, invasive plant outreach materials, and field photos.\nBrowse maps and outreach\n\n\n\n\nEmail · LinkedIn · GitHub"
-  },
-  {
-    "objectID": "index.html#gis-and-environmental-analysis",
-    "href": "index.html#gis-and-environmental-analysis",
-    "title": "James Moran",
-    "section": "",
-    "text": "I organized field monitoring records and used R and GIS to map site visits, thrips detections, and biological control releases across Florida.\nOpen county release map Open site visits map Read the project\n\n\n\n\n\n\nChicago census-block map, regression figure, and scatterplot\n\n\nI combined census, green infrastructure, and environmental data to identify Chicago census blocks with high environmental risk and limited green infrastructure.\nView the Chicago analysis Open workflow diagram\n\n\n\nI used Python, ArcPy, GeoPandas, and Shapely to work with road networks, geodatabases, rasters, and GPS tracks. Explore 11 assignments with the concepts, tools, and code for each.\nExplore GIS programming assignments"
-  },
-  {
-    "objectID": "index.html#conservation-and-applied-research",
-    "href": "index.html#conservation-and-applied-research",
-    "title": "James Moran",
-    "section": "",
-    "text": "I supported USDA SARE research through soil and compost sampling, field plot maintenance, and outreach to Florida growers.\nRead about the soil health research\n\n\n\nI compared published case studies on invasive aquatic plants and synthesized how biological control fits into freshwater restoration.\nOpen research presentation (PDF) Read the research summary"
-  },
-  {
-    "objectID": "index.html#presentations",
-    "href": "index.html#presentations",
-    "title": "James Moran",
-    "section": "",
-    "text": "Slides and interactive presentations on Chicago green infrastructure, invasive plants, Florida water quality, and GIS.\nBrowse presentations"
-  },
-  {
-    "objectID": "index.html#papers",
-    "href": "index.html#papers",
-    "title": "James Moran",
-    "section": "",
-    "text": "Read my work on Chicago green infrastructure, butternut canker, tree health, and agricultural impacts on water quality.\nBrowse papers"
-  },
-  {
-    "objectID": "index.html#maps-and-outreach",
-    "href": "index.html#maps-and-outreach",
-    "title": "James Moran",
-    "section": "",
-    "text": "Explore my Orange Creek, Chicago, and Miami-Dade maps, invasive plant outreach materials, and field photos.\nBrowse maps and outreach"
-  },
-  {
-    "objectID": "index.html#contact",
-    "href": "index.html#contact",
-    "title": "James Moran",
-    "section": "",
-    "text": "Email · LinkedIn · GitHub"
-  },
-  {
     "objectID": "papers.html",
     "href": "papers.html",
     "title": "Papers",
@@ -868,13 +805,6 @@
     "text": "Code\nRun the notebook in an ArcPy-enabled Jupyter kernel with Ports.gdb in the notebook’s working folder. The published notebook starts with cleared outputs and uses the current working folder for its paths.\nDownload Jupyter notebook\n\nImports and workspace\n#imports and workspace\nfrom pathlib import Path\nimport urllib.request\nimport shutil\nimport arcpy\n\nwkDir = Path.cwd()\ngdb = wkDir / \"Ports.gdb\"\n\narcpy.env.workspace = str(gdb)\narcpy.env.overwriteOutput = True\n\nprint(\"Workspace:\", wkDir)\nprint(\"Geodatabase exists:\", arcpy.Exists(str(gdb)))\n\n\nGet Natural Earth data\n#download data\nbase = \"https://d2ad6b4ur7yvpq.cloudfront.net/naturalearth-3.3.0/\"\n\ndatasets = {\n    \"ports\": \"ne_10m_ports.geojson\",\n    \"rivers\": \"ne_50m_rivers_lake_centerlines.geojson\",\n    \"lakes\": \"ne_10m_lakes.geojson\",\n    \"coastline\": \"ne_50m_coastline.geojson\",\n    \"states\": \"ne_110m_admin_1_states_provinces.geojson\"\n}\n\nfor name, source in datasets.items():\n    urllib.request.urlretrieve(\n        base + source,\n        str(wkDir / f\"{name}.json\")\n    )\n    print(f\"Downloaded {name}\")\n\n\nConvert GeoJSON to feature classes\n#convert JSON to feature classes\ngeometry_types = {\n    \"ports\": \"POINT\",\n    \"rivers\": \"POLYLINE\",\n    \"lakes\": \"POLYGON\",\n    \"coastline\": \"POLYLINE\",\n    \"states\": \"POLYGON\"\n}\n\nfor name, geometry in geometry_types.items():\n    conversion_file = wkDir / f\"{name}.geojson\"\n    shutil.copyfile(wkDir / f\"{name}.json\", conversion_file)\n\n    arcpy.conversion.JSONToFeatures(\n        str(conversion_file),\n        str(gdb / name),\n        geometry\n    )\n    print(f\"Created {name}\")\n\n\nAssign ports to states\n#assign ports to states using intersect\narcpy.analysis.Intersect(\n    [\"ports\", \"states\"],\n    str(gdb / \"USPorts\"),\n    \"ALL\"\n)\n\nprint(\"US port records:\", arcpy.management.GetCount(\"USPorts\")[0])\nprint([field.name for field in arcpy.ListFields(\"USPorts\")])\n\n\nFind the nearest water feature\n#find nearest water feature \narcpy.analysis.Near(\n    in_features=\"USPorts\",\n    near_features=[\"rivers\", \"lakes\", \"coastline\"],\n    method=\"GEODESIC\"\n)\n\n\nCount port categories\n#label/count categories\nif \"NearClass\" not in [f.name for f in arcpy.ListFields(\"USPorts\")]:\n    arcpy.management.AddField(\n        \"USPorts\", \"NearClass\", \"TEXT\", field_length=20\n    )\n\nwith arcpy.da.UpdateCursor(\n    \"USPorts\", [\"NEAR_FC\", \"NearClass\"]\n) as cursor:\n    for row in cursor:\n        row[1] = Path(row[0]).name if row[0] else \"Unknown\"\n        cursor.updateRow(row)\n\ncounts = {\"rivers\": 0, \"lakes\": 0, \"coastline\": 0, \"Unknown\": 0}\n\nwith arcpy.da.SearchCursor(\"USPorts\", [\"NearClass\"]) as cursor:\n    for (category,) in cursor:\n        counts[category] += 1\n\ndescription = (\n    f\"River ports: {counts['rivers']}; \"\n    f\"lake ports: {counts['lakes']}; \"\n    f\"coastline ports: {counts['coastline']}\"\n)\n\nprint(description)\nprint(\"Unclassified:\", counts[\"Unknown\"])\n\n\nCreate the stacked bar chart\n#create stacked bar chart\nstate_field = \"name_1\"\n\nc = arcpy.charts.Bar(\n    x=state_field,\n    aggregation=\"COUNT\",\n    splitCategory=\"NearClass\",\n    multiSeriesDisplay=\"stacked\",\n    title=\"Ports in US States\",\n    xTitle=\"State\",\n    yTitle=\"Number of ports\",\n    description=description,\n    dataSource=str(gdb / \"USPorts\")\n)\n\nprint(description)\nc"
   },
   {
-    "objectID": "projects/gis-programming/index.html",
-    "href": "projects/gis-programming/index.html",
-    "title": "GIS Programming Coursework",
-    "section": "",
-    "text": "In GIS 6103, I used Python to work with road networks, feature classes, raster scenarios, and GPS tracks. These pages describe what I learned and show the code behind each exercise.\n\nAssignment 1 · ArcGIS Pro Python Setup\nI configured the ArcGIS Pro Python environment in VS Code and IDLE and verified it by running a supplied feature-selection script.\n\n\nAssignment 2 · Loops and Object-Oriented Foundations\nI built a Python program that validates an integer and calculates its factorial two ways.\n\n\nAssignment 3 · Road Network Node Degree\nI read a road-segment table and built a lookup that reports the number of segments connected to a selected node.\n\n\nAssignment 4 · Kernel Density and Raster Masking\nI projected termite observation points, built a kernel density surface, and masked it to Miami’s boundary.\n\n\nAssignment 5 · Spatial Data Management and Inventory\nI created a powerline feature class and wrote a script to inventory the spatial datasets in a Wilson, North Carolina workspace.\n\n\nAssignment 6 · ArcPy Cursors and Parcel Proximity\nI used cursors to clean a parcel layer, query property attributes, and count parcel centroids near a school in Coral Gables.\n\n\nAssignment 7 · Polygon Geometry from GPS Points\nI converted GPS vertices grouped by street block into polygon features, then reported their areas.\n\n\nAssignment 8 · Raster Inundation Scenarios\nI combined three sea-level-rise rasters with three hurricane inundation rasters and measured the effect on residential cells across nine scenarios.\n\n\nAssignment 9 · Parameterized K-Means Script Tool\nI built an ArcGIS Pro script tool that clusters selected San Francisco crime records by projected coordinates and summarizes the share of Sunday incidents within each cluster.\n\n\nAssignment 10 · U.S. Port Analysis in Jupyter\nI built a Jupyter notebook that assigned shipping ports to U.S. states and classified each port by the closest river, lake, or coastline feature.\n\n\nAssignment 11 · GPS Track Analysis with GeoPandas and Shapely\nI converted timestamped GPS measurements into a route and exported the route and activity statistics as a shapefile."
-  },
-  {
     "objectID": "projects/resume.html",
     "href": "projects/resume.html",
     "title": "Resume",
@@ -924,6 +854,34 @@
     "text": "Findings and interpretation\nAbout 577 acres of the largest zone overlap the district’s Orange Creek Restoration Area. Across all zones, approximately 1,194 acres (20%) overlap fee ownership or easement boundaries in the PAD-US 4.1 layers I checked. The overlap identifies places where prior restoration or management should inform any follow-up. USGS PAD-US 4.1\nThe 2011 district plan covers a broader basin than this HUC10 study. Its conservation map shows acquired lands, easements, and proposed acquisitions. Its potential projects are unranked. The overlap with a documented restoration site supports the geographic relevance of this screening approach. The priority map directs field review toward specific patches, where drainage structures, seasonal water levels, ownership, and prior work can be evaluated. 2011 SWIM Plan, Figure 49\nSkills: ArcGIS Pro, Python, raster suitability modeling, vector overlay, and cartography."
   },
   {
+    "objectID": "maps-outreach.html#orange-creek-restoration",
+    "href": "maps-outreach.html#orange-creek-restoration",
+    "title": "Maps and Outreach",
+    "section": "Orange Creek Watershed Restoration Priority",
+    "text": "Orange Creek Watershed Restoration Priority\nThis suitability map shows 181 potential wetland restoration zones in north-central Florida. Numbered callouts identify the five largest zones.\n\n\n\nOrange Creek watershed priority map showing the five largest restoration zones\n\n\nView the priority map (PDF) · Read the Orange Creek case study"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "James Moran",
+    "section": "",
+    "text": "GIS · R · Python · Environmental Data Analysis · Conservation Research · Urban Forestry\nI am a candidate for an M.S. in Forest Resources and Conservation with a concentration in Geomatics at the University of Florida. I am simultaneously obtaining my Geospatial Analysis certificate. My work combines GIS, environmental monitoring, ecological fieldwork, invasive species programs, plant health, biological control, ecosystem restoration, data visualization, and public outreach.\nI have supported state agency and university research programs through field work, spatial data organization, map production, records management, technical documentation, greenhouse and field support, laboratory procedures, and communication with scientists, land managers, agencies, stakeholders, students, and public audiences.\n\nCV (PDF) LinkedIn GitHub\n\n\n\n  \n  \n\n\n\n\n\nConservation GIS\nEnvironmental monitoring and natural resource management\nForest resources, forest health, and restoration\nUrban conservation - infrastructure, climate resilience, land-use planning\nEcological consulting, field surveys, and technical reporting\nInvasive species management and biological control\nPlant science, soil health, and sustainable agriculture\nScience communication and public-facing environmental education\n\n\n\n\n\nI connect field-based environmental experience with GIS, R, data visualization, and communication to create decision-ready products for conservation, restoration, monitoring, and outreach education.\n\n\n\n\n\n\n\n\n\n\n\nOrange Creek watershed map highlighting restoration priority zones\n\n\nI used ArcGIS Pro and Python to identify 181 potential wetland restoration zones covering about 5,982 acres. I compared the results with the district’s restoration and conservation work to see where the model aligned with documented priorities.\nRead the Orange Creek case study View the priority map (PDF)\n\n\n\n\n\n\n\n\n\nChicago census-block map, regression figure, and scatterplot\n\n\nI combined census, green infrastructure, and environmental data to identify Chicago census blocks with high environmental risk and limited green infrastructure.\nView the Chicago analysis Open workflow diagram\n\n\n\nI used Python, ArcPy, GeoPandas, Shapely, and PyQGIS to work with road networks, geodatabases, rasters, GPS tracks, and park boundaries. Explore 12 assignments with the concepts, tools, and code for each.\nExplore GIS programming assignments\n\n\n\n\n\nBrazilian Peppertree Biological Control Mapping · County release map · Site visits map\nSoil Health and Sustainable Agriculture · USDA SARE fieldwork, sampling, and grower outreach\nInvasive Aquatic Plants and Eutrophication · Research presentation (PDF)\n\n\n\n\n\nPresentations and StoryMaps\nPapers and field reports\nMaps, field photos, and outreach materials\n\n\n\n\nEmail · LinkedIn · GitHub"
+  },
+  {
+    "objectID": "index.html#career-interests",
+    "href": "index.html#career-interests",
+    "title": "James Moran",
+    "section": "",
+    "text": "Conservation GIS\nEnvironmental monitoring and natural resource management\nForest resources, forest health, and restoration\nUrban conservation - infrastructure, climate resilience, land-use planning\nEcological consulting, field surveys, and technical reporting\nInvasive species management and biological control\nPlant science, soil health, and sustainable agriculture\nScience communication and public-facing environmental education"
+  },
+  {
+    "objectID": "index.html#what-i-bring",
+    "href": "index.html#what-i-bring",
+    "title": "James Moran",
+    "section": "",
+    "text": "I connect field-based environmental experience with GIS, R, data visualization, and communication to create decision-ready products for conservation, restoration, monitoring, and outreach education."
+  },
+  {
     "objectID": "index.html#orange-creek-watershed-restoration-priority",
     "href": "index.html#orange-creek-watershed-restoration-priority",
     "title": "James Moran",
@@ -931,10 +889,73 @@
     "text": "Orange Creek watershed map highlighting restoration priority zones\n\n\nI used ArcGIS Pro and Python to identify 181 potential wetland restoration zones covering about 5,982 acres. I compared the results with the district’s restoration and conservation work to see where the model aligned with documented priorities.\nRead the Orange Creek case study View the priority map (PDF)"
   },
   {
-    "objectID": "maps-outreach.html#orange-creek-restoration",
-    "href": "maps-outreach.html#orange-creek-restoration",
-    "title": "Maps and Outreach",
-    "section": "Orange Creek Watershed Restoration Priority",
-    "text": "Orange Creek Watershed Restoration Priority\nThis suitability map shows 181 potential wetland restoration zones in north-central Florida. Numbered callouts identify the five largest zones.\n\n\n\nOrange Creek watershed priority map showing the five largest restoration zones\n\n\nView the priority map (PDF) · Read the Orange Creek case study"
+    "objectID": "index.html#gis-and-environmental-analysis",
+    "href": "index.html#gis-and-environmental-analysis",
+    "title": "James Moran",
+    "section": "",
+    "text": "Chicago census-block map, regression figure, and scatterplot\n\n\nI combined census, green infrastructure, and environmental data to identify Chicago census blocks with high environmental risk and limited green infrastructure.\nView the Chicago analysis Open workflow diagram\n\n\n\nI used Python, ArcPy, GeoPandas, Shapely, and PyQGIS to work with road networks, geodatabases, rasters, GPS tracks, and park boundaries. Explore 12 assignments with the concepts, tools, and code for each.\nExplore GIS programming assignments"
+  },
+  {
+    "objectID": "index.html#conservation-and-applied-research",
+    "href": "index.html#conservation-and-applied-research",
+    "title": "James Moran",
+    "section": "",
+    "text": "Brazilian Peppertree Biological Control Mapping · County release map · Site visits map\nSoil Health and Sustainable Agriculture · USDA SARE fieldwork, sampling, and grower outreach\nInvasive Aquatic Plants and Eutrophication · Research presentation (PDF)"
+  },
+  {
+    "objectID": "index.html#work-samples",
+    "href": "index.html#work-samples",
+    "title": "James Moran",
+    "section": "",
+    "text": "Presentations and StoryMaps\nPapers and field reports\nMaps, field photos, and outreach materials"
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "James Moran",
+    "section": "",
+    "text": "Email · LinkedIn · GitHub"
+  },
+  {
+    "objectID": "projects/gis-programming/index.html",
+    "href": "projects/gis-programming/index.html",
+    "title": "GIS Programming Coursework",
+    "section": "",
+    "text": "In GIS 6103, I used Python to work with road networks, feature classes, raster scenarios, and GPS tracks. These pages describe what I learned and show the code behind each exercise.\n\nAssignment 1 · ArcGIS Pro Python Setup\nI configured the ArcGIS Pro Python environment in VS Code and IDLE and verified it by running a supplied feature-selection script.\n\n\nAssignment 2 · Loops and Object-Oriented Foundations\nI built a Python program that validates an integer and calculates its factorial two ways.\n\n\nAssignment 3 · Road Network Node Degree\nI read a road-segment table and built a lookup that reports the number of segments connected to a selected node.\n\n\nAssignment 4 · Kernel Density and Raster Masking\nI projected termite observation points, built a kernel density surface, and masked it to Miami’s boundary.\n\n\nAssignment 5 · Spatial Data Management and Inventory\nI created a powerline feature class and wrote a script to inventory the spatial datasets in a Wilson, North Carolina workspace.\n\n\nAssignment 6 · ArcPy Cursors and Parcel Proximity\nI used cursors to clean a parcel layer, query property attributes, and count parcel centroids near a school in Coral Gables.\n\n\nAssignment 7 · Polygon Geometry from GPS Points\nI converted GPS vertices grouped by street block into polygon features, then reported their areas.\n\n\nAssignment 8 · Raster Inundation Scenarios\nI combined three sea-level-rise rasters with three hurricane inundation rasters and measured the effect on residential cells across nine scenarios.\n\n\nAssignment 9 · Parameterized K-Means Script Tool\nI built an ArcGIS Pro script tool that clusters selected San Francisco crime records by projected coordinates and summarizes the share of Sunday incidents within each cluster.\n\n\nAssignment 10 · U.S. Port Analysis in Jupyter\nI built a Jupyter notebook that assigned shipping ports to U.S. states and classified each port by the closest river, lake, or coastline feature.\n\n\nAssignment 11 · GPS Track Analysis with GeoPandas and Shapely\nI converted timestamped GPS measurements into a route and exported the route and activity statistics as a shapefile.\n\n\nAssignment 12 · Park Convex Hulls with PyQGIS\nI used PyQGIS to build a convex hull for each park, measure its area on the WGS 84 ellipsoid, and export the results as a shapefile."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-12.html",
+    "href": "projects/gis-programming/assignment-12.html",
+    "title": "Park Convex Hulls with PyQGIS",
+    "section": "",
+    "text": "All GIS programming assignments\nI used PyQGIS to build a convex hull for each park, measure its area on the WGS 84 ellipsoid, and export the results as a shapefile."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-12.html#what-i-learned",
+    "href": "projects/gis-programming/assignment-12.html#what-i-learned",
+    "title": "Park Convex Hulls with PyQGIS",
+    "section": "What I learned",
+    "text": "What I learned\n\nI checked that the input layer opened successfully and that each park geometry and resulting hull were present before adding an output feature.\nI used a convex hull to create the smallest convex polygon that encloses each park, then measured the hull’s area in square meters.\nI preserved the park name and district, added an area field, and exported the in-memory polygons to an ESRI Shapefile."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-12.html#python-tools",
+    "href": "projects/gis-programming/assignment-12.html#python-tools",
+    "title": "Park Convex Hulls with PyQGIS",
+    "section": "Python tools",
+    "text": "Python tools\npathlib.Path, loops, exception handling, and PyQt’s QMetaType for defining attribute types."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-12.html#spatial-analysis-tools",
+    "href": "projects/gis-programming/assignment-12.html#spatial-analysis-tools",
+    "title": "Park Convex Hulls with PyQGIS",
+    "section": "Spatial analysis tools",
+    "text": "Spatial analysis tools\nPyQGIS QgsVectorLayer, QgsGeometry.convexHull(), QgsDistanceArea, and QgsVectorFileWriter."
+  },
+  {
+    "objectID": "projects/gis-programming/assignment-12.html#code",
+    "href": "projects/gis-programming/assignment-12.html#code",
+    "title": "Park Convex Hulls with PyQGIS",
+    "section": "Code",
+    "text": "Code\nRun the script from an initialized QGIS Python session. It reads the course parks.shp and its companion files from the script’s folder, then writes convexhull.shp to the same folder.\nDownload Python script\nfrom pathlib import Path\n\nfrom qgis.core import (\n    QgsVectorLayer,\n    QgsProject,\n    QgsField,\n    QgsFeature,\n    QgsDistanceArea,\n    QgsVectorFileWriter\n)\n\nfrom qgis.PyQt.QtCore import QMetaType\n\n\n# workspace\nwork_dir = Path(__file__).resolve().parent\n\ninput_path = work_dir / \"parks.shp\"\noutput_path = work_dir / \"convexhull.shp\"\n\nprint(\"Input file exists:\", input_path.exists())\n# load shapefile\nplayer = QgsVectorLayer(\n    str(input_path),\n    \"parks\",\n    \"ogr\"\n)\n\nif not player.isValid():\n    raise RuntimeError(\"Could not load parks.shp.\")\n\nprint(\"Input feature count:\", player.featureCount())\nprint(\"Input CRS:\", player.crs().authid())\nprint(\"Input fields:\", player.fields().names())\n# create output layer\nconvexhull_layer = QgsVectorLayer(\n    \"Polygon\",\n    \"convexhull_memory\",\n    \"memory\"\n)\n\n# hull CRS is same as input\nconvexhull_layer.setCrs(player.crs())\n\nprovider = convexhull_layer.dataProvider()\n\n# define output attributes\nprovider.addAttributes([\n    QgsField(\n        \"parkname\",\n        QMetaType.Type.QString,\n        len=100\n    ),\n    QgsField(\n        \"district\",\n        QMetaType.Type.Int\n    ),\n    QgsField(\n        \"area\",\n        QMetaType.Type.Double,\n        len=20,\n        prec=2\n    )\n])\n\nconvexhull_layer.updateFields()\n# use the WGS84 ellipsoid\nda = QgsDistanceArea()\n\nda.setSourceCrs(\n    player.crs(),\n    QgsProject.instance().transformContext()\n)\n\nda.setEllipsoid(\"WGS84\")\nprint(\"\\nCONVEX HULL RESULTS\")\nprint(\"Area units: square meters; ellipsoid: WGS84\\n\")\n\ncount = 0\n\nfor parkfeat in player.getFeatures():\n    # park geometry\n    geom = parkfeat.geometry()\n\n    if geom.isNull() or geom.isEmpty():\n        raise ValueError(\n            f\"Park feature {parkfeat.id()} has no geometry.\"\n        )\n\n    # Construct  convex hull\n    ch = geom.convexHull()\n\n    if ch.isNull() or ch.isEmpty():\n        raise ValueError(\n            f\"Could not construct hull for feature {parkfeat.id()}.\"\n        )\n\n    # Measure  convex hull \n    areaCH = da.measureArea(ch)\n\n    # input feature attributes\n    parkname = parkfeat.attribute(\"SITE_NAME\")\n    district = parkfeat.attribute(\"DISTRICT\")\n\n    # new output feature with the new fields\n    f = QgsFeature(convexhull_layer.fields())\n    f.setGeometry(ch)\n    f.setAttributes([\n        parkname,\n        district,\n        areaCH\n    ])\n\n    if not provider.addFeature(f):\n        raise RuntimeError(\n            f\"Could not add the hull for {parkname}.\"\n        )\n\n    count += 1\n\n    print(\n        f\"{parkname}, district: {district}, \"\n        f\"convex hull area: {areaCH:,.2f} m²\"\n    )\n\nconvexhull_layer.updateExtents()\n\nprint(f\"\\nTotal convex hull features created: {count}\")\n# export to shp\noptions = QgsVectorFileWriter.SaveVectorOptions()\noptions.driverName = \"ESRI Shapefile\"\noptions.fileEncoding = \"UTF-8\"\n\nresult = QgsVectorFileWriter.writeAsVectorFormatV3(\n    convexhull_layer,\n    str(output_path),\n    QgsProject.instance().transformContext(),\n    options\n)\n\n# error code\nif result[0] == QgsVectorFileWriter.NoError:\n    print(f\"\\nExport successful: {output_path}\")\nelse:\n    raise RuntimeError(f\"Export failed: {result}\")"
   }
 ]
