@@ -30,8 +30,8 @@ website:
           - href: maps-outreach.qmd
             text: Maps and Outreach
     right:
-      - href: projects/resume.qmd
-        text: Résumé
+      - href: files/James-Moran-Resume.pdf
+        text: C.V.
       - href: contact.qmd
         text: Contact
       - icon: linkedin
@@ -57,3 +57,9 @@ format:
     smooth-scroll: true
     link-external-icon: true
     link-external-newwindow: true
+    include-after-body:
+      - text: |
+          <script>
+            const cvNavLink = document.querySelector('#quarto-header a[href$="files/James-Moran-Resume.pdf"]');
+            if (cvNavLink) cvNavLink.setAttribute("download", "James-Moran-Resume.pdf");
+          </script>
