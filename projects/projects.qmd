@@ -36,6 +36,14 @@ Sustainable agriculture research involving soil health, compost samples, benefic
 
 ------------------------------------------------------------------------
 
+### [Forest Health Fact Sheets](forest-health-fact-sheets.qmd)
+
+An illustrated guide to recognizing maple leafcutter moth damage, following the insect’s life cycle, and interpreting Florida collection records.
+
+**Skills:** forest entomology, science writing, visual communication
+
+------------------------------------------------------------------------
+
 ### Applied Statistics and JMP/R Analysis
 
 Selected coursework and research examples using R and JMP for statistical analysis, visualization, and interpretation.

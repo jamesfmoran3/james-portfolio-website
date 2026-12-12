@@ -111,6 +111,10 @@ Design samples for staff events and the Florida State Collection of Arthropods t
 
 :::
 
+## Forest Health Fact Sheets
+
+My [maple leafcutter moth guide](projects/forest-health-fact-sheets.qmd) pairs photographs of leaf damage with the stages of the insect’s life cycle.
+
 ## Sustainable Agriculture Outreach
 
 I helped update the UF/IFAS USDA SARE project website and its educational materials. The topic images below are credited to the UF/IFAS project site.

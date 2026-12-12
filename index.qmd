@@ -93,6 +93,7 @@ I used Python, ArcPy, GeoPandas, Shapely, and PyQGIS to work with road networks,
 
 ## Work Samples
 
+- [Forest Health Fact Sheets](projects/forest-health-fact-sheets.qmd) · Maple leafcutter moth
 - [Presentations and StoryMaps](presentations.qmd)
 - [Papers and field reports](papers.qmd)
 - [Maps, field photos, and outreach materials](maps-outreach.qmd)
