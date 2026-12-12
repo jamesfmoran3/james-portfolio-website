@@ -26,16 +26,6 @@ A review of butternut canker, its effects on native butternut populations, and a
 :::
 
 ::: {.portfolio .portfolio-card .portfolio-library-item}
-## Tree Health Field Assessment
-
-**FNR 6505 · Field report**
-
-Photographic observations of tree health in Gainesville, with field notes distinguishing signs, symptoms, and possible causes at tree and stand scales.
-
-[Read field report (PDF)](files/papers/tree-health-field-assessment.pdf?v=d156a3e0){.portfolio-button}
-:::
-
-::: {.portfolio .portfolio-card .portfolio-library-item}
 ## Factory Farms and Their Impact on Water Quality
 
 **SWS 4233 · Course paper**

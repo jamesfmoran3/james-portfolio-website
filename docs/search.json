@@ -326,7 +326,7 @@
     "href": "presentations.html",
     "title": "Presentations",
     "section": "",
-    "text": "FNR 6615C · Ecological Data Visualization\nR figures connect the urban heat island effect, census-block green infrastructure, and socioeconomic vulnerability.\nView presentation (PDF) View project\n\n\n\nFNR 5405 · GIS presentation\nA spatial analysis of green infrastructure distribution and climate susceptibility, with maps comparing proposed areas of priority.\nView presentation (PDF)\n\n\n\nFNR 5015 · Principles to Practice\nA literature-based presentation on invasive aquatic plants, biological control, and freshwater restoration.\nView presentation (PDF) Read the project summary\n\n\n\nStakeholder presentation · UF Master Gardeners\nA presentation for the UF Master Gardeners in Levy County on Brazilian peppertree biological control.\nView public project maps Original StoryMap (ArcGIS sign-in)\n\n\n\nDCP 2001 · GIS presentation\nAlexandria O’Donovan and I compared Miami-Dade County public elementary school performance in 2019, before COVID-19, with 2021, after school closures and the shift to remote learning. Using Florida’s school grades, which incorporate standardized test results, we mapped changes in performance and used a weighted raster analysis to identify school zones that could benefit from additional support.\nView the map series Open StoryMap\n\n\n\nBiology research proposal · 2022\nA research proposal on how severe weather and runoff may affect microplastic contamination in Florida marine environments. This copy contains the slides.\nDownload slides (PowerPoint)\n\n\n\nBotanical photography and plant identification\nA photographic presentation on plants observed in Golden Gate Park, including the Japanese Tea Garden and San Francisco Botanical Garden.\nDownload presentation (PowerPoint)"
+    "text": "FNR 6615C · Ecological Data Visualization\nR figures connect the urban heat island effect, census-block green infrastructure, and socioeconomic vulnerability.\nView presentation (PDF) View project\n\n\n\nFNR 5405 · GIS presentation\nA spatial analysis of green infrastructure distribution and climate susceptibility, with maps comparing proposed areas of priority.\nView presentation (PDF)\n\n\n\nFNR 6505 · Forest pathology presentation\nSick Trees in Gainesville, Florida pairs a site map with field photographs from eight cases to distinguish signs, symptoms, and possible causes of tree decline.\nView presentation (PDF)\n\n\n\nFNR 5015 · Principles to Practice\nA literature-based presentation on invasive aquatic plants, biological control, and freshwater restoration.\nView presentation (PDF) Read the project summary\n\n\n\nStakeholder presentation · UF Master Gardeners\nA presentation for the UF Master Gardeners in Levy County on Brazilian peppertree biological control.\nView public project maps Original StoryMap (ArcGIS sign-in)\n\n\n\nDCP 2001 · GIS presentation\nAlexandria O’Donovan and I compared Miami-Dade County public elementary school performance in 2019, before COVID-19, with 2021, after school closures and the shift to remote learning. Using Florida’s school grades, which incorporate standardized test results, we mapped changes in performance and used a weighted raster analysis to identify school zones that could benefit from additional support.\nView the map series Open StoryMap\n\n\n\nBiology research proposal · 2022\nA research proposal on how severe weather and runoff may affect microplastic contamination in Florida marine environments. This copy contains the slides.\nDownload slides (PowerPoint)\n\n\n\nBotanical photography and plant identification\nA photographic presentation on plants observed in Golden Gate Park, including the Japanese Tea Garden and San Francisco Botanical Garden.\nDownload presentation (PowerPoint)"
   },
   {
     "objectID": "presentations.html#green-infrastructure-planning-in-chicago",
@@ -431,7 +431,7 @@
     "href": "papers.html",
     "title": "Papers",
     "section": "",
-    "text": "FNR 6615C · Spatial analysis paper\nCourse research on how green infrastructure, surface temperature, flood susceptibility, and income vary across Chicago. Includes the analysis workflow and figures.\nRead paper (PDF) View project\n\n\n\nFNR 6505 · Forest pathology literature review\nA review of butternut canker, its effects on native butternut populations, and approaches to monitoring and conservation.\nRead paper (PDF)\n\n\n\nFNR 6505 · Field report\nPhotographic observations of tree health in Gainesville, with field notes distinguishing signs, symptoms, and possible causes at tree and stand scales.\nRead field report (PDF)\n\n\n\nSWS 4233 · Course paper\nA course paper on pathways by which agricultural waste and runoff affect water quality, with discussion of management practices.\nRead paper (PDF)"
+    "text": "FNR 6615C · Spatial analysis paper\nCourse research on how green infrastructure, surface temperature, flood susceptibility, and income vary across Chicago. Includes the analysis workflow and figures.\nRead paper (PDF) View project\n\n\n\nFNR 6505 · Forest pathology literature review\nA review of butternut canker, its effects on native butternut populations, and approaches to monitoring and conservation.\nRead paper (PDF)\n\n\n\nSWS 4233 · Course paper\nA course paper on pathways by which agricultural waste and runoff affect water quality, with discussion of management practices.\nRead paper (PDF)"
   },
   {
     "objectID": "papers.html#green-infrastructure-planning-to-reduce-climate-and-socioeconomic-adversities-in-chicago",
@@ -448,11 +448,11 @@
     "text": "FNR 6505 · Forest pathology literature review\nA review of butternut canker, its effects on native butternut populations, and approaches to monitoring and conservation.\nRead paper (PDF)"
   },
   {
-    "objectID": "papers.html#tree-health-field-assessment",
-    "href": "papers.html#tree-health-field-assessment",
-    "title": "Papers",
+    "objectID": "presentations.html#tree-health-field-assessment",
+    "href": "presentations.html#tree-health-field-assessment",
+    "title": "Presentations",
     "section": "",
-    "text": "FNR 6505 · Field report\nPhotographic observations of tree health in Gainesville, with field notes distinguishing signs, symptoms, and possible causes at tree and stand scales.\nRead field report (PDF)"
+    "text": "FNR 6505 · Forest pathology presentation\nSick Trees in Gainesville, Florida pairs a site map with field photographs from eight cases to distinguish signs, symptoms, and possible causes of tree decline.\nView presentation (PDF)"
   },
   {
     "objectID": "papers.html#factory-farms-and-their-impact-on-water-quality",

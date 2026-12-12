@@ -26,6 +26,16 @@ A spatial analysis of green infrastructure distribution and climate susceptibili
 :::
 
 ::: {.portfolio .portfolio-card .portfolio-library-item}
+## Tree Health Field Assessment
+
+**FNR 6505 · Forest pathology presentation**
+
+Sick Trees in Gainesville, Florida pairs a site map with field photographs from eight cases to distinguish signs, symptoms, and possible causes of tree decline.
+
+[View presentation (PDF)](files/papers/tree-health-field-assessment.pdf?v=d156a3e0){.portfolio-button}
+:::
+
+::: {.portfolio .portfolio-card .portfolio-library-item}
 ## Biological Control and Eutrophication
 
 **FNR 5015 · Principles to Practice**
