@@ -26,7 +26,7 @@ This exercise developed input validation and iteration in standalone Python befo
 
 ## Code
 
-[Download Python script](../../files/gis-programming/assignment-02.py){download=""}
+[Download Python script](../../code/gis-programming/assignment-02-factorial.py){download=""}
 
 ```python
 # Assignment 2: Loops

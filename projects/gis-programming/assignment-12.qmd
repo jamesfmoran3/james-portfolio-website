@@ -28,7 +28,7 @@ PyQGIS `QgsVectorLayer`, `QgsGeometry.convexHull()`, `QgsDistanceArea`, and `Qgs
 
 Run the script from an initialized QGIS Python session. It reads the course `parks.shp` and its companion files from the script’s folder, then writes `convexhull.shp` to the same folder.
 
-[Download Python script](../../files/gis-programming/assignment-12.py){download="assignment-12.py"}
+[Download Python script](../../code/gis-programming/assignment-12-park-convex-hulls.py){download="assignment-12-park-convex-hulls.py"}
 
 ```python
 from pathlib import Path

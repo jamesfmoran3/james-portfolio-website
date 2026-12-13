@@ -1,10 +1,24 @@
 # James Moran | GIS & Environmental Data Portfolio
 
-I use GIS, R, and Python to study environmental change and communicate findings through maps, figures, and research presentations. My graduate work in Forest Resources and Conservation at the University of Florida focuses on geospatial analysis and applied conservation. I am a passionate environmental professional, my main goals in my career are to educate the public and government entities on environmental topics using GIS modeling, data visualizations, and informative graphics. 
+I use GIS, R, and Python to study environmental change and communicate findings through maps, figures, and research presentations. My graduate work in Forest Resources and Conservation at the University of Florida focuses on geospatial analysis and applied conservation. I am a passionate environmental professional, my main goals in my career are to educate the public and government entities on environmental topics using GIS modeling, data visualizations, and informative graphics.
 
-[Résumé (PDF)](files/James-Moran-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/james-moran-/)
+[CV (PDF)](files/cv/james-moran-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/james-moran-/)
 
 [Live portfolio](https://jamesfmoran3.github.io/james-portfolio-website/) · [Presentations](https://jamesfmoran3.github.io/james-portfolio-website/presentations.html) · [Papers](https://jamesfmoran3.github.io/james-portfolio-website/papers.html) · [Maps and outreach](https://jamesfmoran3.github.io/james-portfolio-website/maps-outreach.html)
+
+## Repository guide
+
+| Looking for | Start here |
+| --- | --- |
+| Website pages | [Home](index.qmd) · [Presentations](presentations.qmd) · [Papers](papers.qmd) · [Maps and outreach](maps-outreach.qmd) · [Contact](contact.qmd) |
+| Project write-ups | [Project index](projects/README.md) · [GIS programming coursework](projects/gis-programming/) |
+| R, Python and Jupyter | [Code by project and assignment](code/README.md) |
+| Documents | [CV](files/cv/) · [Papers](files/papers/) · [Presentations](files/presentations/) · [Fact sheets](files/fact-sheets/) · [Maps](files/maps/) |
+| Maps and figures | [Interactive maps](assets/interactive-maps/) · [Orange Creek](assets/orange-creek/) · [Chicago](assets/chicago/) · [Miami-Dade](assets/miami-dade/) |
+| Photos and education materials | [Profile](assets/profile/) · [Outreach](assets/outreach/) · [Forest health](assets/forest-health/) · [Soil health](assets/soil-health/) |
+| Website design and publishing | [Styles](styles/) · [Quarto configuration](_quarto.yml) · [Build scripts](scripts/) · [Published site](docs/) |
+
+The five main pages stay at the repository root to keep their web addresses stable. Edit the source folders above. Quarto generates the public copies in `docs/`, including [copies for previously shared links](scripts/preserve-links.ts).
 
 ## Selected projects
 
@@ -18,7 +32,7 @@ I use GIS, R, and Python to study environmental change and communicate findings 
 
 ## Featured figure
 
-[![Chicago census-block green infrastructure analysis with maps, regression coefficients, and a scatterplot](assets/images/CHI.png)](projects/chicago-gi.md)
+[![Chicago census-block green infrastructure analysis with maps, regression coefficients, and a scatterplot](assets/chicago/green-infrastructure-analysis.png)](projects/chicago-gi.md)
 
 The Chicago analysis pairs a census-block map with regression and scatterplot outputs to show how green infrastructure relates to environmental and socioeconomic variables. [Read the Chicago case study](projects/chicago-gi.md).
 

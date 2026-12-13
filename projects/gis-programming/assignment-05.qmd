@@ -28,7 +28,7 @@ I created a powerline feature class and wrote a script to inventory the spatial 
 
 The script expects the `Wilson_NC` course workspace and recreates the `Powerlines` output on reruns.
 
-[Download Python script](../../files/gis-programming/assignment-05.py){download=""}
+[Download Python script](../../code/gis-programming/assignment-05-spatial-inventory.py){download=""}
 
 ```python
 import arcpy

@@ -10,10 +10,10 @@
 
 ## Selected output
 
-![Chicago census-block map, regression coefficient figure, and scatterplot](../assets/images/CHI.png)
+![Chicago census-block map, regression coefficient figure, and scatterplot](../assets/chicago/green-infrastructure-analysis.png)
 
 The classification highlights blocks with high environmental risk and low green infrastructure availability. These areas can help focus follow-up planning for shade and stormwater improvements.
 
 **Tools** — R, `sf`, `terra`, tidyverse, ggplot2, patchwork, and ggspatial.
 
-[View the workflow diagram](../assets/images/methodology.png) · [Quarto source](chicago-gi.qmd) · [Portfolio home](../README.md)
+[View the workflow diagram](../assets/chicago/analysis-workflow.png) · [Quarto source](chicago-gi.qmd) · [Portfolio home](../README.md)

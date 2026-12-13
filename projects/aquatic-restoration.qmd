@@ -1,4 +1,5 @@
 ---
+output-file: P2P.html
 title: "Biological Control and Eutrophication in Aquatic Ecosystems"
 subtitle: "Research synthesis on invasive aquatic plants, nutrient loading, and restoration strategies"
 ---
@@ -99,4 +100,4 @@ Understanding these relationships is important because aquatic invasive plants a
 
 A PDF version of the presentation can be added here:
 
-## [View Presentation](../files/P2P.pdf)
+## [View Presentation](../files/presentations/biological-control-and-eutrophication.pdf)

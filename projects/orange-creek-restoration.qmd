@@ -5,9 +5,9 @@ subtitle: "Wetland restoration suitability in north-central Florida"
 
 I built a GIS screening model to identify where wetland restoration could be investigated in the Orange Creek watershed (HUC10 `0308010213`). It identified **181 restoration priority zones totaling approximately 5,982 acres**. Four of the five largest zones cluster in the southern part of the study area near the Orange Lake outlet and surrounding wetlands.
 
-[![Orange Creek watershed map showing 181 restoration priority zones, with numbered callouts for the five largest](../assets/images/orange-creek-priority-map.png){fig-alt="Orange Creek watershed map showing 181 restoration priority zones, with numbered callouts for the five largest"}](../files/orange-creek-priority-map.pdf)
+[![Orange Creek watershed map showing 181 restoration priority zones, with numbered callouts for the five largest](../assets/orange-creek/orange-creek-priority-map.png){fig-alt="Orange Creek watershed map showing 181 restoration priority zones, with numbered callouts for the five largest"}](../files/maps/orange-creek-priority-map.pdf)
 
-[Download the full-resolution priority map (PDF)](../files/orange-creek-priority-map.pdf)
+[Download the full-resolution priority map (PDF)](../files/maps/orange-creek-priority-map.pdf)
 
 ## Site history
 
@@ -31,7 +31,7 @@ I used ArcGIS Pro to clip the source layers to the watershed, derive slope and d
 
 Open water, mapped wetland land-cover classes, and low- through high-intensity development were excluded during land-cover scoring. Cells with missing inputs remained unscored. In Python, I selected **Very High** cells, removed cells whose centers fell in National Wetlands Inventory polygons, and grouped cells that shared edges. Groups covering **at least five acres** became polygons, ranked by acreage with mean suitability breaking ties.
 
-![Workflow diagram showing the five input weights, suitability calculation, and rules for delineating restoration priority zones](../assets/images/orange-creek-methodology.png){fig-alt="Workflow diagram showing the five input weights, suitability calculation, and rules for delineating restoration priority zones" loading=lazy}
+![Workflow diagram showing the five input weights, suitability calculation, and rules for delineating restoration priority zones](../assets/orange-creek/orange-creek-methodology.png){fig-alt="Workflow diagram showing the five input weights, suitability calculation, and rules for delineating restoration priority zones" loading=lazy}
 
 ## Findings and interpretation
 

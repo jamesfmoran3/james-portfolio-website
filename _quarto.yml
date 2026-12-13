@@ -8,6 +8,8 @@ project:
   resources:
     - assets/
     - files/
+    - code/
+  post-render: scripts/preserve-links.ts
 
 website:
   title: "James Moran"
@@ -30,7 +32,7 @@ website:
           - href: maps-outreach.qmd
             text: Maps and Outreach
     right:
-      - href: files/James-Moran-Resume.pdf
+      - href: files/cv/james-moran-cv.pdf
         text: C.V.
       - href: contact.qmd
         text: Contact
@@ -49,8 +51,8 @@ format:
   html:
     theme: flatly
     css:
-      - styles.css
-      - portfolio-motifs.css
+      - styles/base.css
+      - styles/portfolio-motifs.css
     toc: true
     toc-location: right
     page-layout: full
@@ -60,6 +62,6 @@ format:
     include-after-body:
       - text: |
           <script>
-            const cvNavLink = document.querySelector('#quarto-header a[href$="files/James-Moran-Resume.pdf"]');
-            if (cvNavLink) cvNavLink.setAttribute("download", "James-Moran-Resume.pdf");
+            const cvNavLink = document.querySelector('#quarto-header a[href$="files/cv/james-moran-cv.pdf"]');
+            if (cvNavLink) cvNavLink.setAttribute("download", "james-moran-cv.pdf");
           </script>

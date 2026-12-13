@@ -28,7 +28,7 @@ I used cursors to clean a parcel layer, query property attributes, and count par
 
 The 200-meter threshold assumes the supplied coordinate fields use meters. Use a working copy of `PropertyAppraiser.gdb` because the script edits parcel records.
 
-[Download Python script](../../files/gis-programming/assignment-06.py){download=""}
+[Download Python script](../../code/gis-programming/assignment-06-parcel-proximity.py){download=""}
 
 ```python
 import arcpy

@@ -28,7 +28,7 @@ Shapely `LineString` and centroid, GeoPandas `GeoSeries.to_crs` and `GeoDataFram
 
 The script expects the course `gps_track.csv` beside it and writes `activity.shp` and its companion files to that folder.
 
-[Download Python script](../../files/gis-programming/assignment-11.py){download=""}
+[Download Python script](../../code/gis-programming/assignment-11-gps-track-analysis.py){download=""}
 
 ```python
 import csv

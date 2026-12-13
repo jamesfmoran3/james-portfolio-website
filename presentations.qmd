@@ -32,7 +32,7 @@ A spatial analysis of green infrastructure distribution and climate susceptibili
 
 Sick Trees in Gainesville, Florida pairs a site map with field photographs from eight cases to distinguish signs, symptoms, and possible causes of tree decline.
 
-[View presentation (PDF)](files/papers/tree-health-field-assessment.pdf?v=d156a3e0){.portfolio-button}
+[View presentation (PDF)](files/presentations/tree-health-field-assessment.pdf?v=d156a3e0){.portfolio-button}
 :::
 
 ::: {.portfolio .portfolio-card .portfolio-library-item}
@@ -42,7 +42,7 @@ Sick Trees in Gainesville, Florida pairs a site map with field photographs from 
 
 A literature-based presentation on invasive aquatic plants, biological control, and freshwater restoration.
 
-[View presentation (PDF)](files/P2P.pdf){.portfolio-button} [Read the project summary](projects/P2P.qmd){.portfolio-link}
+[View presentation (PDF)](files/presentations/biological-control-and-eutrophication.pdf){.portfolio-button} [Read the project summary](projects/aquatic-restoration.qmd){.portfolio-link}
 :::
 
 ::: {.portfolio .portfolio-card .portfolio-library-item}

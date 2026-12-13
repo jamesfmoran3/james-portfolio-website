@@ -28,7 +28,7 @@ Network topology and node degree calculated from a road-segment edge list.
 
 The script expects `streets.txt` next to it, with the feature ID and endpoint IDs in comma-separated columns.
 
-[Download Python script](../../files/gis-programming/assignment-03.py){download=""}
+[Download Python script](../../code/gis-programming/assignment-03-road-network-node-degree.py){download=""}
 
 ```python
 from pathlib import Path

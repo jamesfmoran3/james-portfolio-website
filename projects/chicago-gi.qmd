@@ -60,17 +60,17 @@ Key steps included:
 
 Urban heat island effects occur when built surfaces such as concrete, asphalt, rooftops, and large buildings absorb and retain heat. In contrast, vegetation and green infrastructure can reduce heat storage through shade, evapotranspiration, stormwater uptake, and reduced runoff.
 
-![Conceptual diagram of the urban heat island effect](../assets/images/UHI.png)
+![Conceptual diagram of the urban heat island effect](../assets/chicago/urban-heat-island.png)
 
-[Download R code for the urban heat island diagram (.R)](../files/chicago-gi/urban-heat-island-diagram.R){.btn .btn-outline-primary download="urban-heat-island-diagram.R"}
+[Download R code for the urban heat island diagram (.R)](../code/chicago/urban-heat-island-diagram.R){.btn .btn-outline-primary download="urban-heat-island-diagram.R"}
 
 ## Workflow Diagram
 
 The project workflow included data acquisition, data preparation, geospatial analysis in RStudio, hotspot classification, regression analysis, and final map/figure outputs.
 
-![Workflow diagram for evaluating urban heat, income, flood risk, and green infrastructure planning in Chicago](../assets/images/methodology.png)
+![Workflow diagram for evaluating urban heat, income, flood risk, and green infrastructure planning in Chicago](../assets/chicago/analysis-workflow.png)
 
-[Download R code for the workflow diagram (.R)](../files/chicago-gi/chicago-workflow-diagram.R){.btn .btn-outline-primary download="chicago-workflow-diagram.R"}
+[Download R code for the workflow diagram (.R)](../code/chicago/chicago-workflow-diagram.R){.btn .btn-outline-primary download="chicago-workflow-diagram.R"}
 
 ## Selected Outputs
 
@@ -78,9 +78,9 @@ The project workflow included data acquisition, data preparation, geospatial ana
 
 This figure shows census blocks classified by combined environmental risk and green infrastructure availability. It highlights areas with high risk and low green infrastructure, low risk and high green infrastructure, and moderate conditions.
 
-![Chicago green infrastructure analysis map, regression figure, and scatterplot](../assets/images/CHI.png)
+![Chicago green infrastructure analysis map, regression figure, and scatterplot](../assets/chicago/green-infrastructure-analysis.png)
 
-[Download R code for the map, regression, and scatterplot (.R)](../files/chicago-gi/chicago-map-and-regression.R){.btn .btn-outline-primary download="chicago-map-and-regression.R"}
+[Download R code for the map, regression, and scatterplot (.R)](../code/chicago/chicago-map-and-regression.R){.btn .btn-outline-primary download="chicago-map-and-regression.R"}
 
 ### Regression and Flood Susceptibility Analysis
 

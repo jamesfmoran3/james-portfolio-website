@@ -76,8 +76,8 @@ ul.task-list li input[type="checkbox"] {
 <style>html{ scroll-behavior: smooth; }</style>
 
 
-<link rel="stylesheet" href="../styles.css">
-<link rel="stylesheet" href="../portfolio-motifs.css">
+<link rel="stylesheet" href="../styles/base.css">
+<link rel="stylesheet" href="../styles/portfolio-motifs.css">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -127,7 +127,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../files/James-Moran-Resume.pdf" download="James-Moran-Resume.pdf"> 
+    <a class="nav-link" href="../files/cv/james-moran-cv.pdf" download="james-moran-cv.pdf"> 
 <span class="menu-text">C.V.</span></a>
   </li>  
   <li class="nav-item">
@@ -193,11 +193,11 @@ ul.task-list li input[type="checkbox"] {
 <p>I built a GIS screening model to identify where wetland restoration could be investigated in the Orange Creek watershed (HUC10 <code>0308010213</code>). It identified <strong>181 restoration priority zones totaling approximately 5,982 acres</strong>. Four of the five largest zones cluster in the southern part of the study area near the Orange Lake outlet and surrounding wetlands.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="../files/orange-creek-priority-map.pdf"><img src="../assets/images/orange-creek-priority-map.png" class="img-fluid figure-img" alt="Orange Creek watershed map showing 181 restoration priority zones, with numbered callouts for the five largest"></a></p>
+<p><a href="../files/maps/orange-creek-priority-map.pdf"><img src="../assets/orange-creek/orange-creek-priority-map.png" class="img-fluid figure-img" alt="Orange Creek watershed map showing 181 restoration priority zones, with numbered callouts for the five largest"></a></p>
 <figcaption>Orange Creek watershed map showing 181 restoration priority zones, with numbered callouts for the five largest</figcaption>
 </figure>
 </div>
-<p><a href="../files/orange-creek-priority-map.pdf">Download the full-resolution priority map (PDF)</a></p>
+<p><a href="../files/maps/orange-creek-priority-map.pdf">Download the full-resolution priority map (PDF)</a></p>
 <section id="site-history" class="level2">
 <h2 class="anchored" data-anchor-id="site-history">Site history</h2>
 <p>Drainage and farming changed how water moves through the broader Orange Creek basin. Camps Canal redirected Prairie Creek flow toward Orange Lake in the 1920s. In the 1930s, Shands Dike and Shands Canal were built downstream of Orange Lake to provide access for farming. After acquiring the former Orange Creek Muck Farm in 1998, the St.&nbsp;Johns River Water Management District removed berms and filled farm ditches to restore shallow marsh at the Orange Creek Restoration Area. <a href="https://static.sjrwmd.com/sjrwmd/secure/technicalreports/SP/SJ97-SP8.pdf#page=48">District basin history</a> · <a href="https://aws.sjrwmd.com/SJRWMD/plans/2011_Orange_Creek_Basin_SWIM_Plan.pdf#page=71">2011 SWIM Plan, p.&nbsp;63</a></p>
@@ -253,7 +253,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Open water, mapped wetland land-cover classes, and low- through high-intensity development were excluded during land-cover scoring. Cells with missing inputs remained unscored. In Python, I selected <strong>Very High</strong> cells, removed cells whose centers fell in National Wetlands Inventory polygons, and grouped cells that shared edges. Groups covering <strong>at least five acres</strong> became polygons, ranked by acreage with mean suitability breaking ties.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../assets/images/orange-creek-methodology.png" class="img-fluid figure-img" loading="lazy" alt="Workflow diagram showing the five input weights, suitability calculation, and rules for delineating restoration priority zones"></p>
+<p><img src="../assets/orange-creek/orange-creek-methodology.png" class="img-fluid figure-img" loading="lazy" alt="Workflow diagram showing the five input weights, suitability calculation, and rules for delineating restoration priority zones"></p>
 <figcaption>Workflow diagram showing the five input weights, suitability calculation, and rules for delineating restoration priority zones</figcaption>
 </figure>
 </div>

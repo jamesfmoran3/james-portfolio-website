@@ -28,7 +28,7 @@ ArcPy Spatial Analyst `Raster` and `Con`, implicit Raster Cell Iterator, List Ra
 
 This workflow expects `Inundation_handout.gdb` and ArcGIS Pro with Spatial Analyst.
 
-[Download Python script](../../files/gis-programming/assignment-08.py){download=""}
+[Download Python script](../../code/gis-programming/assignment-08-inundation-scenarios.py){download=""}
 
 ```python
 # imports----------------------------------------------------------------------------------

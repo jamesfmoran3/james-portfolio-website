@@ -52,7 +52,7 @@ Selected coursework and research examples using R and JMP for statistical analys
 
 ------------------------------------------------------------------------
 
-### [Eutrophication and Invasive Aquatic Plants](P2P.qmd)
+### [Eutrophication and Invasive Aquatic Plants](aquatic-restoration.qmd)
 
 A review of invasive aquatic plants, biological control, and eutrophication management.
 

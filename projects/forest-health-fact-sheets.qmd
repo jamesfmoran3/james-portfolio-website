@@ -11,26 +11,26 @@ Why do some maple leaves have oval holes surrounded by pale rings? A maple leafc
 
 I designed two versions of this illustrated guide to help readers match those signs to the moth’s life cycle, decide when to monitor a tree, and explore the records behind Florida’s first official report.
 
-[Open purple fact sheet (PDF, 3 pages)](../files/maple-leafcutter-purple-dec-2026.pdf){.portfolio-button target="_blank"} [Download PDF](../files/maple-leafcutter-purple-dec-2026.pdf){.portfolio-link download="maple-leafcutter-purple-dec-2026.pdf"}
+[Open purple fact sheet (PDF, 3 pages)](../files/fact-sheets/maple-leafcutter-purple.pdf){.portfolio-button target="_blank"} [Download PDF](../files/fact-sheets/maple-leafcutter-purple.pdf){.portfolio-link download="maple-leafcutter-purple.pdf"}
 
 ::: {.archive-grid}
 
-[![1. Hosts and life cycle](../assets/portfolio-archive/leafcutter-purple-dec-2026-1.jpg){fig-alt="Egg pockets, leaf mines, larval cases and the adult maple leafcutter moth"}](../files/maple-leafcutter-purple-dec-2026.pdf#page=1)
+[![1. Hosts and life cycle](../assets/forest-health/maple-leafcutter-purple-page-1.jpg){fig-alt="Egg pockets, leaf mines, larval cases and the adult maple leafcutter moth"}](../files/fact-sheets/maple-leafcutter-purple.pdf#page=1)
 
-[![2. Symptoms, distribution and management](../assets/portfolio-archive/leafcutter-purple-dec-2026-2.jpg){fig-alt="Maple crown browning, leaf damage and a projected range map"}](../files/maple-leafcutter-purple-dec-2026.pdf#page=2)
+[![2. Symptoms, distribution and management](../assets/forest-health/maple-leafcutter-purple-page-2.jpg){fig-alt="Maple crown browning, leaf damage and a projected range map"}](../files/fact-sheets/maple-leafcutter-purple.pdf#page=2)
 
-[![3. Florida records and sources](../assets/portfolio-archive/leafcutter-purple-dec-2026-3.jpg){fig-alt="Florida specimen records, references and photo credits"}](../files/maple-leafcutter-purple-dec-2026.pdf#page=3)
+[![3. Florida records and sources](../assets/forest-health/maple-leafcutter-purple-page-3.jpg){fig-alt="Florida specimen records, references and photo credits"}](../files/fact-sheets/maple-leafcutter-purple.pdf#page=3)
 
 :::
 
-[Open UF/IFAS layout (PDF, 3 pages)](../files/maple-leafcutter-moth-uf.pdf){.portfolio-button target="_blank"} [Download PDF](../files/maple-leafcutter-moth-uf.pdf){.portfolio-link download="maple-leafcutter-moth-uf.pdf"}
+[Open UF/IFAS layout (PDF, 3 pages)](../files/fact-sheets/maple-leafcutter-uf-ifas.pdf){.portfolio-button target="_blank"} [Download PDF](../files/fact-sheets/maple-leafcutter-uf-ifas.pdf){.portfolio-link download="maple-leafcutter-uf-ifas.pdf"}
 
 ::: {.archive-grid}
 
-[![1. Hosts and life cycle](../assets/portfolio-archive/leafcutter-4.jpg){fig-alt="Egg pockets, leaf mines, larval cases and the adult maple leafcutter moth"}](../files/maple-leafcutter-moth-uf.pdf#page=1)
+[![1. Hosts and life cycle](../assets/forest-health/maple-leafcutter-uf-ifas-page-1.jpg){fig-alt="Egg pockets, leaf mines, larval cases and the adult maple leafcutter moth"}](../files/fact-sheets/maple-leafcutter-uf-ifas.pdf#page=1)
 
-[![2. Symptoms, distribution and management](../assets/portfolio-archive/leafcutter-5.jpg){fig-alt="Maple crown browning, leaf damage and a projected range map"}](../files/maple-leafcutter-moth-uf.pdf#page=2)
+[![2. Symptoms, distribution and management](../assets/forest-health/maple-leafcutter-uf-ifas-page-2.jpg){fig-alt="Maple crown browning, leaf damage and a projected range map"}](../files/fact-sheets/maple-leafcutter-uf-ifas.pdf#page=2)
 
-[![3. Florida records and sources](../assets/portfolio-archive/leafcutter-6.jpg){fig-alt="Florida specimen records, references and photo credits"}](../files/maple-leafcutter-moth-uf.pdf#page=3)
+[![3. Florida records and sources](../assets/forest-health/maple-leafcutter-uf-ifas-page-3.jpg){fig-alt="Florida specimen records, references and photo credits"}](../files/fact-sheets/maple-leafcutter-uf-ifas.pdf#page=3)
 
 :::

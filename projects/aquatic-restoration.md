@@ -10,4 +10,4 @@ I reviewed scientific literature, extension publications, and invasive species p
 
 Nutrient enrichment can favor invasive aquatic plants, while dense growth and decomposition can worsen water quality. My presentation examined how invasive plant management can be combined with nutrient reduction, native plant restoration, and long-term monitoring.
 
-[View the research presentation (PDF)](../files/P2P.pdf) · [Quarto source](P2P.qmd) · [Portfolio home](../README.md)
+[View the research presentation (PDF)](../files/presentations/biological-control-and-eutrophication.pdf) · [Quarto source](aquatic-restoration.qmd) · [Portfolio home](../README.md)

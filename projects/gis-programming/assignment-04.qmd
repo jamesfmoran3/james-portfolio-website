@@ -27,7 +27,7 @@ ArcPy and `pathlib.Path`, including geodatabase discovery and ArcPy result objec
 
 This workflow expects the course file geodatabase in the working folder and ArcGIS Pro with Spatial Analyst.
 
-[Download Python script](../../files/gis-programming/assignment-04.py){download=""}
+[Download Python script](../../code/gis-programming/assignment-04-kernel-density.py){download=""}
 
 ```python
 import arcpy

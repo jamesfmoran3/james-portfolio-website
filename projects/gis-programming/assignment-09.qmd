@@ -28,7 +28,7 @@ I built an ArcGIS Pro script tool that clusters selected San Francisco crime rec
 
 The script can be launched from an ArcGIS Pro script tool configured with the three inputs, or run with the defaults shown in the code against `Crimes.gdb`.
 
-[Download Python script](../../files/gis-programming/assignment-09.py){download=""}
+[Download Python script](../../code/gis-programming/assignment-09-k-means-clustering.py){download=""}
 
 ```python
 ###INSTRUCTIONS - MAKING A CLUSTER SCRIPT TOOL FOR AGP---------------------------------------

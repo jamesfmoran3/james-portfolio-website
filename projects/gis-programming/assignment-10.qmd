@@ -28,7 +28,7 @@ Natural Earth GeoJSON, JSON To Features, Intersect, Near with the geodesic metho
 
 Run the notebook in an ArcPy-enabled Jupyter kernel with `Ports.gdb` in the notebook’s working folder. The published notebook starts with cleared outputs and uses the current working folder for its paths.
 
-[Download Jupyter notebook](../../files/gis-programming/assignment-10-ports.ipynb){download=""}
+[Download Jupyter notebook](../../code/gis-programming/assignment-10-us-ports.ipynb){download=""}
 
 ### Imports and workspace
 

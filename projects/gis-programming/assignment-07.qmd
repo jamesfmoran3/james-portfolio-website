@@ -28,7 +28,7 @@ ArcPy Describe, `SHAPE@`, `Array`, `Polygon`, a search cursor, an insert cursor,
 
 The script expects `Landpolygons.gdb` and recreates its `Blockpolygons` output on reruns.
 
-[Download Python script](../../files/gis-programming/assignment-07.py){download=""}
+[Download Python script](../../code/gis-programming/assignment-07-gps-polygons.py){download=""}
 
 ```python
 import arcpy

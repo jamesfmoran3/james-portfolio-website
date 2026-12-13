@@ -3,9 +3,9 @@ title: "James Moran"
 pagetitle: "GIS & Environmental Data Portfolio"
 toc: false
 css:
-  - styles.css
-  - portfolio-motifs.css
-  - homepage-profile.css
+  - styles/base.css
+  - styles/portfolio-motifs.css
+  - styles/homepage-profile.css
 link-external-icon: false
 ---
 
@@ -21,14 +21,14 @@ I am a candidate for an **M.S. in Forest Resources and Conservation** with a con
 I have supported state agency and university research programs through field work, spatial data organization, map production, records management, technical documentation, greenhouse and field support, laboratory procedures, and communication with scientists, land managers, agencies, stakeholders, students, and public audiences.
 
 ::: {.profile-links}
-[CV (PDF)](files/James-Moran-Resume.pdf){.portfolio-button} [LinkedIn](https://www.linkedin.com/in/james-moran-/){.portfolio-button .profile-linkedin} [GitHub](https://github.com/jamesfmoran3){.portfolio-button .profile-github}
+[CV (PDF)](files/cv/james-moran-cv.pdf){.portfolio-button} [LinkedIn](https://www.linkedin.com/in/james-moran-/){.portfolio-button .profile-linkedin} [GitHub](https://github.com/jamesfmoran3){.portfolio-button .profile-github}
 :::
 ::::
 
 ```{=html}
 <div class="portfolio-photos" role="group" aria-label="Photos of James Moran">
-  <img src="assets/images/james-graduation.jpg" width="800" height="1200" alt="James Moran in a University of Florida graduation cap and gown">
-  <img src="assets/images/james-outdoors.jpg" width="900" height="1200" alt="James Moran standing beside tall yellow flowers">
+  <img src="assets/profile/james-graduation.jpg" width="800" height="1200" alt="James Moran in a University of Florida graduation cap and gown">
+  <img src="assets/profile/james-outdoors.jpg" width="900" height="1200" alt="James Moran standing beside tall yellow flowers">
 </div>
 ```
 
@@ -58,11 +58,11 @@ I connect field-based environmental experience with GIS, R, data visualization, 
 ## Orange Creek Watershed Restoration Priority
 
 ::: {.portfolio-card}
-[![Orange Creek watershed map highlighting restoration priority zones](assets/images/orange-creek-priority-map.png){.portfolio-preview fig-alt="Map of the Orange Creek watershed with numbered callouts for the five largest restoration priority zones."}](projects/orange-creek-restoration.qmd)
+[![Orange Creek watershed map highlighting restoration priority zones](assets/orange-creek/orange-creek-priority-map.png){.portfolio-preview fig-alt="Map of the Orange Creek watershed with numbered callouts for the five largest restoration priority zones."}](projects/orange-creek-restoration.qmd)
 
 I used ArcGIS Pro and Python to identify **181 potential wetland restoration zones covering about 5,982 acres**. I compared the results with the district’s restoration and conservation work to see where the model aligned with documented priorities.
 
-[Read the Orange Creek case study](projects/orange-creek-restoration.qmd){.portfolio-button} [View the priority map (PDF)](files/orange-creek-priority-map.pdf){.portfolio-link}
+[Read the Orange Creek case study](projects/orange-creek-restoration.qmd){.portfolio-button} [View the priority map (PDF)](files/maps/orange-creek-priority-map.pdf){.portfolio-link}
 :::
 
 ## GIS and Environmental Analysis
@@ -70,11 +70,11 @@ I used ArcGIS Pro and Python to identify **181 potential wetland restoration zon
 ::: {.portfolio-card}
 ### Chicago Green Infrastructure, Urban Heat, and Flood Risk
 
-[![Chicago census-block map, regression figure, and scatterplot](assets/images/CHI.png){.portfolio-preview fig-alt="Maps of Chicago census blocks, a regression coefficient plot, and a scatterplot of green infrastructure density and flood susceptibility."}](projects/chicago-gi.qmd)
+[![Chicago census-block map, regression figure, and scatterplot](assets/chicago/green-infrastructure-analysis.png){.portfolio-preview fig-alt="Maps of Chicago census blocks, a regression coefficient plot, and a scatterplot of green infrastructure density and flood susceptibility."}](projects/chicago-gi.qmd)
 
 I combined census, green infrastructure, and environmental data to identify Chicago census blocks with high environmental risk and limited green infrastructure.
 
-[View the Chicago analysis](projects/chicago-gi.qmd){.portfolio-button} [Open workflow diagram](assets/images/methodology.png){.portfolio-link}
+[View the Chicago analysis](projects/chicago-gi.qmd){.portfolio-button} [Open workflow diagram](assets/chicago/analysis-workflow.png){.portfolio-link}
 :::
 
 ::: {.portfolio-card}
@@ -87,9 +87,9 @@ I used Python, ArcPy, GeoPandas, Shapely, and PyQGIS to work with road networks,
 
 ## Conservation and Applied Research
 
-- [Brazilian Peppertree Biological Control Mapping](projects/brazilian-peppertree.qmd) · [County release map](assets/Maps/total-thrips-released-by-county.html?basemap=osm) · [Site visits map](assets/Maps/peppertree-site-visits-thrips-detections.html?basemap=osm)
+- [Brazilian Peppertree Biological Control Mapping](projects/brazilian-peppertree.qmd) · [County release map](assets/interactive-maps/total-thrips-released-by-county.html?basemap=osm) · [Site visits map](assets/interactive-maps/peppertree-site-visits-thrips-detections.html?basemap=osm)
 - [Soil Health and Sustainable Agriculture](projects/soil-health.qmd) · USDA SARE fieldwork, sampling, and grower outreach
-- [Invasive Aquatic Plants and Eutrophication](projects/P2P.qmd) · [Research presentation (PDF)](files/P2P.pdf)
+- [Invasive Aquatic Plants and Eutrophication](projects/aquatic-restoration.qmd) · [Research presentation (PDF)](files/presentations/biological-control-and-eutrophication.pdf)
 
 ## Work Samples
 
