@@ -58,11 +58,11 @@ I connect field-based environmental experience with GIS, R, data visualization, 
 ## Orange Creek Watershed Restoration Priority
 
 ::: {.portfolio-card}
-[![Orange Creek watershed map highlighting restoration priority zones](assets/orange-creek/orange-creek-priority-map.png){.portfolio-preview fig-alt="Map of the Orange Creek watershed with numbered callouts for the five largest restoration priority zones."}](projects/orange-creek-restoration.qmd)
+[![Orange Creek watershed map highlighting restoration priority zones](assets/orange-creek/orange-creek-priority-map.png?v=restoration-suitability){.portfolio-preview fig-alt="Map of the Orange Creek watershed with numbered callouts for the five largest restoration priority zones."}](projects/orange-creek-restoration.qmd)
 
 I used ArcGIS Pro and Python to identify **181 potential wetland restoration zones covering about 5,982 acres**. I compared the results with the district’s restoration and conservation work to see where the model aligned with documented priorities.
 
-[Read the Orange Creek case study](projects/orange-creek-restoration.qmd){.portfolio-button} [View the priority map (PDF)](files/maps/orange-creek-priority-map.pdf){.portfolio-link}
+[Read the Orange Creek case study](projects/orange-creek-restoration.qmd){.portfolio-button} [View the priority map (PDF)](files/maps/orange-creek-priority-map.pdf?v=restoration-suitability){.portfolio-link}
 :::
 
 ## GIS and Environmental Analysis

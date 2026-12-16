@@ -1,0 +1,1 @@
+("score_hydric_fixed" * 0.35) +("score_wetland_distance_fixed" * 0.25) +("score_stream_distance" * 0.15) +("score_slope_fixed" * 0.15) +("score_landcover" * 0.10)

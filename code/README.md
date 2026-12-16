@@ -2,6 +2,11 @@
 
 [Portfolio home](../README.md) · [Projects](../projects/README.md)
 
+## Orange Creek wetland restoration
+
+- [Original ArcGIS Pro Raster Calculator expression](orange-creek/raster-calculator.txt)
+- [Reconstructed Python screening workflow](orange-creek/screening.py)
+
 ## Chicago green infrastructure
 
 - [Map, regression and scatterplot](chicago/chicago-map-and-regression.R)
