@@ -40,7 +40,23 @@ I mapped Florida site visits, thrips detections, and county release totals for t
 
 [Explore site visits and detections](assets/interactive-maps/peppertree-site-visits-thrips-detections.html?basemap=osm) · [Compare county releases](assets/interactive-maps/total-thrips-released-by-county.html?basemap=osm)
 
-[Read the full project](projects/brazilian-peppertree.qmd) · [Original StoryMap (ArcGIS sign-in)](https://storymaps.arcgis.com/stories/f1fc2e1264cb4337bab525dafbcde8a1)
+[Read the full project](projects/brazilian-peppertree.qmd) · [Read the program StoryMap (PDF)](files/maps/brazilian-peppertree-biological-control.pdf)
+::::
+
+:::: {.portfolio .portfolio-card .portfolio-library-item}
+## Alachua County Municipalities {#alachua-county-municipalities}
+
+I mapped nearly 58,000 acres of unincorporated land in Alachua County’s District 2 and compared those parcels with land inside five municipalities. The StoryMap also looks at future land use and how the county’s population shifted between incorporated and unincorporated areas from 2000 to 2018.
+
+::: {.archive-grid}
+
+[![Unincorporated parcels in District 2](assets/alachua-county/unincorporated.jpg){fig-alt="District 2 map highlighting unincorporated parcels in red." loading=lazy}](files/maps/alachua-county-municipalities.pdf#page=3)
+
+[![Municipalities in District 2](assets/alachua-county/municipalities.jpg){fig-alt="District 2 parcels within Alachua, Archer, Gainesville, High Springs, and Newberry." loading=lazy}](files/maps/alachua-county-municipalities.pdf#page=6)
+
+:::
+
+[Read the StoryMap (PDF)](files/maps/alachua-county-municipalities.pdf) · [Open in ArcGIS (sign-in required)](https://storymaps.arcgis.com/stories/69733b245e7f4a47a5e0c089441ba556/print)
 ::::
 
 :::: {.portfolio .portfolio-card .portfolio-library-item}

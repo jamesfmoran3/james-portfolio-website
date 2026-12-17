@@ -7,6 +7,8 @@ subtitle: "RStudio mapping, ecological monitoring, and invasive species data vis
 
 This project used RStudio and spatial data workflows to visualize biological control agent releases, damage sightings, and establishment patterns for Brazilian peppertree biological control efforts across Florida.
 
+I contributed writing, editing, and photography to the [Brazilian Peppertree Biological Control StoryMap (PDF)](../files/maps/brazilian-peppertree-biological-control.pdf). The interactive monitoring maps are available below under Methods.
+
 ## Research Goal
 
 The goal was to translate field monitoring records into clear spatial products that could support program tracking, ecological interpretation, and conservation communication.

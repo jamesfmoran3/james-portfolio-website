@@ -305,14 +305,14 @@
     "href": "projects/brazilian-peppertree.html",
     "title": "Brazilian Peppertree Biological Control Mapping",
     "section": "",
-    "text": "This project used RStudio and spatial data workflows to visualize biological control agent releases, damage sightings, and establishment patterns for Brazilian peppertree biological control efforts across Florida."
+    "text": "This project used RStudio and spatial data workflows to visualize biological control agent releases, damage sightings, and establishment patterns for Brazilian peppertree biological control efforts across Florida.\nI contributed writing, editing, and photography to the Brazilian Peppertree Biological Control StoryMap (PDF). The interactive monitoring maps are available below under Methods."
   },
   {
     "objectID": "projects/brazilian-peppertree.html#overview",
     "href": "projects/brazilian-peppertree.html#overview",
     "title": "Brazilian Peppertree Biological Control Mapping",
     "section": "",
-    "text": "This project used RStudio and spatial data workflows to visualize biological control agent releases, damage sightings, and establishment patterns for Brazilian peppertree biological control efforts across Florida."
+    "text": "This project used RStudio and spatial data workflows to visualize biological control agent releases, damage sightings, and establishment patterns for Brazilian peppertree biological control efforts across Florida.\nI contributed writing, editing, and photography to the Brazilian Peppertree Biological Control StoryMap (PDF). The interactive monitoring maps are available below under Methods."
   },
   {
     "objectID": "projects/brazilian-peppertree.html#research-goal",
@@ -522,7 +522,7 @@
     "href": "maps.html#brazilian-peppertree-biological-control",
     "title": "Maps",
     "section": "Brazilian Peppertree Biological Control",
-    "text": "Brazilian Peppertree Biological Control\nI mapped Florida site visits, thrips detections, and county release totals for the Brazilian peppertree biological control program. I also presented this work to UF Master Gardeners in Levy County.\nExplore site visits and detections · Compare county releases\nRead the full project · Original StoryMap (ArcGIS sign-in)"
+    "text": "Brazilian Peppertree Biological Control\nI mapped Florida site visits, thrips detections, and county release totals for the Brazilian peppertree biological control program. I also presented this work to UF Master Gardeners in Levy County.\nExplore site visits and detections · Compare county releases\nRead the full project · Read the program StoryMap (PDF)"
   },
   {
     "objectID": "maps.html#miami-dade-county",
@@ -530,6 +530,13 @@
     "title": "Maps",
     "section": "Miami-Dade County",
     "text": "Miami-Dade County\nAlexandria O’Donovan and I used GIS to examine how academic performance at Miami-Dade County public elementary schools changed from 2019, before COVID-19, to 2021, after school closures and the shift to remote learning. We used Florida’s school grades, which incorporate standardized assessment results, as a school-level measure of student performance.\nIn our comparison, the share of schools earning an A or B fell from 76.6% to 18.2%. We also built a weighted raster index from 2021 school grades and the percentages of economically disadvantaged students and students from racial and ethnic minority groups. The index helped identify school zones where lower grades and higher levels of disadvantage overlapped, highlighting areas that could benefit from additional support.\n\nElementary school grades\n\n\n\n\n2019 elementary school grades\n\n\n\n\n\n2021 elementary school grades\n\n\n\n\n\nStudent demographics\n\n\n\n\n2019 percentage of minority elementary school students\n\n\n\n\n\n2021 percentage of minority elementary school students\n\n\n\n\n\nEconomic disadvantage\n\n\n\n\n2019 percentage of economically disadvantaged elementary school students\n\n\n\n\n\n2021 percentage of economically disadvantaged elementary school students\n\n\n\nOpen the Miami-Dade StoryMap"
+  },
+  {
+    "objectID": "maps.html#alachua-county-municipalities",
+    "href": "maps.html#alachua-county-municipalities",
+    "title": "Maps",
+    "section": "Alachua County Municipalities",
+    "text": "Alachua County Municipalities\nI mapped nearly 58,000 acres of unincorporated land in Alachua County’s District 2 and compared those parcels with land inside five municipalities. The StoryMap also looks at future land use and how the county’s population shifted between incorporated and unincorporated areas from 2000 to 2018.\n\n\n\n\nUnincorporated parcels in District 2\n\n\n\n\n\nMunicipalities in District 2\n\n\n\nRead the StoryMap (PDF) · Open in ArcGIS (sign-in required)"
   },
   {
     "objectID": "papers.html",
