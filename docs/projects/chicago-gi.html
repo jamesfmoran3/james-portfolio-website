@@ -165,9 +165,11 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#project-objectives" id="toc-project-objectives" class="nav-link" data-scroll-target="#project-objectives">Project Objectives</a></li>
   <li><a href="#tools-used" id="toc-tools-used" class="nav-link" data-scroll-target="#tools-used">Tools Used</a></li>
   <li><a href="#data-sources" id="toc-data-sources" class="nav-link" data-scroll-target="#data-sources">Data Sources</a></li>
-  <li><a href="#methods" id="toc-methods" class="nav-link" data-scroll-target="#methods">Methods</a></li>
-  <li><a href="#conceptual-background" id="toc-conceptual-background" class="nav-link" data-scroll-target="#conceptual-background">Conceptual Background</a></li>
+  <li><a href="#methods" id="toc-methods" class="nav-link" data-scroll-target="#methods">Methods</a>
+  <ul class="collapse">
   <li><a href="#workflow-diagram" id="toc-workflow-diagram" class="nav-link" data-scroll-target="#workflow-diagram">Workflow Diagram</a></li>
+  </ul></li>
+  <li><a href="#conceptual-background" id="toc-conceptual-background" class="nav-link" data-scroll-target="#conceptual-background">Conceptual Background</a></li>
   <li><a href="#selected-outputs" id="toc-selected-outputs" class="nav-link" data-scroll-target="#selected-outputs">Selected Outputs</a>
   <ul class="collapse">
   <li><a href="#chicago-green-infrastructure-by-census-tract" id="toc-chicago-green-infrastructure-by-census-tract" class="nav-link" data-scroll-target="#chicago-green-infrastructure-by-census-tract">Chicago Green Infrastructure by Census Tract</a></li>
@@ -244,6 +246,17 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="methods">Methods</h2>
 <p>I clipped the census tracts to Chicago’s boundary and aligned the layers in Illinois StatePlane East (EPSG 3435). I marked grid cells containing a mapped GI feature, calculated the fraction of marked cells in each 5 × 5 neighborhood, and averaged those values within each tract. <strong>GI density</strong> measures how much of the surrounding grid contains mapped features. It does not measure how much stormwater those features can absorb.</p>
 <p>I averaged surface temperature and flood susceptibility within each tract, then ranked tracts separately on those two measures and GI density. Each ranking has five groups of approximately equal size. The map uses those three rankings. Income played no role in assigning the colors.</p>
+<section id="workflow-diagram" class="level3">
+<h3 class="anchored" data-anchor-id="workflow-diagram">Workflow Diagram</h3>
+<p>The project workflow included data acquisition, data preparation, geospatial analysis in RStudio, hotspot classification, regression analysis, and final map/figure outputs.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../assets/chicago/analysis-workflow.png" class="img-fluid figure-img"></p>
+<figcaption>Workflow diagram for evaluating urban heat, income, flood risk, and green infrastructure planning in Chicago</figcaption>
+</figure>
+</div>
+<p><a href="../code/chicago/chicago-workflow-diagram.R" class="btn btn-outline-primary" download="chicago-workflow-diagram.R">Download R code for the workflow diagram (.R)</a></p>
+</section>
 </section>
 <section id="conceptual-background" class="level2">
 <h2 class="anchored" data-anchor-id="conceptual-background">Conceptual Background</h2>
@@ -255,17 +268,6 @@ ul.task-list li input[type="checkbox"] {
 </figure>
 </div>
 <p><a href="../code/chicago/urban-heat-island-diagram.R" class="btn btn-outline-primary" download="urban-heat-island-diagram.R">Download R code for the urban heat island diagram (.R)</a></p>
-</section>
-<section id="workflow-diagram" class="level2">
-<h2 class="anchored" data-anchor-id="workflow-diagram">Workflow Diagram</h2>
-<p>The project workflow included data acquisition, data preparation, geospatial analysis in RStudio, hotspot classification, regression analysis, and final map/figure outputs.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="../assets/chicago/analysis-workflow.png" class="img-fluid figure-img"></p>
-<figcaption>Workflow diagram for evaluating urban heat, income, flood risk, and green infrastructure planning in Chicago</figcaption>
-</figure>
-</div>
-<p><a href="../code/chicago/chicago-workflow-diagram.R" class="btn btn-outline-primary" download="chicago-workflow-diagram.R">Download R code for the workflow diagram (.R)</a></p>
 </section>
 <section id="selected-outputs" class="level2">
 <h2 class="anchored" data-anchor-id="selected-outputs">Selected Outputs</h2>

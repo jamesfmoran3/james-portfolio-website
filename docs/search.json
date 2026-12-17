@@ -595,18 +595,18 @@
     "text": "I clipped the census tracts to Chicago’s boundary and aligned the layers in Illinois StatePlane East (EPSG 3435). I marked grid cells containing a mapped GI feature, calculated the fraction of marked cells in each 5 × 5 neighborhood, and averaged those values within each tract. GI density measures how much of the surrounding grid contains mapped features. It does not measure how much stormwater those features can absorb.\nI averaged surface temperature and flood susceptibility within each tract, then ranked tracts separately on those two measures and GI density. Each ranking has five groups of approximately equal size. The map uses those three rankings. Income played no role in assigning the colors."
   },
   {
-    "objectID": "projects/chicago-gi.html#conceptual-background",
-    "href": "projects/chicago-gi.html#conceptual-background",
-    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
-    "section": "Conceptual Background",
-    "text": "Pavement and rooftops absorb and retain heat. Trees shade those surfaces and cool the surrounding air through evapotranspiration. Vegetated areas can also intercept rain and slow runoff. [8] The diagram illustrates these processes. The temperature layer used in the analysis measures the land surface, which can differ from the air temperature a person experiences. [5]\nConceptual diagram of the urban heat island effect\nDownload R code for the urban heat island diagram (.R)"
-  },
-  {
     "objectID": "projects/chicago-gi.html#workflow-diagram",
     "href": "projects/chicago-gi.html#workflow-diagram",
     "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
     "section": "Workflow Diagram",
     "text": "The project workflow included data acquisition, data preparation, geospatial analysis in RStudio, hotspot classification, regression analysis, and final map/figure outputs.\nWorkflow diagram for evaluating urban heat, income, flood risk, and green infrastructure planning in Chicago\nDownload R code for the workflow diagram (.R)"
+  },
+  {
+    "objectID": "projects/chicago-gi.html#conceptual-background",
+    "href": "projects/chicago-gi.html#conceptual-background",
+    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "section": "Conceptual Background",
+    "text": "Pavement and rooftops absorb and retain heat. Trees shade those surfaces and cool the surrounding air through evapotranspiration. Vegetated areas can also intercept rain and slow runoff. [8] The diagram illustrates these processes. The temperature layer used in the analysis measures the land surface, which can differ from the air temperature a person experiences. [5]\nConceptual diagram of the urban heat island effect\nDownload R code for the urban heat island diagram (.R)"
   },
   {
     "objectID": "projects/chicago-gi.html#selected-outputs",
