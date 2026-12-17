@@ -11,7 +11,7 @@ toc: false
 
 I used ArcGIS Pro and Python to identify 181 wetland restoration priority zones across 5,982 acres in north-central Florida. Explore the suitability map, screening code, and comparison with conservation lands.
 
-[Explore Orange Creek](orange-creek-restoration.qmd){.portfolio-button}
+[View Full Project](orange-creek-restoration.qmd){.portfolio-button}
 :::
 
 ::: {.portfolio .portfolio-card .portfolio-library-item}
@@ -19,7 +19,7 @@ I used ArcGIS Pro and Python to identify 181 wetland restoration priority zones 
 
 I mapped where high surface temperatures and flood susceptibility coincide with sparse green infrastructure. Explore the census tract analysis, regression results, and R scripts.
 
-[Explore Chicago](chicago-gi.qmd){.portfolio-button}
+[View Full Project](chicago-gi.qmd){.portfolio-button}
 :::
 
 ::: {.portfolio .portfolio-card .portfolio-library-item}
@@ -27,7 +27,7 @@ I mapped where high surface temperatures and flood susceptibility coincide with 
 
 Two interactive maps show where monitoring teams detected thrips and how many they released in each Florida county.
 
-[Explore biological control](brazilian-peppertree.qmd){.portfolio-button}
+[View Full Project](brazilian-peppertree.qmd){.portfolio-button}
 :::
 
 ::: {.portfolio .portfolio-card .portfolio-library-item}
@@ -35,7 +35,7 @@ Two interactive maps show where monitoring teams detected thrips and how many th
 
 My USDA SARE work connected field trials and soil sampling with laboratory analysis and outreach to Florida growers.
 
-[Explore soil health](soil-health.qmd){.portfolio-button}
+[View Full Project](soil-health.qmd){.portfolio-button}
 :::
 
 ::: {.portfolio .portfolio-card .portfolio-library-item}
@@ -43,7 +43,7 @@ My USDA SARE work connected field trials and soil sampling with laboratory analy
 
 I reviewed how invasive aquatic plants, nutrient loading, and biological control shape freshwater restoration strategies.
 
-[Explore aquatic restoration](aquatic-restoration.qmd){.portfolio-button}
+[View Full Project](aquatic-restoration.qmd){.portfolio-button}
 :::
 
 ::: {.portfolio .portfolio-card .portfolio-library-item}
@@ -51,7 +51,7 @@ I reviewed how invasive aquatic plants, nutrient loading, and biological control
 
 Explore 12 GIS 6103 assignments covering Python, ArcPy, raster modeling, GPS analysis, GeoPandas, and PyQGIS.
 
-[Explore GIS programming](gis-programming/index.qmd){.portfolio-button}
+[View Full Project](gis-programming/index.qmd){.portfolio-button}
 :::
 
 ::: {.portfolio .portfolio-card .portfolio-library-item}
@@ -59,7 +59,7 @@ Explore 12 GIS 6103 assignments covering Python, ArcPy, raster modeling, GPS ana
 
 Two illustrated guides document the maple leafcutter moth’s life cycle, signs of feeding, and Florida records.
 
-[View fact sheets](forest-health-fact-sheets.qmd){.portfolio-button}
+[View Full Project](forest-health-fact-sheets.qmd){.portfolio-button}
 :::
 
 ::: {.portfolio .portfolio-card .portfolio-library-item}
@@ -67,7 +67,7 @@ Two illustrated guides document the maple leafcutter moth’s life cycle, signs 
 
 My statistics coursework covered ANOVA, regression, experimental design, and model interpretation. The Chicago analysis illustrates how I use regression to interpret spatial patterns.
 
-[View regression results](chicago-gi.qmd#regression-and-flood-susceptibility-analysis){.portfolio-button}
+[View Full Project](chicago-gi.qmd#regression-and-flood-susceptibility-analysis){.portfolio-button}
 :::
 
 ::::
