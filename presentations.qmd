@@ -5,6 +5,8 @@ toc: false
 
 :::: {.portfolio-library}
 
+PowerPoint files and PDF slide decks are grouped below. Explore [interactive maps and StoryMaps](maps.qmd) for the Florida biological control and Miami-Dade school projects.
+
 ::: {.portfolio .portfolio-card .portfolio-library-item}
 ## Green Infrastructure Planning in Chicago
 
@@ -43,26 +45,6 @@ Sick Trees in Gainesville, Florida pairs a site map with field photographs from 
 A literature-based presentation on invasive aquatic plants, biological control, and freshwater restoration.
 
 [View presentation (PDF)](files/presentations/biological-control-and-eutrophication.pdf){.portfolio-button} [Read the project summary](projects/aquatic-restoration.qmd){.portfolio-link}
-:::
-
-::: {.portfolio .portfolio-card .portfolio-library-item}
-## Brazilian Peppertree Biological Control
-
-**Stakeholder presentation · UF Master Gardeners**
-
-A presentation for the UF Master Gardeners in Levy County on Brazilian peppertree biological control.
-
-[View public project maps](projects/brazilian-peppertree.qmd){.portfolio-button} [Original StoryMap (ArcGIS sign-in)](https://storymaps.arcgis.com/stories/f1fc2e1264cb4337bab525dafbcde8a1){.portfolio-link}
-:::
-
-::: {.portfolio .portfolio-card .portfolio-library-item}
-## COVID-19 and Elementary School Performance in Miami-Dade County
-
-**DCP 2001 · GIS presentation**
-
-Alexandria O’Donovan and I compared Miami-Dade County public elementary school performance in 2019, before COVID-19, with 2021, after school closures and the shift to remote learning. Using Florida’s school grades, which incorporate standardized test results, we mapped changes in performance and used a weighted raster analysis to identify school zones that could benefit from additional support.
-
-[View the map series](maps-outreach.qmd#miami-dade-county){.portfolio-button} [Open StoryMap](https://storymaps.arcgis.com/stories/cf82c330c0954dc1a355e297ee4107bc){.portfolio-link}
 :::
 
 ::: {.portfolio .portfolio-card .portfolio-library-item}

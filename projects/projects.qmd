@@ -1,63 +1,72 @@
 ---
-title: "Projects"
+title: "Full Projects"
+toc: false
 ---
 
-## Featured Projects
+:::: {.portfolio-library}
 
-### [Orange Creek Watershed Restoration Priority](orange-creek-restoration.qmd)
+::: {.portfolio .portfolio-card .portfolio-library-item}
+## [Orange Creek Watershed Restoration Priority](orange-creek-restoration.qmd)
 
-A GIS suitability analysis that identified 181 wetland restoration priority zones and compared them with documented conservation and restoration lands in north-central Florida.
+I used ArcGIS Pro and Python to identify 181 wetland restoration priority zones across 5,982 acres in north-central Florida. Explore the suitability map, screening code, and comparison with conservation lands.
 
-**Skills:** ArcGIS Pro, Python, suitability modeling, spatial overlay, cartography
+[Explore Orange Creek](orange-creek-restoration.qmd){.portfolio-button}
+:::
 
-------------------------------------------------------------------------
+::: {.portfolio .portfolio-card .portfolio-library-item}
+## [Chicago Green Infrastructure, Urban Heat, and Flood Risk](chicago-gi.qmd)
 
-### [Brazilian Peppertree Biological Control Mapping](brazilian-peppertree.qmd)
+I mapped where high surface temperatures and flood susceptibility coincide with sparse green infrastructure. Explore the census tract analysis, regression results, and R scripts.
 
-RStudio maps and GIS workflows used to track biological control releases, damage sightings, and establishment patterns across Florida.
+[Explore Chicago](chicago-gi.qmd){.portfolio-button}
+:::
 
-**Skills:** R, GIS, ecological monitoring, spatial data cleaning, invasive species research
+::: {.portfolio .portfolio-card .portfolio-library-item}
+## [Brazilian Peppertree Biological Control Mapping](brazilian-peppertree.qmd)
 
-------------------------------------------------------------------------
+Two interactive maps show where monitoring teams detected thrips and how many they released in each Florida county.
 
-### [Green Infrastructure, Urban Heat, and Flooding Analysis](chicago-gi.qmd)
+[Explore biological control](brazilian-peppertree.qmd){.portfolio-button}
+:::
 
-Spatial and statistical analysis of green infrastructure, urban heat, flooding, and socioeconomic variables.
+::: {.portfolio .portfolio-card .portfolio-library-item}
+## [Soil Health and Sustainable Agriculture](soil-health.qmd)
 
-**Skills:** ArcGIS Pro, R, regression, raster/vector analysis, environmental data visualization
+My USDA SARE work connected field trials and soil sampling with laboratory analysis and outreach to Florida growers.
 
-------------------------------------------------------------------------
+[Explore soil health](soil-health.qmd){.portfolio-button}
+:::
 
-### [USDA SARE Soil Health Research](soil-health.qmd)
+::: {.portfolio .portfolio-card .portfolio-library-item}
+## [Biological Control and Eutrophication](aquatic-restoration.qmd)
 
-Sustainable agriculture research involving soil health, compost samples, beneficial microorganisms, and grower outreach.
+I reviewed how invasive aquatic plants, nutrient loading, and biological control shape freshwater restoration strategies.
 
-**Skills:** soil science, agricultural data, field research, research communication
+[Explore aquatic restoration](aquatic-restoration.qmd){.portfolio-button}
+:::
 
-------------------------------------------------------------------------
+::: {.portfolio .portfolio-card .portfolio-library-item}
+## [GIS Programming Coursework](gis-programming/index.qmd)
 
-### [Forest Health Fact Sheets](forest-health-fact-sheets.qmd)
+Explore 12 GIS 6103 assignments covering Python, ArcPy, raster modeling, GPS analysis, GeoPandas, and PyQGIS.
 
-An illustrated guide to recognizing maple leafcutter moth damage, following the insect’s life cycle, and interpreting Florida collection records.
+[Explore GIS programming](gis-programming/index.qmd){.portfolio-button}
+:::
 
-**Skills:** forest entomology, science writing, visual communication
+::: {.portfolio .portfolio-card .portfolio-library-item}
+## [Forest Health Fact Sheets](forest-health-fact-sheets.qmd)
 
-------------------------------------------------------------------------
+Two illustrated guides document the maple leafcutter moth’s life cycle, signs of feeding, and Florida records.
 
-### Applied Statistics and JMP/R Analysis
+[Explore forest health](forest-health-fact-sheets.qmd){.portfolio-button}
+:::
 
-Selected coursework and research examples using R and JMP for statistical analysis, visualization, and interpretation.
+::: {.portfolio .portfolio-card .portfolio-library-item}
+## Applied Statistics and JMP/R Analysis
 
-**Skills:** R, JMP, ANOVA, regression, experimental design, model interpretation
+My statistics coursework covered ANOVA, regression, experimental design, and model interpretation. The Chicago analysis illustrates how I use regression to interpret spatial patterns.
 
-------------------------------------------------------------------------
+[View regression results](chicago-gi.qmd#regression-and-flood-susceptibility-analysis){.portfolio-button}
+:::
 
-### [Eutrophication and Invasive Aquatic Plants](aquatic-restoration.qmd)
-
-A review of invasive aquatic plants, biological control, and eutrophication management.
-
-------------------------------------------------------------------------
-
-### [GIS Programming Coursework](gis-programming/index.qmd)
-
-Eleven GIS 6103 assignments covering Python fundamentals, ArcPy geoprocessing, raster analysis, Jupyter, GeoPandas, and Shapely.
+::::

@@ -4,13 +4,13 @@ I use GIS, R, and Python to study environmental change and communicate findings 
 
 [CV (PDF)](files/cv/james-moran-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/james-moran-/)
 
-[Live portfolio](https://jamesfmoran3.github.io/james-portfolio-website/) · [Presentations](https://jamesfmoran3.github.io/james-portfolio-website/presentations.html) · [Papers](https://jamesfmoran3.github.io/james-portfolio-website/papers.html) · [Maps and outreach](https://jamesfmoran3.github.io/james-portfolio-website/maps-outreach.html)
+[Live portfolio](https://jamesfmoran3.github.io/james-portfolio-website/) · [Presentations](https://jamesfmoran3.github.io/james-portfolio-website/presentations.html) · [Papers](https://jamesfmoran3.github.io/james-portfolio-website/papers.html) · [Maps](https://jamesfmoran3.github.io/james-portfolio-website/maps.html) · [Outreach Photos and Materials](https://jamesfmoran3.github.io/james-portfolio-website/outreach.html) · [Full Projects](https://jamesfmoran3.github.io/james-portfolio-website/projects/projects.html)
 
 ## Repository guide
 
 | Looking for | Start here |
 | --- | --- |
-| Website pages | [Home](index.qmd) · [Presentations](presentations.qmd) · [Papers](papers.qmd) · [Maps and outreach](maps-outreach.qmd) · [Contact](contact.qmd) |
+| Website pages | [Home](index.qmd) · [Presentations](presentations.qmd) · [Papers](papers.qmd) · [Maps](maps.qmd) · [Outreach Photos and Materials](outreach.qmd) · [Full Projects](projects/projects.qmd) · [Contact](contact.qmd) |
 | Project write-ups | [Project index](projects/README.md) · [GIS programming coursework](projects/gis-programming/) |
 | R, Python and Jupyter | [Code by project and assignment](code/README.md) |
 | Documents | [CV](files/cv/) · [Papers](files/papers/) · [Presentations](files/presentations/) · [Fact sheets](files/fact-sheets/) · [Maps](files/maps/) |

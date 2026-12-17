@@ -101,26 +101,30 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./projects/projects.html"> 
-<span class="menu-text">Projects</span></a>
-  </li>  
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-work-samples" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Work Samples</span>
     </a>
     <ul class="dropdown-menu" aria-labelledby="nav-menu-work-samples">    
         <li>
-    <a class="dropdown-item" href="./presentations.html">
- <span class="dropdown-text">Presentations</span></a>
-  </li>  
-        <li>
     <a class="dropdown-item" href="./papers.html">
  <span class="dropdown-text">Papers</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./maps-outreach.html">
- <span class="dropdown-text">Maps and Outreach</span></a>
+    <a class="dropdown-item" href="./presentations.html">
+ <span class="dropdown-text">Presentations (PowerPoints)</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./maps.html">
+ <span class="dropdown-text">Maps</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./outreach.html">
+ <span class="dropdown-text">Outreach Photos and Materials</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./projects/projects.html">
+ <span class="dropdown-text">Full Projects</span></a>
   </li>  
     </ul>
   </li>
@@ -179,6 +183,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="portfolio-library">
+<p>PowerPoint files and PDF slide decks are grouped below. Explore <a href="./maps.html">interactive maps and StoryMaps</a> for the Florida biological control and Miami-Dade school projects.</p>
 <section id="green-infrastructure-planning-in-chicago" class="level2 portfolio portfolio-card portfolio-library-item">
 <h2 class="anchored" data-anchor-id="green-infrastructure-planning-in-chicago">Green Infrastructure Planning in Chicago</h2>
 <p><strong>FNR 6615C · Ecological Data Visualization</strong></p>
@@ -202,18 +207,6 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>FNR 5015 · Principles to Practice</strong></p>
 <p>A literature-based presentation on invasive aquatic plants, biological control, and freshwater restoration.</p>
 <p><a href="files/presentations/biological-control-and-eutrophication.pdf" class="portfolio-button">View presentation (PDF)</a> <a href="./projects/P2P.html" class="portfolio-link">Read the project summary</a></p>
-</section>
-<section id="brazilian-peppertree-biological-control" class="level2 portfolio portfolio-card portfolio-library-item">
-<h2 class="anchored" data-anchor-id="brazilian-peppertree-biological-control">Brazilian Peppertree Biological Control</h2>
-<p><strong>Stakeholder presentation · UF Master Gardeners</strong></p>
-<p>A presentation for the UF Master Gardeners in Levy County on Brazilian peppertree biological control.</p>
-<p><a href="./projects/brazilian-peppertree.html" class="portfolio-button">View public project maps</a> <a href="https://storymaps.arcgis.com/stories/f1fc2e1264cb4337bab525dafbcde8a1" class="portfolio-link">Original StoryMap (ArcGIS sign-in)</a></p>
-</section>
-<section id="covid-19-and-elementary-school-performance-in-miami-dade-county" class="level2 portfolio portfolio-card portfolio-library-item">
-<h2 class="anchored" data-anchor-id="covid-19-and-elementary-school-performance-in-miami-dade-county">COVID-19 and Elementary School Performance in Miami-Dade County</h2>
-<p><strong>DCP 2001 · GIS presentation</strong></p>
-<p>Alexandria O’Donovan and I compared Miami-Dade County public elementary school performance in 2019, before COVID-19, with 2021, after school closures and the shift to remote learning. Using Florida’s school grades, which incorporate standardized test results, we mapped changes in performance and used a weighted raster analysis to identify school zones that could benefit from additional support.</p>
-<p><a href="./maps-outreach.html#miami-dade-county" class="portfolio-button">View the map series</a> <a href="https://storymaps.arcgis.com/stories/cf82c330c0954dc1a355e297ee4107bc" class="portfolio-link">Open StoryMap</a></p>
 </section>
 <section id="microplastics-in-florida-marine-ecosystems" class="level2 portfolio portfolio-card portfolio-library-item">
 <h2 class="anchored" data-anchor-id="microplastics-in-florida-marine-ecosystems">Microplastics in Florida Marine Ecosystems</h2>
@@ -653,6 +646,10 @@ ul.task-list li input[type="checkbox"] {
 </div>
   </div>
 </footer>
+<script>
+  const cvNavLink = document.querySelector('#quarto-header a[href$="files/cv/james-moran-cv.pdf"]');
+  if (cvNavLink) cvNavLink.setAttribute("download", "james-moran-cv.pdf");
+</script>
 
 
 

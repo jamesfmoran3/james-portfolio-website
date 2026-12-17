@@ -1,0 +1,72 @@
+---
+title: "Outreach Photos and Materials"
+toc: true
+---
+
+## Invasive Plant Outreach
+
+At a UF Center for Invasive Aquatic Plants outreach event, I spoke with visitors about invasive plant and insect management. A lab teammate and I built the hands-on thrips toss activity. I also worked with the biological control team and scientists on outreach materials.
+
+::: {.archive-grid}
+
+[![Division of Plant Industry outreach table at the UF event](assets/outreach/photos/outreach-event.jpg){fig-alt="Division of Plant Industry outreach table at the UF event" loading=lazy}](assets/outreach/photos/outreach-event.jpg)
+
+[![Brazilian peppertree thrips toss activity](assets/outreach/photos/thrips-toss.jpg){fig-alt="Brazilian peppertree thrips toss activity" loading=lazy}](assets/outreach/photos/thrips-toss.jpg)
+
+[![Close-up field photograph from my original portfolio](assets/outreach/photos/field-close-up.jpg){fig-alt="Close-up field photograph from my original portfolio" loading=lazy}](assets/outreach/photos/field-close-up.jpg)
+
+:::
+
+### Brochures and coloring pages
+
+::: {.archive-grid}
+
+[![Chinese tallowtree brochure front](assets/outreach/biological-control/tallow-brochure-front.jpg){fig-alt="Chinese tallowtree brochure front" loading=lazy}](assets/outreach/biological-control/tallow-brochure-front.jpg)
+
+[![Chinese tallowtree brochure back](assets/outreach/biological-control/tallow-brochure-back.jpg){fig-alt="Chinese tallowtree brochure back" loading=lazy}](assets/outreach/biological-control/tallow-brochure-back.jpg)
+
+[![Classical biological control infographic front](assets/outreach/biological-control/biocontrol-infographic-front.jpg){fig-alt="Classical biological control infographic front" loading=lazy}](assets/outreach/biological-control/biocontrol-infographic-front.jpg)
+
+[![Classical biological control infographic back](assets/outreach/biological-control/biocontrol-infographic-back.jpg){fig-alt="Classical biological control infographic back" loading=lazy}](assets/outreach/biological-control/biocontrol-infographic-back.jpg)
+
+[![Brazilian peppertree activity sheet](assets/outreach/biological-control/peppertree-coloring.png){fig-alt="Brazilian peppertree activity sheet" loading=lazy}](assets/outreach/biological-control/peppertree-coloring.png)
+
+[![Chinese tallowtree activity sheet](assets/outreach/biological-control/tallow-coloring.png){fig-alt="Chinese tallowtree activity sheet" loading=lazy}](assets/outreach/biological-control/tallow-coloring.png)
+
+:::
+
+## Outreach and Event Fliers
+
+Design samples for staff events and the Florida State Collection of Arthropods tour program.
+
+::: {.archive-grid}
+
+[![Valentine’s Day staff event flier](assets/outreach/event-fliers/valentines-flier.png){fig-alt="Valentine’s Day staff event flier" loading=lazy}](assets/outreach/event-fliers/valentines-flier.png)
+
+[![Mystery bingo staff event flier](assets/outreach/event-fliers/bingo-flier.png){fig-alt="Mystery bingo staff event flier" loading=lazy}](assets/outreach/event-fliers/bingo-flier.png)
+
+[![Florida State Collection of Arthropods tour flier](assets/outreach/event-fliers/arthropods-tour-flier.png){fig-alt="Florida State Collection of Arthropods tour flier" loading=lazy}](assets/outreach/event-fliers/arthropods-tour-flier.png)
+
+:::
+
+## Forest Health Fact Sheets
+
+My [maple leafcutter moth guide](projects/forest-health-fact-sheets.qmd) pairs photographs of leaf damage with the stages of the insect’s life cycle.
+
+## Sustainable Agriculture Outreach
+
+I helped update the UF/IFAS USDA SARE project website and its educational materials. The topic images below are credited to the UF/IFAS project site.
+
+::: {.archive-grid}
+
+[![Cover crops](assets/soil-health/sare-cover-crops.png){fig-alt="Cover crops" loading=lazy}](assets/soil-health/sare-cover-crops.png)
+
+[![Cash crops](assets/soil-health/sare-cash-crops.png){fig-alt="Cash crops" loading=lazy}](assets/soil-health/sare-cash-crops.png)
+
+[![Community composting](assets/soil-health/sare-community-composting.png){fig-alt="Community composting" loading=lazy}](assets/soil-health/sare-community-composting.png)
+
+[![Composting 101](assets/soil-health/sare-composting-101.png){fig-alt="Composting 101" loading=lazy}](assets/soil-health/sare-composting-101.png)
+
+:::
+
+[Visit the UF/IFAS project](https://programs.ifas.ufl.edu/sare/about-us/) · [Read about my soil health work](projects/soil-health.qmd)

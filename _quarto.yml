@@ -21,16 +21,18 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: projects/projects.qmd
-        text: Projects
       - text: Work Samples
         menu:
-          - href: presentations.qmd
-            text: Presentations
           - href: papers.qmd
             text: Papers
-          - href: maps-outreach.qmd
-            text: Maps and Outreach
+          - href: presentations.qmd
+            text: Presentations (PowerPoints)
+          - href: maps.qmd
+            text: Maps
+          - href: outreach.qmd
+            text: Outreach Photos and Materials
+          - href: projects/projects.qmd
+            text: Full Projects
     right:
       - href: files/cv/james-moran-cv.pdf
         text: C.V.

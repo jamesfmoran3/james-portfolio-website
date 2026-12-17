@@ -1,0 +1,75 @@
+---
+title: "Maps"
+toc: true
+---
+
+Select a map to view it at full size or open the interactive maps to explore individual sites.
+
+## Orange Creek Watershed Restoration Priority {#orange-creek-restoration}
+
+This suitability map shows 181 potential wetland restoration zones in north-central Florida. Numbered callouts identify the five largest zones.
+
+[![Orange Creek watershed priority map showing the five largest restoration zones](assets/orange-creek/orange-creek-priority-map.png?v=restoration-suitability){fig-alt="Map of Orange Creek restoration priority zones with five numbered callouts, a legend, and the screening criteria." width=900px}](files/maps/orange-creek-priority-map.pdf?v=restoration-suitability)
+
+[View the priority map (PDF)](files/maps/orange-creek-priority-map.pdf?v=restoration-suitability) · [Read the Orange Creek case study](projects/orange-creek-restoration.qmd)
+
+## Chicago Green Infrastructure
+
+These figures come from two stages of my Chicago green infrastructure work. The earlier map compares several environmental indicators, while the later figure pairs a census tract map with regression and flood susceptibility plots.
+
+::: {.archive-grid}
+
+[![Chicago green infrastructure and climate susceptibility maps](assets/chicago/chicago-climate-map.png){fig-alt="Chicago green infrastructure and climate susceptibility maps" loading=lazy}](assets/chicago/chicago-climate-map.png)
+
+[![Annotated Chicago green infrastructure analysis figure](assets/chicago/chicago-analysis.png){fig-alt="Annotated Chicago green infrastructure analysis figure" loading=lazy}](assets/chicago/chicago-analysis.png)
+
+:::
+
+[Read the Chicago project](projects/chicago-gi.qmd)
+
+## Brazilian Peppertree Biological Control
+
+I mapped Florida site visits, thrips detections, and county release totals for the Brazilian peppertree biological control program. I also presented this work to UF Master Gardeners in Levy County.
+
+[Explore site visits and detections](assets/interactive-maps/peppertree-site-visits-thrips-detections.html?basemap=osm) · [Compare county releases](assets/interactive-maps/total-thrips-released-by-county.html?basemap=osm)
+
+[Read the full project](projects/brazilian-peppertree.qmd) · [Original StoryMap (ArcGIS sign-in)](https://storymaps.arcgis.com/stories/f1fc2e1264cb4337bab525dafbcde8a1)
+
+## Miami-Dade County {#miami-dade-county}
+
+Alexandria O’Donovan and I used GIS to examine how academic performance at Miami-Dade County public elementary schools changed from 2019, before COVID-19, to 2021, after school closures and the shift to remote learning. We used Florida’s school grades, which incorporate standardized assessment results, as a school-level measure of student performance.
+
+In our comparison, the share of schools earning an A or B fell from 76.6% to 18.2%. We also built a weighted raster index from 2021 school grades and the percentages of economically disadvantaged students and students from racial and ethnic minority groups. The index helped identify school zones where lower grades and higher levels of disadvantage overlapped, highlighting areas that could benefit from additional support.
+
+### Elementary school grades
+
+::: {.archive-grid}
+
+[![2019 elementary school grades](assets/miami-dade/miami-grades-2019.png){fig-alt="2019 elementary school grades" loading=lazy}](assets/miami-dade/miami-grades-2019.png)
+
+[![2021 elementary school grades](assets/miami-dade/miami-grades-2021.png){fig-alt="2021 elementary school grades" loading=lazy}](assets/miami-dade/miami-grades-2021.png)
+
+:::
+
+### Student demographics
+
+::: {.archive-grid}
+
+[![2019 percentage of minority elementary school students](assets/miami-dade/miami-demographics-2019.png){fig-alt="2019 percentage of minority elementary school students" loading=lazy}](assets/miami-dade/miami-demographics-2019.png)
+
+[![2021 percentage of minority elementary school students](assets/miami-dade/miami-demographics-2021.png){fig-alt="2021 percentage of minority elementary school students" loading=lazy}](assets/miami-dade/miami-demographics-2021.png)
+
+:::
+
+### Economic disadvantage
+
+::: {.archive-grid}
+
+[![2019 percentage of economically disadvantaged elementary school students](assets/miami-dade/miami-economic-2019.png){fig-alt="2019 percentage of economically disadvantaged elementary school students" loading=lazy}](assets/miami-dade/miami-economic-2019.png)
+
+[![2021 percentage of economically disadvantaged elementary school students](assets/miami-dade/miami-economic-2021.png){fig-alt="2021 percentage of economically disadvantaged elementary school students" loading=lazy}](assets/miami-dade/miami-economic-2021.png)
+
+:::
+
+[Open the Miami-Dade StoryMap](https://storymaps.arcgis.com/stories/cf82c330c0954dc1a355e297ee4107bc)
+
