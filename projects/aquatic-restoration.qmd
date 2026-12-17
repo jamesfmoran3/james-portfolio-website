@@ -10,27 +10,12 @@ This project examined the role of biological control agents in restoration strat
 
 Eutrophication occurs when nutrients accumulate in a body of water, often increasing populations of primary producers and contributing to water quality decline, biodiversity loss, and disruption of aquatic ecosystem structure and function. This process can occur naturally, but it is often accelerated by human inputs of nitrogen and phosphorus. Invasive aquatic plants can take advantage of eutrophic conditions, using excess nutrients to grow rapidly and outcompete native plants.
 
-## Research Goal
-
-The goal of this project was to evaluate how biological control agents can be used as part of restoration strategies for managing invasive aquatic plants and reducing the ecological effects of eutrophication.
-
 ## Key Questions
 
 -   How are invasive aquatic plants and eutrophication related?
 -   How can biological control reduce invasive plant vigor, density, or reproductive capacity?
 -   What are the advantages and limitations of biological control agents in aquatic systems?
 -   Why are combined restoration strategies often more effective than single-method approaches?
-
-## Topics Covered
-
-This project synthesized biological control options for several invasive aquatic plant and eutrophication-related systems:
-
--   **Hydrilla** and Chinese grass carp
--   **Water lettuce** and water lettuce leaf weevil
--   **Water hyacinth** and mottled water hyacinth weevil
--   Large algal biomass and silver carp
--   Replanting submerged native macrophytes
--   Combined biological control and restoration approaches
 
 ## Methods
 
