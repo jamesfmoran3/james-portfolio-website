@@ -1,5 +1,5 @@
 ---
-title: "Forest Health Fact Sheets"
+title: "Fact Sheets"
 toc: false
 ---
 
@@ -7,9 +7,7 @@ toc: false
 
 *Paraclemensia acerifoliella* · FNR 6505 · December 2026
 
-Why do some maple leaves have oval holes surrounded by pale rings? A maple leafcutter caterpillar cuts two discs from a leaf, stitches them together with silk, and feeds around the edge of its portable shelter.
-
-I designed two versions of this illustrated guide to help readers match those signs to the moth’s life cycle, decide when to monitor a tree, and explore the records behind Florida’s first official report.
+I designed two versions of this illustrated guide to help readers match signs of leaf damage to the moth’s life cycle, decide when to monitor a tree, and explore the records behind Florida’s first official report.
 
 [Open purple fact sheet (PDF, 3 pages)](../files/fact-sheets/maple-leafcutter-purple.pdf){.portfolio-button target="_blank"} [Download PDF](../files/fact-sheets/maple-leafcutter-purple.pdf){.portfolio-link download="maple-leafcutter-purple.pdf"}
 

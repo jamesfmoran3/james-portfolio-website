@@ -56,7 +56,7 @@ Design samples for staff events and the Florida State Collection of Arthropods t
 ::::
 
 :::: {.portfolio .portfolio-card .portfolio-library-item}
-## Forest Health Fact Sheets
+## Fact Sheets {#forest-health-fact-sheets}
 
 My [maple leafcutter moth guide (PDF)](files/fact-sheets/maple-leafcutter-uf-ifas.pdf) pairs photographs of leaf damage with the stages of the insect’s life cycle.
 
@@ -69,6 +69,8 @@ My [maple leafcutter moth guide (PDF)](files/fact-sheets/maple-leafcutter-uf-ifa
 [![3. Florida records and sources](assets/forest-health/maple-leafcutter-uf-ifas-page-3.jpg){fig-alt="Florida specimen records, references and photo credits" loading=lazy}](files/fact-sheets/maple-leafcutter-uf-ifas.pdf#page=3)
 
 :::
+
+[View the full Fact Sheets project](projects/forest-health-fact-sheets.qmd){.portfolio-button}
 ::::
 
 :::: {.portfolio .portfolio-card .portfolio-library-item}

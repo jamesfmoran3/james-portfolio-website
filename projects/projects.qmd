@@ -55,11 +55,11 @@ Explore 12 GIS 6103 assignments covering Python, ArcPy, raster modeling, GPS ana
 :::
 
 ::: {.portfolio .portfolio-card .portfolio-library-item}
-## [Forest Health Fact Sheets](forest-health-fact-sheets.qmd)
+## [Fact Sheets](forest-health-fact-sheets.qmd) {#forest-health-fact-sheets}
 
 Two illustrated guides document the maple leafcutter moth’s life cycle, signs of feeding, and Florida records.
 
-[Explore forest health](forest-health-fact-sheets.qmd){.portfolio-button}
+[View fact sheets](forest-health-fact-sheets.qmd){.portfolio-button}
 :::
 
 ::: {.portfolio .portfolio-card .portfolio-library-item}

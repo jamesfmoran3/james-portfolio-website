@@ -289,16 +289,16 @@
   {
     "objectID": "projects/forest-health-fact-sheets.html",
     "href": "projects/forest-health-fact-sheets.html",
-    "title": "Forest Health Fact Sheets",
+    "title": "Fact Sheets",
     "section": "",
-    "text": "Paraclemensia acerifoliella · FNR 6505 · December 2026\nWhy do some maple leaves have oval holes surrounded by pale rings? A maple leafcutter caterpillar cuts two discs from a leaf, stitches them together with silk, and feeds around the edge of its portable shelter.\nI designed two versions of this illustrated guide to help readers match those signs to the moth’s life cycle, decide when to monitor a tree, and explore the records behind Florida’s first official report.\nOpen purple fact sheet (PDF, 3 pages) Download PDF\n\n\n\n\n1. Hosts and life cycle\n\n\n\n\n\n2. Symptoms, distribution and management\n\n\n\n\n\n3. Florida records and sources\n\n\n\nOpen UF/IFAS layout (PDF, 3 pages) Download PDF\n\n\n\n\n1. Hosts and life cycle\n\n\n\n\n\n2. Symptoms, distribution and management\n\n\n\n\n\n3. Florida records and sources"
+    "text": "Paraclemensia acerifoliella · FNR 6505 · December 2026\nI designed two versions of this illustrated guide to help readers match signs of leaf damage to the moth’s life cycle, decide when to monitor a tree, and explore the records behind Florida’s first official report.\nOpen purple fact sheet (PDF, 3 pages) Download PDF\n\n\n\n\n1. Hosts and life cycle\n\n\n\n\n\n2. Symptoms, distribution and management\n\n\n\n\n\n3. Florida records and sources\n\n\n\nOpen UF/IFAS layout (PDF, 3 pages) Download PDF\n\n\n\n\n1. Hosts and life cycle\n\n\n\n\n\n2. Symptoms, distribution and management\n\n\n\n\n\n3. Florida records and sources"
   },
   {
     "objectID": "projects/forest-health-fact-sheets.html#maple-leafcutter-moth",
     "href": "projects/forest-health-fact-sheets.html#maple-leafcutter-moth",
-    "title": "Forest Health Fact Sheets",
+    "title": "Fact Sheets",
     "section": "",
-    "text": "Paraclemensia acerifoliella · FNR 6505 · December 2026\nWhy do some maple leaves have oval holes surrounded by pale rings? A maple leafcutter caterpillar cuts two discs from a leaf, stitches them together with silk, and feeds around the edge of its portable shelter.\nI designed two versions of this illustrated guide to help readers match those signs to the moth’s life cycle, decide when to monitor a tree, and explore the records behind Florida’s first official report.\nOpen purple fact sheet (PDF, 3 pages) Download PDF\n\n\n\n\n1. Hosts and life cycle\n\n\n\n\n\n2. Symptoms, distribution and management\n\n\n\n\n\n3. Florida records and sources\n\n\n\nOpen UF/IFAS layout (PDF, 3 pages) Download PDF\n\n\n\n\n1. Hosts and life cycle\n\n\n\n\n\n2. Symptoms, distribution and management\n\n\n\n\n\n3. Florida records and sources"
+    "text": "Paraclemensia acerifoliella · FNR 6505 · December 2026\nI designed two versions of this illustrated guide to help readers match signs of leaf damage to the moth’s life cycle, decide when to monitor a tree, and explore the records behind Florida’s first official report.\nOpen purple fact sheet (PDF, 3 pages) Download PDF\n\n\n\n\n1. Hosts and life cycle\n\n\n\n\n\n2. Symptoms, distribution and management\n\n\n\n\n\n3. Florida records and sources\n\n\n\nOpen UF/IFAS layout (PDF, 3 pages) Download PDF\n\n\n\n\n1. Hosts and life cycle\n\n\n\n\n\n2. Symptoms, distribution and management\n\n\n\n\n\n3. Florida records and sources"
   },
   {
     "objectID": "projects/brazilian-peppertree.html",
@@ -437,8 +437,8 @@
     "objectID": "outreach.html#forest-health-fact-sheets",
     "href": "outreach.html#forest-health-fact-sheets",
     "title": "Outreach Photos and Materials",
-    "section": "Forest Health Fact Sheets",
-    "text": "Forest Health Fact Sheets\nMy maple leafcutter moth guide (PDF) pairs photographs of leaf damage with the stages of the insect’s life cycle.\n\n\n\n\n1. Hosts and life cycle\n\n\n\n\n\n2. Symptoms, distribution and management\n\n\n\n\n\n3. Florida records and sources"
+    "section": "Fact Sheets",
+    "text": "Fact Sheets\nMy maple leafcutter moth guide (PDF) pairs photographs of leaf damage with the stages of the insect’s life cycle.\n\n\n\n\n1. Hosts and life cycle\n\n\n\n\n\n2. Symptoms, distribution and management\n\n\n\n\n\n3. Florida records and sources\n\n\n\nView the full Fact Sheets project"
   },
   {
     "objectID": "outreach.html#sustainable-agriculture-outreach",
@@ -690,7 +690,7 @@
     "href": "projects/chicago-gi.html#conceptual-background",
     "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
     "section": "Conceptual Background",
-    "text": "Conceptual Background\nPavement and rooftops absorb and retain heat. Trees shade those surfaces and cool the surrounding air through evapotranspiration. Vegetated areas can also intercept rain and slow runoff. [8] The diagram illustrates these processes. The temperature layer used in the analysis measures the land surface, which can differ from the air temperature a person experiences. [5]\n\n\n\nConceptual diagram of the urban heat island effect\n\n\nDownload R code for the urban heat island diagram (.R)"
+    "text": "Conceptual Background\nPavement and rooftops absorb and retain heat. Trees shade those surfaces and cool the surrounding air through evapotranspiration. Vegetated areas can also intercept rain and slow runoff. [8] The diagram illustrates these processes. The temperature layer used in the analysis measures the land surface, which can differ from the air temperature a person experiences. [5]\n\n\n\nFigure I. Conceptual diagram of the temperature difference caused by the urban heat island effect.\n\n\nDaytime and nighttime air temperatures vary across an urban-green-space gradient, with the highest temperatures occurring over dense built surfaces and lower temperatures occurring in vegetated areas.\n\nSolar radiation. Concrete buildings, asphalt, and pavement absorb energy from sunlight.\nVehicle heat. Heavy traffic releases heat into the urban core.\nGreen infrastructure. Vegetation reduces surface heating and the amount of heat stored in rooftops, asphalt, and pavement.\nRunoff. Rainwater flows over impervious surfaces, increasing the risk of flooding and infrastructure damage.\nWater absorption. Vegetation takes up rainwater and soil absorbs it, reducing runoff and flood risk.\nPark cooling. Trees and other vegetation cool the surrounding air through shade and evapotranspiration.\n\nFigure I in the Chicago paper (PDF, page 2)\nDownload R code for the urban heat island diagram (.R)"
   },
   {
     "objectID": "projects/chicago-gi.html#selected-outputs",
@@ -942,7 +942,7 @@
     "href": "projects/projects.html",
     "title": "Full Projects",
     "section": "",
-    "text": "I used ArcGIS Pro and Python to identify 181 wetland restoration priority zones across 5,982 acres in north-central Florida. Explore the suitability map, screening code, and comparison with conservation lands.\nExplore Orange Creek\n\n\n\nI mapped where high surface temperatures and flood susceptibility coincide with sparse green infrastructure. Explore the census tract analysis, regression results, and R scripts.\nExplore Chicago\n\n\n\nTwo interactive maps show where monitoring teams detected thrips and how many they released in each Florida county.\nExplore biological control\n\n\n\nMy USDA SARE work connected field trials and soil sampling with laboratory analysis and outreach to Florida growers.\nExplore soil health\n\n\n\nI reviewed how invasive aquatic plants, nutrient loading, and biological control shape freshwater restoration strategies.\nExplore aquatic restoration\n\n\n\nExplore 12 GIS 6103 assignments covering Python, ArcPy, raster modeling, GPS analysis, GeoPandas, and PyQGIS.\nExplore GIS programming\n\n\n\nTwo illustrated guides document the maple leafcutter moth’s life cycle, signs of feeding, and Florida records.\nExplore forest health\n\n\n\nMy statistics coursework covered ANOVA, regression, experimental design, and model interpretation. The Chicago analysis illustrates how I use regression to interpret spatial patterns.\nView regression results"
+    "text": "I used ArcGIS Pro and Python to identify 181 wetland restoration priority zones across 5,982 acres in north-central Florida. Explore the suitability map, screening code, and comparison with conservation lands.\nExplore Orange Creek\n\n\n\nI mapped where high surface temperatures and flood susceptibility coincide with sparse green infrastructure. Explore the census tract analysis, regression results, and R scripts.\nExplore Chicago\n\n\n\nTwo interactive maps show where monitoring teams detected thrips and how many they released in each Florida county.\nExplore biological control\n\n\n\nMy USDA SARE work connected field trials and soil sampling with laboratory analysis and outreach to Florida growers.\nExplore soil health\n\n\n\nI reviewed how invasive aquatic plants, nutrient loading, and biological control shape freshwater restoration strategies.\nExplore aquatic restoration\n\n\n\nExplore 12 GIS 6103 assignments covering Python, ArcPy, raster modeling, GPS analysis, GeoPandas, and PyQGIS.\nExplore GIS programming\n\n\n\nTwo illustrated guides document the maple leafcutter moth’s life cycle, signs of feeding, and Florida records.\nView fact sheets\n\n\n\nMy statistics coursework covered ANOVA, regression, experimental design, and model interpretation. The Chicago analysis illustrates how I use regression to interpret spatial patterns.\nView regression results"
   },
   {
     "objectID": "projects/projects.html#orange-creek-watershed-restoration-priority",
@@ -991,7 +991,7 @@
     "href": "projects/projects.html#forest-health-fact-sheets",
     "title": "Full Projects",
     "section": "",
-    "text": "Two illustrated guides document the maple leafcutter moth’s life cycle, signs of feeding, and Florida records.\nExplore forest health"
+    "text": "Two illustrated guides document the maple leafcutter moth’s life cycle, signs of feeding, and Florida records.\nView fact sheets"
   },
   {
     "objectID": "projects/projects.html#applied-statistics-and-jmpr-analysis",
