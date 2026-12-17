@@ -1,4 +1,4 @@
-# James Moran | GIS & Environmental Data Portfolio
+# James Moran | Portfolio
 
 I use GIS, R, and Python to study environmental change and communicate findings through maps, figures, and research presentations. My graduate work in Forest Resources and Conservation at the University of Florida focuses on geospatial analysis and applied conservation. I am a passionate environmental professional, my main goals in my career are to educate the public and government entities on environmental topics using GIS modeling, data visualizations, and informative graphics.
 
