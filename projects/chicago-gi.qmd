@@ -33,24 +33,6 @@ Where in Chicago do high surface temperatures and flood susceptibility coincide 
 -   Green infrastructure shapefiles
 -   Temperature and flood susceptibility raster data
 
-## Data Sources
-
-I combined Chicago census tracts and city boundaries with parks, campus parks, green roof locations, and Green Infrastructure Vision features. <sup>[<a href="#ref-1">1</a>, <a href="#ref-2">2</a>, <a href="#ref-3">3</a>, <a href="#ref-4">4</a>]</sup> The environmental layers represent land surface temperature and relative susceptibility to urban flooding. <sup>[<a href="#ref-5">5</a>, <a href="#ref-6">6</a>]</sup> The regression also includes a field from the American Community Survey. <sup>[<a href="#ref-7">7</a>]</sup>
-
-## Methods
-
-I clipped the census tracts to Chicago’s boundary and aligned the layers in Illinois StatePlane East (EPSG 3435). I marked grid cells containing a mapped GI feature, calculated the fraction of marked cells in each 5 × 5 neighborhood, and averaged those values within each tract. **GI density** measures how much of the surrounding grid contains mapped features. It does not measure how much stormwater those features can absorb.
-
-I averaged surface temperature and flood susceptibility within each tract, then ranked tracts separately on those two measures and GI density. Each ranking has five groups of approximately equal size. The map uses those three rankings. Income played no role in assigning the colors.
-
-### Workflow Diagram
-
-The project workflow included data acquisition, data preparation, geospatial analysis in RStudio, hotspot classification, regression analysis, and final map/figure outputs.
-
-![Workflow diagram for evaluating urban heat, income, flood risk, and green infrastructure planning in Chicago](../assets/chicago/analysis-workflow.png)
-
-[Download R code for the workflow diagram (.R)](../code/chicago/chicago-workflow-diagram.R){.btn .btn-outline-primary download="chicago-workflow-diagram.R"}
-
 ## Conceptual Background
 
 Pavement and rooftops absorb and retain heat. Trees shade those surfaces and cool the surrounding air through evapotranspiration. Vegetated areas can also intercept rain and slow runoff. <sup>[<a href="#ref-8">8</a>]</sup> The diagram illustrates these processes. The temperature layer used in the analysis measures the land surface, which can differ from the air temperature a person experiences. <sup>[<a href="#ref-5">5</a>]</sup>
@@ -69,6 +51,24 @@ Daytime and nighttime air temperatures vary across an urban-green-space gradient
 [Figure I in the Chicago paper (PDF, page 2)](../files/papers/chicago-green-infrastructure.pdf#page=2)
 
 [Download R code for the urban heat island diagram (.R)](../code/chicago/urban-heat-island-diagram.R){.btn .btn-outline-primary download="urban-heat-island-diagram.R"}
+
+## Data Sources
+
+I combined Chicago census tracts and city boundaries with parks, campus parks, green roof locations, and Green Infrastructure Vision features. <sup>[<a href="#ref-1">1</a>, <a href="#ref-2">2</a>, <a href="#ref-3">3</a>, <a href="#ref-4">4</a>]</sup> The environmental layers represent land surface temperature and relative susceptibility to urban flooding. <sup>[<a href="#ref-5">5</a>, <a href="#ref-6">6</a>]</sup> The regression also includes a field from the American Community Survey. <sup>[<a href="#ref-7">7</a>]</sup>
+
+## Methods
+
+I clipped the census tracts to Chicago’s boundary and aligned the layers in Illinois StatePlane East (EPSG 3435). I marked grid cells containing a mapped GI feature, calculated the fraction of marked cells in each 5 × 5 neighborhood, and averaged those values within each tract. **GI density** measures how much of the surrounding grid contains mapped features. It does not measure how much stormwater those features can absorb.
+
+I averaged surface temperature and flood susceptibility within each tract, then ranked tracts separately on those two measures and GI density. Each ranking has five groups of approximately equal size. The map uses those three rankings. Income played no role in assigning the colors.
+
+### Workflow Diagram
+
+The project workflow included data acquisition, data preparation, geospatial analysis in RStudio, hotspot classification, regression analysis, and final map/figure outputs.
+
+![Workflow diagram for evaluating urban heat, income, flood risk, and green infrastructure planning in Chicago](../assets/chicago/analysis-workflow.png)
+
+[Download R code for the workflow diagram (.R)](../code/chicago/chicago-workflow-diagram.R){.btn .btn-outline-primary download="chicago-workflow-diagram.R"}
 
 ## Selected Outputs
 
