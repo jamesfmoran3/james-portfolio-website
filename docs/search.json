@@ -550,84 +550,91 @@
     "href": "projects/chicago-gi.html",
     "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
     "section": "",
-    "text": "This project evaluated how green infrastructure is distributed across Chicago, Illinois in relation to urban heat, flood susceptibility, and median income. The goal was to identify areas where green infrastructure is already well established and areas where additional planning attention may be needed due to higher environmental or socioeconomic vulnerability.\nUrban areas often experience increased temperatures and flooding because of impervious surfaces, dense development, roads, rooftops, and heavy vehicle use. Green infrastructure such as parks, green roofs, neighborhood gardens, natural areas, wildlife areas, and canopy coverage can help reduce local temperatures, absorb stormwater, reduce runoff, and improve urban resilience."
+    "text": "Across Chicago, census tracts with higher flood susceptibility generally had less mapped green infrastructure (GI). I combined maps of green space, surface temperature, and flood susceptibility to locate places where heat and flood concerns overlap with low GI density."
   },
   {
     "objectID": "projects/chicago-gi.html#overview",
     "href": "projects/chicago-gi.html#overview",
     "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
-    "section": "",
-    "text": "This project evaluated how green infrastructure is distributed across Chicago, Illinois in relation to urban heat, flood susceptibility, and median income. The goal was to identify areas where green infrastructure is already well established and areas where additional planning attention may be needed due to higher environmental or socioeconomic vulnerability.\nUrban areas often experience increased temperatures and flooding because of impervious surfaces, dense development, roads, rooftops, and heavy vehicle use. Green infrastructure such as parks, green roofs, neighborhood gardens, natural areas, wildlife areas, and canopy coverage can help reduce local temperatures, absorb stormwater, reduce runoff, and improve urban resilience."
+    "section": "Overview",
+    "text": "Across Chicago, census tracts with higher flood susceptibility generally had less mapped green infrastructure (GI). I combined maps of green space, surface temperature, and flood susceptibility to locate places where heat and flood concerns overlap with low GI density."
   },
   {
     "objectID": "projects/chicago-gi.html#research-question",
     "href": "projects/chicago-gi.html#research-question",
     "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
     "section": "Research Question",
-    "text": "Research Question\nDoes temperature, flood risk, and median income influence where green infrastructure is placed in Chicago, Illinois?"
+    "text": "Where in Chicago do high surface temperatures and flood susceptibility coincide with sparse green infrastructure? How does the citywide pattern compare with conditions within those hotspots?"
   },
   {
     "objectID": "projects/chicago-gi.html#project-objectives",
     "href": "projects/chicago-gi.html#project-objectives",
     "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
     "section": "Project Objectives",
-    "text": "Project Objectives\n\nIdentify existing green infrastructure across Chicago, including parks, green roofs, neighborhood gardens, wildlife areas, natural areas, and canopy coverage.\nDetermine census blocks with high and low green infrastructure density.\nCompare green infrastructure distribution with temperature, flood susceptibility, and median income.\nIdentify areas with high environmental risk and low green infrastructure availability.\nUse spatial and statistical analysis to support climate-resilient and equity-focused urban planning."
+    "text": "Map the distribution of green infrastructure across Chicago census tracts.\nIdentify tracts with relatively high heat and flood susceptibility and low GI density.\nCompare citywide and hotspot patterns to guide neighborhood planning and field review."
   },
   {
     "objectID": "projects/chicago-gi.html#tools-used",
     "href": "projects/chicago-gi.html#tools-used",
     "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
     "section": "Tools Used",
-    "text": "Tools Used\n\nRStudio\nR\ntidyverse\nsf\nterra\nggplot2\npatchwork\nggspatial\nreadxl\nCensus data\nChicago spatial boundary data\nGreen infrastructure shapefiles\nTemperature and flood susceptibility raster data"
+    "text": "RStudio\nR\ntidyverse\nsf\nterra\nggplot2\npatchwork\nggspatial\nreadxl\nCensus data\nChicago spatial boundary data\nGreen infrastructure shapefiles\nTemperature and flood susceptibility raster data"
   },
   {
     "objectID": "projects/chicago-gi.html#data-sources",
     "href": "projects/chicago-gi.html#data-sources",
     "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
     "section": "Data Sources",
-    "text": "Data Sources\nThis project combined multiple spatial and tabular datasets, including Chicago boundary data, census tract and income data, green infrastructure shapefiles, and environmental raster datasets for temperature and flood susceptibility."
+    "text": "I combined Chicago census tracts and city boundaries with parks, campus parks, green roof locations, and Green Infrastructure Vision features. [1, 2, 3, 4] The environmental layers represent land surface temperature and relative susceptibility to urban flooding. [5, 6] The regression also includes a field from the American Community Survey. [7]"
   },
   {
     "objectID": "projects/chicago-gi.html#methods",
     "href": "projects/chicago-gi.html#methods",
     "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
     "section": "Methods",
-    "text": "Methods\nThe workflow moved from data acquisition and preparation into geospatial analysis, hotspot classification, regression analysis, and final figure production.\nKey steps included:\n\nJoined census income data to Chicago census block boundaries.\nProjected spatial layers into a common coordinate reference system.\nMerged and rasterized green infrastructure layers.\nComputed green infrastructure density for census blocks.\nExtracted mean temperature and flood susceptibility values from raster datasets.\nClassified census blocks by environmental risk and green infrastructure availability.\nModeled relationships between green infrastructure density, mean temperature, median income, and flood susceptibility.\nCreated final map, regression coefficient figure, and scatterplot outputs."
+    "text": "I clipped the census tracts to Chicago’s boundary and aligned the layers in Illinois StatePlane East (EPSG 3435). I marked grid cells containing a mapped GI feature, calculated the fraction of marked cells in each 5 × 5 neighborhood, and averaged those values within each tract. GI density measures how much of the surrounding grid contains mapped features. It does not measure how much stormwater those features can absorb.\nI averaged surface temperature and flood susceptibility within each tract, then ranked tracts separately on those two measures and GI density. Each ranking has five groups of approximately equal size. The map uses those three rankings. Income played no role in assigning the colors."
   },
   {
     "objectID": "projects/chicago-gi.html#conceptual-background",
     "href": "projects/chicago-gi.html#conceptual-background",
     "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
     "section": "Conceptual Background",
-    "text": "Conceptual Background\nUrban heat island effects occur when built surfaces such as concrete, asphalt, rooftops, and large buildings absorb and retain heat. In contrast, vegetation and green infrastructure can reduce heat storage through shade, evapotranspiration, stormwater uptake, and reduced runoff.\n\n\n\nConceptual diagram of the urban heat island effect"
+    "text": "Pavement and rooftops absorb and retain heat. Trees shade those surfaces and cool the surrounding air through evapotranspiration. Vegetated areas can also intercept rain and slow runoff. [8] The diagram illustrates these processes. The temperature layer used in the analysis measures the land surface, which can differ from the air temperature a person experiences. [5]\nConceptual diagram of the urban heat island effect\nDownload R code for the urban heat island diagram (.R)"
   },
   {
     "objectID": "projects/chicago-gi.html#workflow-diagram",
     "href": "projects/chicago-gi.html#workflow-diagram",
     "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
     "section": "Workflow Diagram",
-    "text": "Workflow Diagram\nThe project workflow included data acquisition, data preparation, geospatial analysis in RStudio, hotspot classification, regression analysis, and final map/figure outputs.\n\n\n\nWorkflow diagram for evaluating urban heat, income, flood risk, and green infrastructure planning in Chicago"
+    "text": "The project workflow included data acquisition, data preparation, geospatial analysis in RStudio, hotspot classification, regression analysis, and final map/figure outputs.\nWorkflow diagram for evaluating urban heat, income, flood risk, and green infrastructure planning in Chicago\nDownload R code for the workflow diagram (.R)"
   },
   {
     "objectID": "projects/chicago-gi.html#selected-outputs",
     "href": "projects/chicago-gi.html#selected-outputs",
     "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
     "section": "Selected Outputs",
-    "text": "Selected Outputs\n\nChicago Census Block Green Infrastructure Analysis\nThis figure shows census blocks classified by combined environmental risk and green infrastructure availability. It highlights areas with high risk and low green infrastructure, low risk and high green infrastructure, and moderate conditions.\n\n\n\nChicago green infrastructure analysis map, regression figure, and scatterplot\n\n\n\n\nRegression and Flood Susceptibility Analysis\nThe regression output examined relationships between green infrastructure density and mean temperature, median income, and flood susceptibility. The scatterplot visualized the relationship between green infrastructure density and flood susceptibility across census blocks."
+    "text": "Chicago Green Infrastructure by Census Tract\nThe left panel maps all tracts. The upper-right graph focuses on the orange tracts, and the lower-right graph returns to the citywide sample. Although the original figure uses the term “census blocks,” the R script reads census tracts and clips them to the city boundary.\nOpen the full-size figure\n\n\n\nChicago green infrastructure analysis map, regression figure, and scatterplot\n\n\nDownload R code for the map, regression, and scatterplot (.R)\nRegression and Flood Susceptibility Analysis\n(a) Where do the risks overlap? Orange tracts rank in the highest 40% for both surface temperature and flood susceptibility and the lowest 40% for GI density. Several form a connected cluster southwest of downtown. Blue tracts meet the reverse criteria and appear in parts of the North Side and along the lakefront. Gray covers all other combinations, including tracts that rank high on just one risk.\n(b) What does the regression show within hotspots? Each dot estimates the change in GI density associated with a one-unit increase in one variable, holding the other variables constant. The horizontal bars show approximate 95% confidence intervals. Among orange tracts with complete data, a one-point increase in flood susceptibility corresponds to about 0.5 percentage points less GI density. Its interval stays below zero. The temperature interval crosses zero, so the model does not establish a clear direction for temperature within these hotspots.\nA note on income. The R script uses B19049_005M for the point labeled “Median Income.” This Census field measures the margin of error for the income estimate for households with a householder aged 65 or older. [7] The figure cannot establish how GI varies with household income. That question requires refitting the model with the overall median household income estimate, B19013_001E. [9]\n(c) What changes when we look citywide? Each blue dot represents one tract, with mean flood susceptibility on the horizontal axis and GI density on the vertical axis. The black line slopes downward, and the gray band shows uncertainty around the fitted mean. Many tracts scoring 9–10 have less than 10% GI density. The wide spread around scores of 7–8 shows that tracts with similar flood susceptibility can have very different levels of GI.\nPlanning implication. The citywide and hotspot analyses point in the same direction. The steeper citywide line describes an unadjusted relationship across a wider range of neighborhoods. The regression compares only tracts already selected for high risk and low GI. Neither analysis estimates how much flooding a new park or green roof would prevent.\nTo rerun the analysis and urban heat island scripts, place the original data and illustration assets at the paths specified in each script."
   },
   {
     "objectID": "projects/chicago-gi.html#skills-demonstrated",
     "href": "projects/chicago-gi.html#skills-demonstrated",
     "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
     "section": "Skills Demonstrated",
-    "text": "Skills Demonstrated\n\nEnvironmental data analysis\nR-based geospatial analysis\nRaster and vector workflows\nCensus data integration\nSpatial joins\nRaster extraction\nGreen infrastructure density analysis\nHotspot classification\nRegression analysis\nData visualization\nMap production\nClimate resilience planning\nEnvironmental justice analysis\nTechnical communication"
+    "text": "Environmental data analysis\nR-based geospatial analysis\nRaster and vector workflows\nCensus data integration\nSpatial joins\nRaster extraction\nGreen infrastructure density analysis\nHotspot classification\nRegression analysis\nData visualization\nMap production\nClimate resilience planning\nEnvironmental justice analysis\nTechnical communication"
   },
   {
     "objectID": "projects/chicago-gi.html#why-this-matters",
     "href": "projects/chicago-gi.html#why-this-matters",
     "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
     "section": "Why This Matters",
-    "text": "Why This Matters\nThis project demonstrates my ability to combine environmental datasets, census information, raster data, and green infrastructure records to evaluate climate and socioeconomic vulnerability. The analysis connects spatial data science with real-world planning questions related to urban heat, flooding, infrastructure equity, and climate resilience.\nBy identifying areas with high environmental risk and low green infrastructure availability, this type of analysis can help planners prioritize neighborhoods where additional trees, parks, green roofs, gardens, or natural areas may provide the greatest benefit."
+    "text": "The orange cluster southwest of downtown is a practical place to begin a site review. Planners could compare the map with drainage complaints, available public land, and residents’ reports of street flooding before choosing locations for rain gardens, trees, or other improvements."
+  },
+  {
+    "objectID": "projects/chicago-gi.html#references",
+    "href": "projects/chicago-gi.html#references",
+    "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
+    "section": "References",
+    "text": "City of Chicago. Census tract boundaries.\nChicago Park District. Park boundaries.\nCity of Chicago. Green roofs.\nChicago Metropolitan Agency for Planning. Environmental data and Green Infrastructure Vision.\nU.S. Geological Survey. Landsat surface temperature.\nChicago Metropolitan Agency for Planning. Urban flood susceptibility index.\nU.S. Census Bureau. American Community Survey, Table B19049. Median household income by age of householder.\nU.S. Environmental Protection Agency. Reduce heat islands with green infrastructure.\nU.S. Census Bureau. American Community Survey, B19013_001E. Median household income estimate."
   },
   {
     "objectID": "projects/gis-programming/assignment-02.html",
