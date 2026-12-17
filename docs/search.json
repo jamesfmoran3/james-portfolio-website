@@ -641,14 +641,14 @@
     "href": "projects/chicago-gi.html",
     "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
     "section": "",
-    "text": "Across Chicago, census tracts with higher flood susceptibility generally had less mapped green infrastructure (GI). I combined maps of green space, surface temperature, and flood susceptibility to locate places where heat and flood concerns overlap with low GI density."
+    "text": "Across Chicago, census tracts with higher flood susceptibility generally had less mapped green infrastructure (GI). I combined maps of green space, surface temperature, and flood susceptibility to locate places where heat and flood concerns overlap with low GI density.\nView full project (PDF)"
   },
   {
     "objectID": "projects/chicago-gi.html#overview",
     "href": "projects/chicago-gi.html#overview",
     "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
     "section": "",
-    "text": "Across Chicago, census tracts with higher flood susceptibility generally had less mapped green infrastructure (GI). I combined maps of green space, surface temperature, and flood susceptibility to locate places where heat and flood concerns overlap with low GI density."
+    "text": "Across Chicago, census tracts with higher flood susceptibility generally had less mapped green infrastructure (GI). I combined maps of green space, surface temperature, and flood susceptibility to locate places where heat and flood concerns overlap with low GI density.\nView full project (PDF)"
   },
   {
     "objectID": "projects/chicago-gi.html#research-question",
@@ -676,7 +676,7 @@
     "href": "projects/chicago-gi.html#conceptual-background",
     "title": "Green Infrastructure, Urban Heat, and Flood Risk Analysis",
     "section": "Conceptual Background",
-    "text": "Conceptual Background\nPavement and rooftops absorb and retain heat. Trees shade those surfaces and cool the surrounding air through evapotranspiration. Vegetated areas can also intercept rain and slow runoff. [8] The diagram illustrates these processes. The temperature layer used in the analysis measures the land surface, which can differ from the air temperature a person experiences. [5]\n\n\n\nFigure I. Conceptual diagram of the temperature difference caused by the urban heat island effect.\n\n\nDaytime and nighttime air temperatures vary across an urban-green-space gradient, with the highest temperatures occurring over dense built surfaces and lower temperatures occurring in vegetated areas.\n\nSolar radiation. Concrete buildings, asphalt, and pavement absorb energy from sunlight.\nVehicle heat. Heavy traffic releases heat into the urban core.\nGreen infrastructure. Vegetation reduces surface heating and the amount of heat stored in rooftops, asphalt, and pavement.\nRunoff. Rainwater flows over impervious surfaces, increasing the risk of flooding and infrastructure damage.\nWater absorption. Vegetation takes up rainwater and soil absorbs it, reducing runoff and flood risk.\nPark cooling. Trees and other vegetation cool the surrounding air through shade and evapotranspiration.\n\nFigure I in the Chicago paper (PDF, page 2)\nDownload R code for the urban heat island diagram (.R)"
+    "text": "Conceptual Background\nPavement and rooftops absorb and retain heat. Trees shade those surfaces and cool the surrounding air through evapotranspiration. Vegetated areas can also intercept rain and slow runoff. [8] The diagram illustrates these processes. The temperature layer used in the analysis measures the land surface, which can differ from the air temperature a person experiences. [5]\n\n\n\nFigure I. Conceptual diagram of the temperature difference caused by the urban heat island effect.\n\n\nDaytime and nighttime air temperatures vary across an urban-green-space gradient, with the highest temperatures occurring over dense built surfaces and lower temperatures occurring in vegetated areas.\n\nSolar radiation. Concrete buildings, asphalt, and pavement absorb energy from sunlight.\nVehicle heat. Heavy traffic releases heat into the urban core.\nGreen infrastructure. Vegetation reduces surface heating and the amount of heat stored in rooftops, asphalt, and pavement.\nRunoff. Rainwater flows over impervious surfaces, increasing the risk of flooding and infrastructure damage.\nWater absorption. Vegetation takes up rainwater and soil absorbs it, reducing runoff and flood risk.\nPark cooling. Trees and other vegetation cool the surrounding air through shade and evapotranspiration.\n\nDownload R code for the urban heat island diagram (.R)"
   },
   {
     "objectID": "projects/chicago-gi.html#data-sources",
