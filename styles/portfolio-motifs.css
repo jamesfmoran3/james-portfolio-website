@@ -152,3 +152,94 @@ body.quarto-light {
 .nav-footer a {
   color: var(--field-ink);
 }
+
+/* Keep the five Work Samples listings consistent across viewport sizes. */
+body.work-samples #quarto-document-content :is(#title-block-header, .portfolio-library) {
+  width: 100%;
+  max-width: 56rem;
+  margin-inline: auto;
+  box-sizing: border-box;
+}
+
+body.work-samples #quarto-document-content #title-block-header {
+  padding: clamp(1rem, 3vw, 1.8rem);
+  margin-block: 0 1.5rem;
+}
+
+body.work-samples #quarto-document-content #title-block-header .title {
+  margin: 0;
+  font-size: clamp(2rem, 4.6vw, 3rem);
+  line-height: 1.14;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.work-samples #quarto-document-content :is(.portfolio-library, section.portfolio-library-item, #title-block-header + p) {
+  line-height: 1.6;
+  color: var(--field-ink);
+}
+
+.work-samples #quarto-document-content section.portfolio-library-item {
+  margin: 0 auto 1.25rem;
+  width: 100%;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.work-samples #quarto-document-content .portfolio-library-item h2 {
+  margin: 0 0 0.85rem;
+  padding-bottom: 0.65rem;
+  font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+  line-height: 1.24;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  color: var(--field-ink);
+  text-wrap: pretty;
+}
+
+.work-samples .portfolio-library-item h2 a:not(.anchorjs-link) {
+  color: inherit;
+  text-decoration: none;
+}
+
+.work-samples .portfolio-library-item h2 a:is(:hover, :focus-visible) {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.work-samples .portfolio-library-item h3 {
+  margin: 1.5rem 0 0.75rem;
+  font-size: clamp(1.1rem, 2vw, 1.3rem);
+  line-height: 1.35;
+  font-weight: 600;
+  color: var(--field-green);
+}
+
+.work-samples .archive-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+}
+.work-samples .archive-grid:last-child { margin-bottom: 0; }
+.work-samples .archive-grid .quarto-figure { background: #fff; }
+
+.work-samples #quarto-document-content #title-block-header + p {
+  max-width: 56rem;
+  margin-inline: auto;
+}
+.work-samples .portfolio-library-item .portfolio-button {
+  max-width: calc(100% - 0.6rem);
+  white-space: normal;
+}
+
+@media (max-width: 36rem) {
+  .work-samples .portfolio-library-item :is(h2, h3) {
+    position: relative;
+    padding-inline-end: 1rem;
+  }
+  .work-samples .portfolio-library-item .anchorjs-link {
+    position: absolute;
+    inset-inline-end: 0;
+    margin: 0;
+  }
+}

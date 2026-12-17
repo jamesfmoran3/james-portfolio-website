@@ -1,4 +1,5 @@
 ---
+body-classes: work-samples
 title: "Papers"
 toc: false
 ---

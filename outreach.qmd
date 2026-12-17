@@ -1,8 +1,11 @@
 ---
+body-classes: work-samples
 title: "Outreach Photos and Materials"
 toc: true
 ---
 
+
+:::: {.portfolio .portfolio-card .portfolio-library-item}
 ## Invasive Plant Outreach
 
 At a UF Center for Invasive Aquatic Plants outreach event, I spoke with visitors about invasive plant and insect management. A lab teammate and I built the hands-on thrips toss activity. I also worked with the biological control team and scientists on outreach materials.
@@ -34,7 +37,9 @@ At a UF Center for Invasive Aquatic Plants outreach event, I spoke with visitors
 [![Chinese tallowtree activity sheet](assets/outreach/biological-control/tallow-coloring.png){fig-alt="Chinese tallowtree activity sheet" loading=lazy}](assets/outreach/biological-control/tallow-coloring.png)
 
 :::
+::::
 
+:::: {.portfolio .portfolio-card .portfolio-library-item}
 ## Outreach and Event Fliers
 
 Design samples for staff events and the Florida State Collection of Arthropods tour program.
@@ -48,11 +53,15 @@ Design samples for staff events and the Florida State Collection of Arthropods t
 [![Florida State Collection of Arthropods tour flier](assets/outreach/event-fliers/arthropods-tour-flier.png){fig-alt="Florida State Collection of Arthropods tour flier" loading=lazy}](assets/outreach/event-fliers/arthropods-tour-flier.png)
 
 :::
+::::
 
+:::: {.portfolio .portfolio-card .portfolio-library-item}
 ## Forest Health Fact Sheets
 
 My [maple leafcutter moth guide](projects/forest-health-fact-sheets.qmd) pairs photographs of leaf damage with the stages of the insect’s life cycle.
+::::
 
+:::: {.portfolio .portfolio-card .portfolio-library-item}
 ## Sustainable Agriculture Outreach
 
 I helped update the UF/IFAS USDA SARE project website and its educational materials. The topic images below are credited to the UF/IFAS project site.
@@ -70,3 +79,5 @@ I helped update the UF/IFAS USDA SARE project website and its educational materi
 :::
 
 [Visit the UF/IFAS project](https://programs.ifas.ufl.edu/sare/about-us/) · [Read about my soil health work](projects/soil-health.qmd)
+::::
+
