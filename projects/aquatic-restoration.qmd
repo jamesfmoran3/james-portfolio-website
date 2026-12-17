@@ -10,6 +10,8 @@ This project examined the role of biological control agents in restoration strat
 
 Eutrophication occurs when nutrients accumulate in a body of water, often increasing populations of primary producers and contributing to water quality decline, biodiversity loss, and disruption of aquatic ecosystem structure and function. This process can occur naturally, but it is often accelerated by human inputs of nitrogen and phosphorus. Invasive aquatic plants can take advantage of eutrophic conditions, using excess nutrients to grow rapidly and outcompete native plants.
 
+[View full presentation (PDF)](../files/presentations/biological-control-and-eutrophication.pdf){.btn .btn-primary}
+
 ## Key Questions
 
 -   How are invasive aquatic plants and eutrophication related?
@@ -81,8 +83,34 @@ This project demonstrates my ability to connect invasive species management, bio
 
 Understanding these relationships is important because aquatic invasive plants and eutrophication are often linked. Reducing one stressor can help reduce the other, but long-term restoration usually requires integrated management that addresses invasive species, nutrient inputs, native plant recovery, and water quality together.
 
-## Presentation
+## References
 
-A PDF version of the presentation can be added here:
+1. Huang, X., Xu, X., Liu, S., et al. (2019). [Impact of eutrophication on root morphological and topological performance in free-floating invasive and native plant species](https://doi.org/10.1007/s10750-019-3946-3). *Hydrobiologia, 836*, 123–139.
 
-## [View Presentation](../files/presentations/biological-control-and-eutrophication.pdf)
+2. Florida Fish and Wildlife Conservation Commission. (2020). [Water hyacinth](https://myfwc.com/wildlifehabitats/habitat/invasive-plants/weed-alerts/water-hyacinth/).
+
+3. Florida Fish and Wildlife Conservation Commission. (n.d.). [Water lettuce](https://myfwc.com/wildlifehabitats/habitat/invasive-plants/weed-alerts/water-lettuce/).
+
+4. Geletu, T. T. (2023). [Lake eutrophication: Control of phytoplankton overgrowth and invasive aquatic weeds](https://doi.org/10.1111/lre.12425). *Lakes & Reservoirs: Research & Management, 28*, e12425.
+
+5. GLANSIS. (2017, April 13). [NOAA National Center for Research on Aquatic Invasive Species (NCRAIS)](https://nas.er.usgs.gov/queries/greatlakes/FactSheet.aspx?Species_ID=1099&Potential=Y&Type=2&HUCNumber).
+
+6. Grodowitz, M. J., Stewart, R. M., & Cofrancesco, A. F. (1991). Population dynamics of water hyacinth and the biological control agent *Neochetina eichhorniae* (Coleoptera: Curculionidae) at a southeast Texas location. *Environmental Entomology, 20*, 652–660.
+
+7. IFAS Communications. (2024). [Biological control](https://plants.ifas.ufl.edu/control-methods/biological-control/). *Plant Management in Florida Waters – An Integrated Approach*. University of Florida, Institute of Food and Agricultural Sciences.
+
+8. IFAS Communications. (2014). [Chinese grass carp](https://plants.ifas.ufl.edu/control-methods/biological-control/chinese-grass-carp/). *Plant Management in Florida Waters – An Integrated Approach*. University of Florida, Institute of Food and Agricultural Sciences.
+
+9. Kariuki, E., & Minteer, C. (2021). [Mottled water hyacinth weevil *Neochetina eichhorniae* Warner (Insecta: Coleoptera: Curculionidae)](https://doi.org/10.32473/edis-in1266-2019). *EDIS, 2021*(1), 5.
+
+10. Peng, Q., Huo, B., Yang, H., Xu, Z., Mao, H., Yang, S., Dai, Y., Li, Z., & Deng, X. (2024). [Increased invasion of submerged macrophytes makes native species more susceptible to eutrophication in freshwater ecosystems](https://doi.org/10.1016/j.scitotenv.2023.168658). *Science of the Total Environment, 909*, 168658.
+
+11. Ribaudo, C., Tison-Rosebery, J., Buquet, D., Jan, G., Jamoneau, A., Abril, G., Anschutz, P., & Bertrin, V. (2018). [Invasive aquatic plants as ecosystem engineers in an oligo-mesotrophic shallow lake](https://doi.org/10.3389/fpls.2018.01781). *Frontiers in Plant Science, 9*, 1781.
+
+12. Spinner, S. (2019, June 20). [Biological control](https://www.lsuagcenter.com/topics/environment/invasive%20species/water-lettuce/biological-control). LSU AgCenter.
+
+13. U.S. Geological Survey. (n.d.). [Hydrilla (*Hydrilla verticillata*) – Species profile](https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=6). Nonindigenous Aquatic Species.
+
+14. Tamayo, M., & Cuda, J. (2008). [Recent advances in biological control of submersed aquatic weeds](https://www.academia.edu/12066312/Recent_Advances_in_Biological_Control_of_Submersed_Aquatic_Weeds).
+
+15. Wang, L., He, F., Sun, J., et al. (2017). [Effects of three biological control approaches and their combination on the restoration of eutrophicated waterbodies](https://doi.org/10.1007/s10201-016-0507-6). *Limnology, 18*, 301–313.
