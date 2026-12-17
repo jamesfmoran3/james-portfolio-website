@@ -58,7 +58,17 @@ Design samples for staff events and the Florida State Collection of Arthropods t
 :::: {.portfolio .portfolio-card .portfolio-library-item}
 ## Forest Health Fact Sheets
 
-My [maple leafcutter moth guide](projects/forest-health-fact-sheets.qmd) pairs photographs of leaf damage with the stages of the insect’s life cycle.
+My [maple leafcutter moth guide (PDF)](files/fact-sheets/maple-leafcutter-uf-ifas.pdf) pairs photographs of leaf damage with the stages of the insect’s life cycle.
+
+::: {.archive-grid}
+
+[![1. Hosts and life cycle](assets/forest-health/maple-leafcutter-uf-ifas-page-1.jpg){fig-alt="Egg pockets, leaf mines, larval cases and the adult maple leafcutter moth" loading=lazy}](files/fact-sheets/maple-leafcutter-uf-ifas.pdf#page=1)
+
+[![2. Symptoms, distribution and management](assets/forest-health/maple-leafcutter-uf-ifas-page-2.jpg){fig-alt="Maple crown browning, leaf damage and a projected range map" loading=lazy}](files/fact-sheets/maple-leafcutter-uf-ifas.pdf#page=2)
+
+[![3. Florida records and sources](assets/forest-health/maple-leafcutter-uf-ifas-page-3.jpg){fig-alt="Florida specimen records, references and photo credits" loading=lazy}](files/fact-sheets/maple-leafcutter-uf-ifas.pdf#page=3)
+
+:::
 ::::
 
 :::: {.portfolio .portfolio-card .portfolio-library-item}
