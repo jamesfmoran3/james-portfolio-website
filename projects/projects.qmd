@@ -51,7 +51,7 @@ I reviewed how invasive aquatic plants, nutrient loading, and biological control
 
 Explore 12 GIS 6103 assignments covering Python, ArcPy, raster modeling, GPS analysis, GeoPandas, and PyQGIS.
 
-[View Full Project](gis-programming/index.qmd){.portfolio-button}
+[Explore GIS programming](gis-programming/index.qmd){.portfolio-button}
 :::
 
 ::: {.portfolio .portfolio-card .portfolio-library-item}
@@ -59,15 +59,7 @@ Explore 12 GIS 6103 assignments covering Python, ArcPy, raster modeling, GPS ana
 
 Two illustrated guides document the maple leafcutter moth’s life cycle, signs of feeding, and Florida records.
 
-[View Full Project](forest-health-fact-sheets.qmd){.portfolio-button}
-:::
-
-::: {.portfolio .portfolio-card .portfolio-library-item}
-## Applied Statistics and JMP/R Analysis
-
-My statistics coursework covered ANOVA, regression, experimental design, and model interpretation. The Chicago analysis illustrates how I use regression to interpret spatial patterns.
-
-[View Full Project](chicago-gi.qmd#regression-and-flood-susceptibility-analysis){.portfolio-button}
+[View fact sheets](forest-health-fact-sheets.qmd){.portfolio-button}
 :::
 
 ::::

@@ -935,7 +935,7 @@
     "href": "projects/projects.html",
     "title": "Full Projects",
     "section": "",
-    "text": "I used ArcGIS Pro and Python to identify 181 wetland restoration priority zones across 5,982 acres in north-central Florida. Explore the suitability map, screening code, and comparison with conservation lands.\nView Full Project\n\n\n\nI mapped where high surface temperatures and flood susceptibility coincide with sparse green infrastructure. Explore the census tract analysis, regression results, and R scripts.\nView Full Project\n\n\n\nTwo interactive maps show where monitoring teams detected thrips and how many they released in each Florida county.\nView Full Project\n\n\n\nMy USDA SARE work connected field trials and soil sampling with laboratory analysis and outreach to Florida growers.\nView Full Project\n\n\n\nI reviewed how invasive aquatic plants, nutrient loading, and biological control shape freshwater restoration strategies.\nView Full Project\n\n\n\nExplore 12 GIS 6103 assignments covering Python, ArcPy, raster modeling, GPS analysis, GeoPandas, and PyQGIS.\nView Full Project\n\n\n\nTwo illustrated guides document the maple leafcutter moth’s life cycle, signs of feeding, and Florida records.\nView Full Project\n\n\n\nMy statistics coursework covered ANOVA, regression, experimental design, and model interpretation. The Chicago analysis illustrates how I use regression to interpret spatial patterns.\nView Full Project"
+    "text": "I used ArcGIS Pro and Python to identify 181 wetland restoration priority zones across 5,982 acres in north-central Florida. Explore the suitability map, screening code, and comparison with conservation lands.\nView Full Project\n\n\n\nI mapped where high surface temperatures and flood susceptibility coincide with sparse green infrastructure. Explore the census tract analysis, regression results, and R scripts.\nView Full Project\n\n\n\nTwo interactive maps show where monitoring teams detected thrips and how many they released in each Florida county.\nView Full Project\n\n\n\nMy USDA SARE work connected field trials and soil sampling with laboratory analysis and outreach to Florida growers.\nView Full Project\n\n\n\nI reviewed how invasive aquatic plants, nutrient loading, and biological control shape freshwater restoration strategies.\nView Full Project\n\n\n\nExplore 12 GIS 6103 assignments covering Python, ArcPy, raster modeling, GPS analysis, GeoPandas, and PyQGIS.\nExplore GIS programming\n\n\n\nTwo illustrated guides document the maple leafcutter moth’s life cycle, signs of feeding, and Florida records.\nView fact sheets"
   },
   {
     "objectID": "projects/projects.html#orange-creek-watershed-restoration-priority",
@@ -977,20 +977,13 @@
     "href": "projects/projects.html#gis-programming-coursework",
     "title": "Full Projects",
     "section": "",
-    "text": "Explore 12 GIS 6103 assignments covering Python, ArcPy, raster modeling, GPS analysis, GeoPandas, and PyQGIS.\nView Full Project"
+    "text": "Explore 12 GIS 6103 assignments covering Python, ArcPy, raster modeling, GPS analysis, GeoPandas, and PyQGIS.\nExplore GIS programming"
   },
   {
     "objectID": "projects/projects.html#forest-health-fact-sheets",
     "href": "projects/projects.html#forest-health-fact-sheets",
     "title": "Full Projects",
     "section": "",
-    "text": "Two illustrated guides document the maple leafcutter moth’s life cycle, signs of feeding, and Florida records.\nView Full Project"
-  },
-  {
-    "objectID": "projects/projects.html#applied-statistics-and-jmpr-analysis",
-    "href": "projects/projects.html#applied-statistics-and-jmpr-analysis",
-    "title": "Full Projects",
-    "section": "",
-    "text": "My statistics coursework covered ANOVA, regression, experimental design, and model interpretation. The Chicago analysis illustrates how I use regression to interpret spatial patterns.\nView Full Project"
+    "text": "Two illustrated guides document the maple leafcutter moth’s life cycle, signs of feeding, and Florida records.\nView fact sheets"
   }
 ]
