@@ -81,9 +81,10 @@ I used Python, ArcPy, GeoPandas, Shapely, and PyQGIS to work with road networks,
 
 ## Conservation and Applied Research
 
-- [Brazilian Peppertree Biological Control Mapping](projects/brazilian-peppertree.qmd) · [County release map](assets/interactive-maps/total-thrips-released-by-county.html?basemap=osm) · [Site visits map](assets/interactive-maps/peppertree-site-visits-thrips-detections.html?basemap=osm)
+- [Brazilian Peppertree Biological Control Mapping](projects/brazilian-peppertree.qmd)
 - [Soil Health and Sustainable Agriculture](projects/soil-health.qmd) · USDA SARE fieldwork, sampling, and grower outreach
-- [Invasive Aquatic Plants and Eutrophication](projects/aquatic-restoration.qmd) · [Research presentation (PDF)](files/presentations/biological-control-and-eutrophication.pdf)
+- [Invasive Aquatic Plants and Eutrophication](projects/aquatic-restoration.qmd)
+- [Fact Sheets](projects/forest-health-fact-sheets.qmd)
 
 ## Work Samples
 
